@@ -1,0 +1,22 @@
+{
+  "candidates": 173,
+  "after_dedup": 142,
+  "seed": 13,
+  "dup_similarity": 0.85,
+  "dev": {
+    "postings": 117,
+    "data": 51,
+    "software": 66,
+    "companies": 98,
+    "sentences": 4700,
+    "words": 65337
+  },
+  "test": {
+    "postings": 25,
+    "data": 11,
+    "software": 14,
+    "companies": 24,
+    "sentences": 849,
+    "words": 12108
+  }
+}
