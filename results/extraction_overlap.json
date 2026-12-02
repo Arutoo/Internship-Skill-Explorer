@@ -1,0 +1,62 @@
+{
+  "n_test": 3569,
+  "n_seen_in_train": 823,
+  "gold_spans": {
+    "all": 2265,
+    "unseen_in_train": 2163,
+    "seen_in_train": 102
+  },
+  "exact_micro_f1": {
+    "dictionary": {
+      "all": {
+        "mean": 0.3233965672990063,
+        "n_seeds": 1,
+        "std": null
+      },
+      "unseen_in_train": {
+        "mean": 0.32231404958677684,
+        "n_seeds": 1,
+        "std": null
+      },
+      "seen_in_train": {
+        "mean": 0.34285714285714286,
+        "n_seeds": 1,
+        "std": null
+      }
+    },
+    "bert": {
+      "all": {
+        "mean": 0.5570092192796344,
+        "n_seeds": 3,
+        "std": 0.0058400576469936636
+      },
+      "unseen_in_train": {
+        "mean": 0.5529341009937802,
+        "n_seeds": 3,
+        "std": 0.005984055469127976
+      },
+      "seen_in_train": {
+        "mean": 0.6497936437814399,
+        "n_seeds": 3,
+        "std": 0.015695070507454275
+      }
+    },
+    "jobbert": {
+      "all": {
+        "mean": 0.5898974455912303,
+        "n_seeds": 3,
+        "std": 0.00392714379187543
+      },
+      "unseen_in_train": {
+        "mean": 0.586227014539376,
+        "n_seeds": 3,
+        "std": 0.004322292222662784
+      },
+      "seen_in_train": {
+        "mean": 0.6780545419288875,
+        "n_seeds": 3,
+        "std": 0.010344006520208721
+      }
+    }
+  }
+}
