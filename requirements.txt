@@ -1,0 +1,12 @@
+torch
+transformers>=4.45,<5
+sentence-transformers>=3,<6
+datasets
+accelerate
+scikit-learn
+spacy>=3.8,<4
+pandas
+numpy
+streamlit>=1.40
+altair
+pytest
