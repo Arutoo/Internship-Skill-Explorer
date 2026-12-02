@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill-Span Annotation — Internship Skill Explorer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="brand">Internship Skill Explorer</span>
+      <nav class="nav-tabs">
+        <a class="nav-tab active" href="/annotate">Annotate Spans</a>
+        <a class="nav-tab" href="/judge">Judge Relevance</a>
+      </nav>
+      <span class="badge" id="annotatorBadge">annotator: ...</span>
+      <span class="badge saved" id="saveStatus">Ready</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="toggleGuidelinesBtn">Guidelines (G)</button>
+      <button type="button" id="prevBtn">&larr; Prev</button>
+      <button type="button" id="nextBtn">Next &rarr;</button>
+      <button type="button" id="doneBtn" class="btn-done">Mark Done (D)</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>Postings</strong>
+          <span class="badge" id="progressText">0 / 0 done</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="sidebar-list" id="postingList"></div>
+    </aside>
+
+    <main class="main">
+      <section class="guidelines-panel hidden" id="guidelinesPanel">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>Annotation Guidelines (v2) — Quick Reference</strong>
+          <button type="button" id="closeGuidelinesBtn" style="padding:2px 8px;">Hide</button>
+        </div>
+        <div class="guidelines-grid">
+          <div>
+            <h3>Two Labels</h3>
+            <ul>
+              <li><strong>KNOWLEDGE (K):</strong> something you have or know: tools, languages, fields, methods, industries, <em>English</em>, degrees (<em>Bachelor's degree</em>), licenses.</li>
+              <li><strong>SKILL (S):</strong> something you do, or an attitude: <em>develop visualizations, communication skills, proactive</em>.</li>
+              <li>Cannot decide? Choose SKILL.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Boundaries</h3>
+            <ul>
+              <li>Keep it short. Drop lead-ins (<em>strong, ability to, experience with, proficient in</em>), articles and final punctuation.</li>
+              <li>Separate items, separate spans: <em>Python</em>, <em>Java</em>. Sharing one final word or one verb: one span (<em>communication and presentation skills</em>; <em>coordinate parties and conferences</em>).</li>
+              <li>KNOWLEDGE inside SKILL: label both. After a vague verb (use, work with, follow): only the KNOWLEDGE.</li>
+              <li>"Passion for <em>automation</em>", "enjoy <em>working in a team</em>": only the part inside.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Label vs. Skip</h3>
+            <ul>
+              <li><strong>Label:</strong> requirements, nice-to-haves, what the intern will do or learn, the field they will work in.</li>
+              <li><strong>Skip:</strong> job titles, company-only descriptions, vague items ("other test libraries"), "participate in / contribute to" without a concrete skill, years, GPA, pay, benefits, legal text.</li>
+              <li>Full rules: docs/ANNOTATION_GUIDELINES.md</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div id="contentArea">
+        <div class="empty-state">Loading postings...</div>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/annotate.js"></script>
+</body>
+</html>

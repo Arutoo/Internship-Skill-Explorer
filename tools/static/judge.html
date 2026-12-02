@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relevance Judging — Internship Skill Explorer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="brand">Internship Skill Explorer</span>
+      <nav class="nav-tabs">
+        <a class="nav-tab" href="/annotate">Annotate Spans</a>
+        <a class="nav-tab active" href="/judge">Judge Relevance</a>
+      </nav>
+      <span class="badge" id="annotatorBadge">annotator: ...</span>
+      <span class="badge saved" id="saveStatus">Ready</span>
+    </div>
+    <div class="topbar-right">
+      <label style="display:inline-flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;">
+        <input type="checkbox" id="autoAdvanceChk" checked> Auto-advance
+      </label>
+      <button type="button" id="toggleGuidelinesBtn">Guidelines (G)</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>Queries</strong>
+          <span class="badge" id="overallProgress">0 / 0 pairs</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="sidebar-list" id="queryList"></div>
+    </aside>
+
+    <main class="main">
+      <section class="guidelines-panel hidden" id="guidelinesPanel">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong>Relevance Judging Guidelines</strong>
+          <button type="button" id="closeGuidelinesBtn" style="padding:2px 8px;">Hide</button>
+        </div>
+        <p style="margin:6px 0;">
+          For each query and posting pair, answer: <strong>would a student who wrote this interest be glad to see this internship?</strong>
+        </p>
+        <ul>
+          <li><strong>1 — Relevant:</strong> the intern's main work, or a substantial part of it, matches the interest.</li>
+          <li><strong>0 — Not relevant:</strong> the match is only a passing mention, the company's field, or one minor requirement.</li>
+          <li>Judge on the work described, not location, pay, dates or company. Postings are shuffled with no system labels.</li>
+          <li>Keys: <span class="kbd">1</span> Relevant, <span class="kbd">0</span> Not relevant, <span class="kbd">&larr;</span> / <span class="kbd">&rarr;</span> Previous / Next posting, <span class="kbd">[</span> / <span class="kbd">]</span> Previous / Next query.</li>
+        </ul>
+      </section>
+
+      <div id="contentArea">
+        <div class="empty-state">Loading relevance pool...</div>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/judge.js"></script>
+</body>
+</html>
