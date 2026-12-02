@@ -1,0 +1,127 @@
+[
+  {
+    "id": "q01",
+    "split": "dev",
+    "text": "I want to build backend APIs and services in Python or Go and learn how production databases scale."
+  },
+  {
+    "id": "q02",
+    "split": "dev",
+    "text": "I enjoy turning messy raw numbers into clear charts and stories that help business teams make decisions."
+  },
+  {
+    "id": "q03",
+    "split": "dev",
+    "text": "I'm looking for a frontend internship where I can work on responsive web interfaces using React and TypeScript."
+  },
+  {
+    "id": "q04",
+    "split": "dev",
+    "text": "I want hands-on experience training predictive models on real customer or product datasets, not just cleaning spreadsheets all summer."
+  },
+  {
+    "id": "q05",
+    "split": "dev",
+    "text": "I'm interested in automating deployments, writing infrastructure code, and keeping cloud services reliable."
+  },
+  {
+    "id": "q06",
+    "split": "test",
+    "text": "I want to build iOS or Android apps that real people use every day, focusing on smooth animations and offline support."
+  },
+  {
+    "id": "q07",
+    "split": "test",
+    "text": "I like digging into user behavior logs to figure out why people drop off and presenting findings to product managers."
+  },
+  {
+    "id": "q08",
+    "split": "test",
+    "text": "I'm a computer engineering student who enjoys low-level programming in C or C++ close to hardware and operating systems."
+  },
+  {
+    "id": "q09",
+    "split": "test",
+    "text": "I want to design ETL pipelines, work with Spark or Airflow, and help maintain a cloud data warehouse."
+  },
+  {
+    "id": "q10",
+    "split": "test",
+    "text": "I'm curious about finding vulnerabilities in web applications, hardening authentication flows, and learning defensive security practices."
+  },
+  {
+    "id": "q11",
+    "split": "test",
+    "text": "I'd love to work on text understanding, search relevance, or building tools powered by large language models."
+  },
+  {
+    "id": "q12",
+    "split": "test",
+    "text": "I enjoy owning features end to end, from designing the database schema and REST endpoints to polishing the UI components that users click on."
+  },
+  {
+    "id": "q13",
+    "split": "test",
+    "text": "I'm really into statistics and running controlled online experiments to measure whether a new feature actually moves the needle."
+  },
+  {
+    "id": "q14",
+    "split": "test",
+    "text": "I want to write automated test suites and build tooling that catches bugs before code ships."
+  },
+  {
+    "id": "q15",
+    "split": "test",
+    "text": "I'm interested in teaching computers to interpret images or video, like object detection, medical imaging, or visual quality inspection."
+  },
+  {
+    "id": "q16",
+    "split": "test",
+    "text": "I want to learn how large-scale distributed systems handle high traffic, message queues, and fault tolerance across microservices in Java or Go."
+  },
+  {
+    "id": "q17",
+    "split": "test",
+    "text": "I enjoy building mathematical models to forecast demand, detect unusual transactions, or estimate risk from historical time series."
+  },
+  {
+    "id": "q18",
+    "split": "test",
+    "text": "I'd like to build internal tools, CLIs, or CI/CD workflows that make other engineers faster."
+  },
+  {
+    "id": "q19",
+    "split": "test",
+    "text": "As a sophomore just getting into data science, I want a supportive team where I can practice Python, SQL, and exploratory analysis on real-world datasets."
+  },
+  {
+    "id": "q20",
+    "split": "test",
+    "text": "I care a lot about making websites fast, intuitive, and accessible for everyone, and collaborating closely with designers."
+  },
+  {
+    "id": "q21",
+    "split": "test",
+    "text": "I want to bridge machine learning and software engineering by packaging models into low-latency APIs and monitoring them in production."
+  },
+  {
+    "id": "q22",
+    "split": "test",
+    "text": "I'm excited about 3D graphics, real-time rendering, or physics simulations."
+  },
+  {
+    "id": "q23",
+    "split": "test",
+    "text": "I want to apply statistical modeling and data visualization to real-world health, climate, or public-sector problems."
+  },
+  {
+    "id": "q24",
+    "split": "test",
+    "text": "I'm fascinated by how databases store, index, and query huge volumes of data efficiently."
+  },
+  {
+    "id": "q25",
+    "split": "test",
+    "text": "I want to work with SQL and dashboards to track revenue, customer retention, and marketing campaign performance."
+  }
+]
