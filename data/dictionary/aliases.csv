@@ -1,0 +1,280 @@
+alias,canonical
+js,JavaScript
+javascript,JavaScript
+es6,JavaScript
+ecmascript,JavaScript
+ts,TypeScript
+typescript,TypeScript
+python,Python
+py,Python
+java,Java
+c,C
+c++,C++
+cpp,C++
+c#,C#
+csharp,C#
+golang,Go
+go,Go
+ruby,Ruby
+php,PHP
+swift,Swift
+kotlin,Kotlin
+scala,Scala
+rust,Rust
+r,R
+matlab,MATLAB
+sas,SAS
+spss,SPSS
+objective-c,Objective-C
+bash,Bash
+shell scripting,Shell Scripting
+powershell,PowerShell
+amazon web services,AWS
+amazon-web-services,AWS
+aws,AWS
+google cloud,GCP
+google cloud platform,GCP
+gcp,GCP
+microsoft azure,Azure
+ms azure,Azure
+azure,Azure
+ml,Machine Learning
+machine learning,Machine Learning
+dl,Deep Learning
+deep learning,Deep Learning
+ai,Artificial Intelligence
+artificial intelligence,Artificial Intelligence
+genai,Generative AI
+gen ai,Generative AI
+generative ai,Generative AI
+nlp,Natural Language Processing
+natural language processing,Natural Language Processing
+computer vision,Computer Vision
+llm,Large Language Models
+llms,Large Language Models
+large language model,Large Language Models
+large language models,Large Language Models
+sklearn,scikit-learn
+scikit-learn,scikit-learn
+scikit learn,scikit-learn
+pytorch,PyTorch
+tensorflow,TensorFlow
+keras,Keras
+pandas,Pandas
+numpy,NumPy
+scipy,SciPy
+opencv,OpenCV
+huggingface,Hugging Face
+hugging face,Hugging Face
+langchain,LangChain
+xgboost,XGBoost
+lightgbm,LightGBM
+spark,Spark
+apache spark,Spark
+pyspark,PySpark
+hadoop,Hadoop
+kafka,Kafka
+apache kafka,Kafka
+airflow,Airflow
+apache airflow,Airflow
+snowflake,Snowflake
+databricks,Databricks
+bigquery,BigQuery
+google bigquery,BigQuery
+sql,SQL
+mysql,MySQL
+postgres,PostgreSQL
+postgresql,PostgreSQL
+nosql,NoSQL
+mongo,MongoDB
+mongodb,MongoDB
+sqlite,SQLite
+dynamodb,DynamoDB
+redis,Redis
+cassandra,Cassandra
+oracle,Oracle
+mssql,SQL Server
+ms sql,SQL Server
+sql server,SQL Server
+microsoft sql server,SQL Server
+elasticsearch,Elasticsearch
+elastic search,Elasticsearch
+react,React
+reactjs,React
+react.js,React
+react native,React Native
+redux,Redux
+vue,Vue.js
+vuejs,Vue.js
+vue.js,Vue.js
+angular,Angular
+angularjs,Angular
+next.js,Next.js
+nextjs,Next.js
+node,Node.js
+nodejs,Node.js
+node.js,Node.js
+express,Express.js
+expressjs,Express.js
+express.js,Express.js
+jquery,jQuery
+html,HTML
+html5,HTML
+css,CSS
+css3,CSS
+sass,Sass
+scss,SCSS
+webpack,Webpack
+graphql,GraphQL
+rest,REST
+restful,REST
+rest api,REST
+rest apis,REST
+restful api,REST
+restful apis,REST
+api,API
+apis,API
+json,JSON
+xml,XML
+django,Django
+flask,Flask
+fastapi,FastAPI
+spring,Spring
+spring boot,Spring Boot
+spring-boot,Spring Boot
+spring mvc,Spring MVC
+spring-mvc,Spring MVC
+laravel,Laravel
+java ee,Java EE
+java-ee,Java EE
+j2ee,Java EE
+.net,.NET
+. net,.NET
+dotnet,.NET
+.net core,.NET Core
+. net core,.NET Core
+asp.net,ASP.NET
+asp .net,ASP.NET
+docker,Docker
+kubernetes,Kubernetes
+k8s,Kubernetes
+terraform,Terraform
+jenkins,Jenkins
+circleci,CircleCI
+prometheus,Prometheus
+git,Git
+github,GitHub
+gitlab,GitLab
+jira,Jira
+maven,Maven
+gradle,Gradle
+junit,JUnit
+pytest,PyTest
+selenium,Selenium
+linux,Linux
+unix,Unix
+windows,Windows
+ci/cd,CI/CD
+ci / cd,CI/CD
+cicd,CI/CD
+devops,DevOps
+mlops,MLOps
+tdd,TDD
+test driven development,TDD
+test-driven development,TDD
+oop,OOP
+object oriented programming,OOP
+object-oriented programming,OOP
+sdlc,SDLC
+software development lifecycle,SDLC
+software development life cycle,SDLC
+qa,Quality Assurance
+quality assurance,Quality Assurance
+bi,Business Intelligence
+business intelligence,Business Intelligence
+powerbi,Power BI
+power bi,Power BI
+microsoft power bi,Power BI
+tableau,Tableau
+looker,Looker
+alteryx,Alteryx
+excel,Excel
+ms excel,Excel
+microsoft excel,Excel
+powerpoint,PowerPoint
+ms powerpoint,PowerPoint
+microsoft powerpoint,PowerPoint
+ms office,Microsoft Office
+microsoft office,Microsoft Office
+agile,Agile
+agile development,Agile
+agile methodologies,Agile
+agile software development,Agile
+scrum,Scrum
+kanban,Kanban
+etl,ETL
+saas,SaaS
+software as a service,SaaS
+iot,IoT
+internet of things,IoT
+ui/ux,UI/UX
+ux/ui,UI/UX
+ux,UX
+user experience,UX
+user-experience,UX
+ui,UI
+user interface,UI
+user-interface,UI
+frontend,Frontend
+front-end,Frontend
+front end,Frontend
+backend,Backend
+back-end,Backend
+back end,Backend
+full-stack,Full-Stack
+full stack,Full-Stack
+fullstack,Full-Stack
+microservices,Microservices
+micro-services,Microservices
+micro services,Microservices
+web services,Web Services
+web-services,Web Services
+infrastructure as code,Infrastructure as Code
+infrastructure-as-code,Infrastructure as Code
+iac,Infrastructure as Code
+version control,Version Control
+source control,Version Control
+automated testing,Automated Testing
+test automation,Automated Testing
+unit testing,Unit Testing
+unit tests,Unit Testing
+continuous integration,Continuous Integration
+continuous delivery,Continuous Delivery
+continuous deployment,Continuous Deployment
+computer science,Computer Science
+data science,Data Science
+data analytics,Data Analytics
+data structures,Data Structures
+algorithms,Algorithms
+statistics,Statistics
+software engineering,Software Engineering
+software development,Software Development
+web development,Web Development
+cloud computing,Cloud Computing
+databases,Databases
+database,Databases
+relational databases,Relational Databases
+data warehouse,Data Warehouse
+big data,Big Data
+project management,Project Management
+product management,Product Management
+information technology,Information Technology
+cybersecurity,Cybersecurity
+cyber security,Cybersecurity
+information security,Information Security
+design patterns,Design Patterns
+pair programming,Pair Programming
+code reviews,Code Reviews
+code review,Code Reviews
+english,English
+german,German
