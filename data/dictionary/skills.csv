@@ -1,0 +1,673 @@
+term,label
+Python,KNOWLEDGE
+Java,KNOWLEDGE
+JavaScript,KNOWLEDGE
+TypeScript,KNOWLEDGE
+C++,KNOWLEDGE
+C#,KNOWLEDGE
+C,KNOWLEDGE
+C/C++,KNOWLEDGE
+R,KNOWLEDGE
+Go,KNOWLEDGE
+Golang,KNOWLEDGE
+Ruby,KNOWLEDGE
+PHP,KNOWLEDGE
+Swift,KNOWLEDGE
+Kotlin,KNOWLEDGE
+Scala,KNOWLEDGE
+Rust,KNOWLEDGE
+Perl,KNOWLEDGE
+Dart,KNOWLEDGE
+MATLAB,KNOWLEDGE
+Julia,KNOWLEDGE
+Objective-C,KNOWLEDGE
+Bash,KNOWLEDGE
+PowerShell,KNOWLEDGE
+Shell,KNOWLEDGE
+Shell scripting,KNOWLEDGE
+Groovy,KNOWLEDGE
+Elixir,KNOWLEDGE
+Clojure,KNOWLEDGE
+Haskell,KNOWLEDGE
+F#,KNOWLEDGE
+Assembly,KNOWLEDGE
+Solidity,KNOWLEDGE
+VBA,KNOWLEDGE
+Verilog,KNOWLEDGE
+VHDL,KNOWLEDGE
+Fortran,KNOWLEDGE
+Lua,KNOWLEDGE
+Apex,KNOWLEDGE
+SQL,KNOWLEDGE
+PL/SQL,KNOWLEDGE
+T-SQL,KNOWLEDGE
+NoSQL,KNOWLEDGE
+HTML,KNOWLEDGE
+HTML5,KNOWLEDGE
+CSS,KNOWLEDGE
+CSS3,KNOWLEDGE
+SCSS,KNOWLEDGE
+SASS,KNOWLEDGE
+Less,KNOWLEDGE
+XML,KNOWLEDGE
+JSON,KNOWLEDGE
+YAML,KNOWLEDGE
+GraphQL,KNOWLEDGE
+Markdown,KNOWLEDGE
+LaTeX,KNOWLEDGE
+ES6,KNOWLEDGE
+Java 8,KNOWLEDGE
+Java 11,KNOWLEDGE
+Core Java,KNOWLEDGE
+Java EE,KNOWLEDGE
+Java-EE,KNOWLEDGE
+J2EE,KNOWLEDGE
+React,KNOWLEDGE
+ReactJS,KNOWLEDGE
+React.js,KNOWLEDGE
+React JS,KNOWLEDGE
+React Native,KNOWLEDGE
+Angular,KNOWLEDGE
+AngularJS,KNOWLEDGE
+Vue,KNOWLEDGE
+Vue.js,KNOWLEDGE
+VueJS,KNOWLEDGE
+Vuex,KNOWLEDGE
+Next.js,KNOWLEDGE
+NextJS,KNOWLEDGE
+Nuxt.js,KNOWLEDGE
+Svelte,KNOWLEDGE
+Redux,KNOWLEDGE
+jQuery,KNOWLEDGE
+Bootstrap,KNOWLEDGE
+Tailwind,KNOWLEDGE
+Tailwind CSS,KNOWLEDGE
+Node.js,KNOWLEDGE
+NodeJS,KNOWLEDGE
+Express.js,KNOWLEDGE
+ExpressJS,KNOWLEDGE
+NestJS,KNOWLEDGE
+Django,KNOWLEDGE
+Flask,KNOWLEDGE
+FastAPI,KNOWLEDGE
+Spring,KNOWLEDGE
+Spring Boot,KNOWLEDGE
+Spring MVC,KNOWLEDGE
+Spring-MVC,KNOWLEDGE
+SpringBoot,KNOWLEDGE
+Hibernate,KNOWLEDGE
+.NET,KNOWLEDGE
+. NET,KNOWLEDGE
+.NET Core,KNOWLEDGE
+. NET Core,KNOWLEDGE
+ASP.NET,KNOWLEDGE
+ASP.NET Core,KNOWLEDGE
+Ruby on Rails,KNOWLEDGE
+Laravel,KNOWLEDGE
+Symfony,KNOWLEDGE
+gRPC,KNOWLEDGE
+REST,KNOWLEDGE
+RESTful,KNOWLEDGE
+REST API,KNOWLEDGE
+REST APIs,KNOWLEDGE
+WebSockets,KNOWLEDGE
+WebSocket,KNOWLEDGE
+WebRTC,KNOWLEDGE
+WebGL,KNOWLEDGE
+OpenGL,KNOWLEDGE
+Electron,KNOWLEDGE
+Flutter,KNOWLEDGE
+Android,KNOWLEDGE
+iOS,KNOWLEDGE
+SwiftUI,KNOWLEDGE
+UIKit,KNOWLEDGE
+Jetpack Compose,KNOWLEDGE
+Xamarin,KNOWLEDGE
+WPF,KNOWLEDGE
+Blazor,KNOWLEDGE
+WordPress,KNOWLEDGE
+Drupal,KNOWLEDGE
+Webpack,KNOWLEDGE
+Vite,KNOWLEDGE
+Babel,KNOWLEDGE
+Maven,KNOWLEDGE
+Gradle,KNOWLEDGE
+npm,KNOWLEDGE
+Yarn,KNOWLEDGE
+JUnit,KNOWLEDGE
+PyTest,KNOWLEDGE
+Jest,KNOWLEDGE
+Mocha,KNOWLEDGE
+Cypress,KNOWLEDGE
+Selenium,KNOWLEDGE
+Playwright,KNOWLEDGE
+Puppeteer,KNOWLEDGE
+Postman,KNOWLEDGE
+Swagger,KNOWLEDGE
+OpenAPI,KNOWLEDGE
+Storybook,KNOWLEDGE
+SAPUI5,KNOWLEDGE
+MySQL,KNOWLEDGE
+PostgreSQL,KNOWLEDGE
+Postgres,KNOWLEDGE
+SQLite,KNOWLEDGE
+Oracle,KNOWLEDGE
+Oracle Database,KNOWLEDGE
+SQL Server,KNOWLEDGE
+Microsoft SQL Server,KNOWLEDGE
+MS SQL,KNOWLEDGE
+MSSQL,KNOWLEDGE
+MariaDB,KNOWLEDGE
+MongoDB,KNOWLEDGE
+Redis,KNOWLEDGE
+Cassandra,KNOWLEDGE
+DynamoDB,KNOWLEDGE
+Elasticsearch,KNOWLEDGE
+Elastic Search,KNOWLEDGE
+OpenSearch,KNOWLEDGE
+Neo4j,KNOWLEDGE
+Snowflake,KNOWLEDGE
+BigQuery,KNOWLEDGE
+Redshift,KNOWLEDGE
+Amazon Redshift,KNOWLEDGE
+Databricks,KNOWLEDGE
+ClickHouse,KNOWLEDGE
+Firebase,KNOWLEDGE
+Firestore,KNOWLEDGE
+Supabase,KNOWLEDGE
+Cosmos DB,KNOWLEDGE
+Couchbase,KNOWLEDGE
+InfluxDB,KNOWLEDGE
+Memcached,KNOWLEDGE
+Hive,KNOWLEDGE
+HBase,KNOWLEDGE
+Presto,KNOWLEDGE
+Trino,KNOWLEDGE
+Teradata,KNOWLEDGE
+relational databases,KNOWLEDGE
+data warehouse,KNOWLEDGE
+data warehouses,KNOWLEDGE
+data lake,KNOWLEDGE
+data lakes,KNOWLEDGE
+SQLAlchemy,KNOWLEDGE
+ORM,KNOWLEDGE
+AWS,KNOWLEDGE
+Amazon Web Services,KNOWLEDGE
+amazon-web-services,KNOWLEDGE
+Azure,KNOWLEDGE
+Microsoft Azure,KNOWLEDGE
+GCP,KNOWLEDGE
+Google Cloud,KNOWLEDGE
+Google Cloud Platform,KNOWLEDGE
+Docker,KNOWLEDGE
+Kubernetes,KNOWLEDGE
+K8s,KNOWLEDGE
+Helm,KNOWLEDGE
+Terraform,KNOWLEDGE
+Ansible,KNOWLEDGE
+Puppet,KNOWLEDGE
+Chef,KNOWLEDGE
+Salt,KNOWLEDGE
+Jenkins,KNOWLEDGE
+GitLab,KNOWLEDGE
+GitLab CI,KNOWLEDGE
+GitHub,KNOWLEDGE
+GitHub Actions,KNOWLEDGE
+Bitbucket,KNOWLEDGE
+CircleCI,KNOWLEDGE
+Travis CI,KNOWLEDGE
+TeamCity,KNOWLEDGE
+Azure DevOps,KNOWLEDGE
+CI/CD,KNOWLEDGE
+CI/CD pipelines,KNOWLEDGE
+CI,KNOWLEDGE
+CD,KNOWLEDGE
+continuous integration,KNOWLEDGE
+continuous delivery,KNOWLEDGE
+continuous deployment,KNOWLEDGE
+DevOps,KNOWLEDGE
+DevSecOps,KNOWLEDGE
+MLOps,KNOWLEDGE
+DataOps,KNOWLEDGE
+GitOps,KNOWLEDGE
+SRE,KNOWLEDGE
+site reliability engineering,KNOWLEDGE
+Linux,KNOWLEDGE
+Unix,KNOWLEDGE
+Ubuntu,KNOWLEDGE
+CentOS,KNOWLEDGE
+Red Hat,KNOWLEDGE
+Windows,KNOWLEDGE
+macOS,KNOWLEDGE
+Nginx,KNOWLEDGE
+Apache,KNOWLEDGE
+Tomcat,KNOWLEDGE
+Kafka,KNOWLEDGE
+Apache Kafka,KNOWLEDGE
+RabbitMQ,KNOWLEDGE
+ActiveMQ,KNOWLEDGE
+Prometheus,KNOWLEDGE
+Grafana,KNOWLEDGE
+Datadog,KNOWLEDGE
+Splunk,KNOWLEDGE
+New Relic,KNOWLEDGE
+Elastic Stack,KNOWLEDGE
+Logstash,KNOWLEDGE
+Kibana,KNOWLEDGE
+CloudFormation,KNOWLEDGE
+CloudWatch,KNOWLEDGE
+EC2,KNOWLEDGE
+ECS,KNOWLEDGE
+EKS,KNOWLEDGE
+S3,KNOWLEDGE
+AWS Lambda,KNOWLEDGE
+RDS,KNOWLEDGE
+IAM,KNOWLEDGE
+VPC,KNOWLEDGE
+SNS,KNOWLEDGE
+SQS,KNOWLEDGE
+SageMaker,KNOWLEDGE
+serverless,KNOWLEDGE
+OpenShift,KNOWLEDGE
+OpenStack,KNOWLEDGE
+VMware,KNOWLEDGE
+Vagrant,KNOWLEDGE
+Cloudflare,KNOWLEDGE
+CDN,KNOWLEDGE
+microservices,KNOWLEDGE
+containerization,KNOWLEDGE
+infrastructure as code,KNOWLEDGE
+infrastructure-as-code,KNOWLEDGE
+configuration management,KNOWLEDGE
+version control,KNOWLEDGE
+Git,KNOWLEDGE
+SVN,KNOWLEDGE
+Subversion,KNOWLEDGE
+Jira,KNOWLEDGE
+Confluence,KNOWLEDGE
+ServiceNow,KNOWLEDGE
+Sentry,KNOWLEDGE
+PagerDuty,KNOWLEDGE
+SonarQube,KNOWLEDGE
+Artifactory,KNOWLEDGE
+CMake,KNOWLEDGE
+cloud computing,KNOWLEDGE
+cloud services,KNOWLEDGE
+cloud platforms,KNOWLEDGE
+public cloud,KNOWLEDGE
+machine learning,KNOWLEDGE
+deep learning,KNOWLEDGE
+artificial intelligence,KNOWLEDGE
+AI,KNOWLEDGE
+ML,KNOWLEDGE
+natural language processing,KNOWLEDGE
+NLP,KNOWLEDGE
+computer vision,KNOWLEDGE
+reinforcement learning,KNOWLEDGE
+generative AI,KNOWLEDGE
+GenAI,KNOWLEDGE
+large language models,KNOWLEDGE
+LLMs,KNOWLEDGE
+LLM,KNOWLEDGE
+RAG,KNOWLEDGE
+data science,KNOWLEDGE
+data analytics,KNOWLEDGE
+data engineering,KNOWLEDGE
+data analysis,KNOWLEDGE
+data visualization,KNOWLEDGE
+data mining,KNOWLEDGE
+data modeling,KNOWLEDGE
+data pipelines,KNOWLEDGE
+data management,KNOWLEDGE
+big data,KNOWLEDGE
+business intelligence,KNOWLEDGE
+BI,KNOWLEDGE
+ETL,KNOWLEDGE
+ELT,KNOWLEDGE
+A/B testing,KNOWLEDGE
+statistical analysis,KNOWLEDGE
+statistical modeling,KNOWLEDGE
+predictive modeling,KNOWLEDGE
+time series,KNOWLEDGE
+time series analysis,KNOWLEDGE
+neural networks,KNOWLEDGE
+PyTorch,KNOWLEDGE
+TensorFlow,KNOWLEDGE
+Keras,KNOWLEDGE
+scikit-learn,KNOWLEDGE
+sklearn,KNOWLEDGE
+NumPy,KNOWLEDGE
+SciPy,KNOWLEDGE
+Pandas,KNOWLEDGE
+Polars,KNOWLEDGE
+Matplotlib,KNOWLEDGE
+Seaborn,KNOWLEDGE
+Plotly,KNOWLEDGE
+Statsmodels,KNOWLEDGE
+XGBoost,KNOWLEDGE
+LightGBM,KNOWLEDGE
+CatBoost,KNOWLEDGE
+HuggingFace,KNOWLEDGE
+Hugging Face,KNOWLEDGE
+LangChain,KNOWLEDGE
+OpenCV,KNOWLEDGE
+NLTK,KNOWLEDGE
+spaCy,KNOWLEDGE
+Gensim,KNOWLEDGE
+PySpark,KNOWLEDGE
+Spark,KNOWLEDGE
+Apache Spark,KNOWLEDGE
+Hadoop,KNOWLEDGE
+Apache Hadoop,KNOWLEDGE
+MapReduce,KNOWLEDGE
+Airflow,KNOWLEDGE
+Apache Airflow,KNOWLEDGE
+dbt,KNOWLEDGE
+Apache Flink,KNOWLEDGE
+Apache Beam,KNOWLEDGE
+Apache NiFi,KNOWLEDGE
+Looker,KNOWLEDGE
+Tableau,KNOWLEDGE
+Power BI,KNOWLEDGE
+PowerBI,KNOWLEDGE
+Qlik,KNOWLEDGE
+QlikView,KNOWLEDGE
+Alteryx,KNOWLEDGE
+Excel,KNOWLEDGE
+Microsoft Excel,KNOWLEDGE
+MS Excel,KNOWLEDGE
+Google Analytics,KNOWLEDGE
+SAS,KNOWLEDGE
+SPSS,KNOWLEDGE
+Stata,KNOWLEDGE
+RStudio,KNOWLEDGE
+Jupyter,KNOWLEDGE
+Jupyter Notebook,KNOWLEDGE
+MLflow,KNOWLEDGE
+Kubeflow,KNOWLEDGE
+Dask,KNOWLEDGE
+feature engineering,KNOWLEDGE
+prompt engineering,KNOWLEDGE
+anomaly detection,KNOWLEDGE
+recommendation systems,KNOWLEDGE
+information retrieval,KNOWLEDGE
+linear algebra,KNOWLEDGE
+statistics,KNOWLEDGE
+econometrics,KNOWLEDGE
+operations research,KNOWLEDGE
+TCP/IP,KNOWLEDGE
+HTTP,KNOWLEDGE
+HTTPS,KNOWLEDGE
+DNS,KNOWLEDGE
+DHCP,KNOWLEDGE
+VPN,KNOWLEDGE
+SSH,KNOWLEDGE
+SSL,KNOWLEDGE
+TLS,KNOWLEDGE
+MPLS,KNOWLEDGE
+VoIP,KNOWLEDGE
+OAuth,KNOWLEDGE
+OAuth2,KNOWLEDGE
+SAML,KNOWLEDGE
+JWT,KNOWLEDGE
+PKI,KNOWLEDGE
+Active Directory,KNOWLEDGE
+LDAP,KNOWLEDGE
+cybersecurity,KNOWLEDGE
+information security,KNOWLEDGE
+IT security,KNOWLEDGE
+network security,KNOWLEDGE
+cloud security,KNOWLEDGE
+application security,KNOWLEDGE
+AppSec,KNOWLEDGE
+penetration testing,KNOWLEDGE
+cryptography,KNOWLEDGE
+SIEM,KNOWLEDGE
+GDPR,KNOWLEDGE
+HIPAA,KNOWLEDGE
+embedded systems,KNOWLEDGE
+firmware,KNOWLEDGE
+RTOS,KNOWLEDGE
+FPGA,KNOWLEDGE
+ASIC,KNOWLEDGE
+IoT,KNOWLEDGE
+Internet of Things,KNOWLEDGE
+robotics,KNOWLEDGE
+CAD,KNOWLEDGE
+AutoCAD,KNOWLEDGE
+SolidWorks,KNOWLEDGE
+LabVIEW,KNOWLEDGE
+GIS,KNOWLEDGE
+ArcGIS,KNOWLEDGE
+QGIS,KNOWLEDGE
+multithreading,KNOWLEDGE
+distributed systems,KNOWLEDGE
+operating systems,KNOWLEDGE
+computer networks,KNOWLEDGE
+computer architecture,KNOWLEDGE
+algorithms,KNOWLEDGE
+data structures,KNOWLEDGE
+Agile,KNOWLEDGE
+Agile methodologies,KNOWLEDGE
+Agile development,KNOWLEDGE
+Agile software development,KNOWLEDGE
+Scrum,KNOWLEDGE
+Kanban,KNOWLEDGE
+Waterfall,KNOWLEDGE
+SDLC,KNOWLEDGE
+software development lifecycle,KNOWLEDGE
+TDD,KNOWLEDGE
+test driven development,KNOWLEDGE
+test-driven development,KNOWLEDGE
+BDD,KNOWLEDGE
+DDD,KNOWLEDGE
+OOP,KNOWLEDGE
+object-oriented programming,KNOWLEDGE
+functional programming,KNOWLEDGE
+design patterns,KNOWLEDGE
+software architecture,KNOWLEDGE
+system design,KNOWLEDGE
+application architecture,KNOWLEDGE
+unit testing,KNOWLEDGE
+integration testing,KNOWLEDGE
+automated testing,KNOWLEDGE
+test automation,KNOWLEDGE
+QA,KNOWLEDGE
+quality assurance,KNOWLEDGE
+code reviews,KNOWLEDGE
+pair programming,KNOWLEDGE
+software engineering,KNOWLEDGE
+software development,KNOWLEDGE
+web development,KNOWLEDGE
+mobile development,KNOWLEDGE
+frontend,KNOWLEDGE
+front-end,KNOWLEDGE
+backend,KNOWLEDGE
+back-end,KNOWLEDGE
+full stack,KNOWLEDGE
+full-stack,KNOWLEDGE
+UI,KNOWLEDGE
+UX,KNOWLEDGE
+UI/UX,KNOWLEDGE
+user interface,KNOWLEDGE
+user-interface,KNOWLEDGE
+user experience,KNOWLEDGE
+user-experience,KNOWLEDGE
+Figma,KNOWLEDGE
+Sketch,KNOWLEDGE
+Adobe XD,KNOWLEDGE
+InDesign,KNOWLEDGE
+Photoshop,KNOWLEDGE
+Illustrator,KNOWLEDGE
+product management,KNOWLEDGE
+project management,KNOWLEDGE
+change management,KNOWLEDGE
+risk management,KNOWLEDGE
+stakeholder management,KNOWLEDGE
+business analysis,KNOWLEDGE
+supply chain management,KNOWLEDGE
+SaaS,KNOWLEDGE
+PaaS,KNOWLEDGE
+IaaS,KNOWLEDGE
+ERP,KNOWLEDGE
+CRM,KNOWLEDGE
+SAP,KNOWLEDGE
+Salesforce,KNOWLEDGE
+HubSpot,KNOWLEDGE
+Workday,KNOWLEDGE
+NetSuite,KNOWLEDGE
+SharePoint,KNOWLEDGE
+MS Office,KNOWLEDGE
+Microsoft Office,KNOWLEDGE
+Microsoft Word,KNOWLEDGE
+PowerPoint,KNOWLEDGE
+Microsoft PowerPoint,KNOWLEDGE
+Visio,KNOWLEDGE
+Google Workspace,KNOWLEDGE
+Trello,KNOWLEDGE
+Asana,KNOWLEDGE
+Notion,KNOWLEDGE
+Airtable,KNOWLEDGE
+ClickUp,KNOWLEDGE
+Unity,KNOWLEDGE
+Unreal Engine,KNOWLEDGE
+API,KNOWLEDGE
+APIs,KNOWLEDGE
+web services,KNOWLEDGE
+web-services,KNOWLEDGE
+Computer Science,KNOWLEDGE
+Computer Engineering,KNOWLEDGE
+Information Technology,KNOWLEDGE
+Information Systems,KNOWLEDGE
+Electrical Engineering,KNOWLEDGE
+Mechanical Engineering,KNOWLEDGE
+Industrial Engineering,KNOWLEDGE
+Chemical Engineering,KNOWLEDGE
+Biomedical Engineering,KNOWLEDGE
+Aerospace Engineering,KNOWLEDGE
+Civil Engineering,KNOWLEDGE
+Mathematics,KNOWLEDGE
+Applied Mathematics,KNOWLEDGE
+Physics,KNOWLEDGE
+Economics,KNOWLEDGE
+Finance,KNOWLEDGE
+Financial Services,KNOWLEDGE
+Financial Technology,KNOWLEDGE
+FinTech,KNOWLEDGE
+Accounting,KNOWLEDGE
+Business Administration,KNOWLEDGE
+Bioinformatics,KNOWLEDGE
+Biotechnology,KNOWLEDGE
+Biology,KNOWLEDGE
+Chemistry,KNOWLEDGE
+Neuroscience,KNOWLEDGE
+Cognitive Science,KNOWLEDGE
+Human-Computer Interaction,KNOWLEDGE
+English,KNOWLEDGE
+Spanish,KNOWLEDGE
+French,KNOWLEDGE
+German,KNOWLEDGE
+Mandarin,KNOWLEDGE
+Japanese,KNOWLEDGE
+Danish,KNOWLEDGE
+Dutch,KNOWLEDGE
+communication skills,SKILL
+verbal communication,SKILL
+written communication,SKILL
+verbal and written communication,SKILL
+written and verbal communication,SKILL
+interpersonal skills,SKILL
+presentation skills,SKILL
+collaboration skills,SKILL
+analytical skills,SKILL
+problem solving,SKILL
+problem-solving,SKILL
+problem solving skills,SKILL
+problem-solving skills,SKILL
+problem solver,SKILL
+critical thinking,SKILL
+leadership skills,SKILL
+organizational skills,SKILL
+time management,SKILL
+attention to detail,SKILL
+detail-oriented,SKILL
+detail oriented,SKILL
+team player,SKILL
+work independently,SKILL
+working independently,SKILL
+work in a team,SKILL
+working in a team,SKILL
+work collaboratively,SKILL
+cross-functional collaboration,SKILL
+self-starter,SKILL
+self-motivated,SKILL
+self-driven,SKILL
+proactive,SKILL
+adaptability,SKILL
+fast learner,SKILL
+quick learner,SKILL
+eager to learn,SKILL
+eagerness to learn,SKILL
+willingness to learn,SKILL
+continuous learning,SKILL
+multitasking,SKILL
+decision making,SKILL
+decision-making,SKILL
+conflict resolution,SKILL
+mentoring,SKILL
+troubleshooting,SKILL
+debugging,SKILL
+root cause analysis,SKILL
+technical writing,SKILL
+technical documentation,SKILL
+requirements gathering,SKILL
+requirements analysis,SKILL
+strategic thinking,SKILL
+creative thinking,SKILL
+design thinking,SKILL
+analytical thinking,SKILL
+data cleaning,SKILL
+data wrangling,SKILL
+exploratory data analysis,SKILL
+build dashboards,SKILL
+building dashboards,SKILL
+write clean code,SKILL
+writing clean code,SKILL
+write unit tests,SKILL
+writing unit tests,SKILL
+solve complex problems,SKILL
+solving complex problems,SKILL
+performance optimization,SKILL
+performance tuning,SKILL
+web scraping,SKILL
+database design,SKILL
+query optimization,SKILL
+API design,SKILL
+software design,SKILL
+software testing,SKILL
+system administration,SKILL
+incident response,SKILL
+capacity planning,SKILL
+release management,SKILL
+technical support,SKILL
+user research,SKILL
+usability testing,SKILL
+wireframing,SKILL
+prototyping,SKILL
+hypothesis testing,SKILL
+literature review,SKILL
+data storytelling,SKILL
+hands-on,SKILL
+solution-oriented,SKILL
+results-oriented,SKILL
+team spirit,SKILL
+positive attitude,SKILL
+passionate,SKILL
+motivated,SKILL
+pragmatic,SKILL
+curious,SKILL
+analytical,SKILL
+communicator,SKILL
+programming,SKILL
+coding,SKILL
+scripting,SKILL
