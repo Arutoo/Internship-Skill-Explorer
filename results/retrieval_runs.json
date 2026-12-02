@@ -1,0 +1,4120 @@
+{
+  "k": 5,
+  "num_postings": 142,
+  "systems": {
+    "tfidf_doc": {
+      "model_name": "tfidf_doc"
+    },
+    "tfidf_passage": {
+      "model_name": "tfidf_passage"
+    },
+    "sbert": {
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1"
+    }
+  },
+  "queries": [
+    {
+      "id": "q01",
+      "split": "dev",
+      "text": "I want to build backend APIs and services in Python or Go and learn how production databases scale."
+    },
+    {
+      "id": "q02",
+      "split": "dev",
+      "text": "I enjoy turning messy raw numbers into clear charts and stories that help business teams make decisions."
+    },
+    {
+      "id": "q03",
+      "split": "dev",
+      "text": "I'm looking for a frontend internship where I can work on responsive web interfaces using React and TypeScript."
+    },
+    {
+      "id": "q04",
+      "split": "dev",
+      "text": "I want hands-on experience training predictive models on real customer or product datasets, not just cleaning spreadsheets all summer."
+    },
+    {
+      "id": "q05",
+      "split": "dev",
+      "text": "I'm interested in automating deployments, writing infrastructure code, and keeping cloud services reliable."
+    },
+    {
+      "id": "q06",
+      "split": "test",
+      "text": "I want to build iOS or Android apps that real people use every day, focusing on smooth animations and offline support."
+    },
+    {
+      "id": "q07",
+      "split": "test",
+      "text": "I like digging into user behavior logs to figure out why people drop off and presenting findings to product managers."
+    },
+    {
+      "id": "q08",
+      "split": "test",
+      "text": "I'm a computer engineering student who enjoys low-level programming in C or C++ close to hardware and operating systems."
+    },
+    {
+      "id": "q09",
+      "split": "test",
+      "text": "I want to design ETL pipelines, work with Spark or Airflow, and help maintain a cloud data warehouse."
+    },
+    {
+      "id": "q10",
+      "split": "test",
+      "text": "I'm curious about finding vulnerabilities in web applications, hardening authentication flows, and learning defensive security practices."
+    },
+    {
+      "id": "q11",
+      "split": "test",
+      "text": "I'd love to work on text understanding, search relevance, or building tools powered by large language models."
+    },
+    {
+      "id": "q12",
+      "split": "test",
+      "text": "I enjoy owning features end to end, from designing the database schema and REST endpoints to polishing the UI components that users click on."
+    },
+    {
+      "id": "q13",
+      "split": "test",
+      "text": "I'm really into statistics and running controlled online experiments to measure whether a new feature actually moves the needle."
+    },
+    {
+      "id": "q14",
+      "split": "test",
+      "text": "I want to write automated test suites and build tooling that catches bugs before code ships."
+    },
+    {
+      "id": "q15",
+      "split": "test",
+      "text": "I'm interested in teaching computers to interpret images or video, like object detection, medical imaging, or visual quality inspection."
+    },
+    {
+      "id": "q16",
+      "split": "test",
+      "text": "I want to learn how large-scale distributed systems handle high traffic, message queues, and fault tolerance across microservices in Java or Go."
+    },
+    {
+      "id": "q17",
+      "split": "test",
+      "text": "I enjoy building mathematical models to forecast demand, detect unusual transactions, or estimate risk from historical time series."
+    },
+    {
+      "id": "q18",
+      "split": "test",
+      "text": "I'd like to build internal tools, CLIs, or CI/CD workflows that make other engineers faster."
+    },
+    {
+      "id": "q19",
+      "split": "test",
+      "text": "As a sophomore just getting into data science, I want a supportive team where I can practice Python, SQL, and exploratory analysis on real-world datasets."
+    },
+    {
+      "id": "q20",
+      "split": "test",
+      "text": "I care a lot about making websites fast, intuitive, and accessible for everyone, and collaborating closely with designers."
+    },
+    {
+      "id": "q21",
+      "split": "test",
+      "text": "I want to bridge machine learning and software engineering by packaging models into low-latency APIs and monitoring them in production."
+    },
+    {
+      "id": "q22",
+      "split": "test",
+      "text": "I'm excited about 3D graphics, real-time rendering, or physics simulations."
+    },
+    {
+      "id": "q23",
+      "split": "test",
+      "text": "I want to apply statistical modeling and data visualization to real-world health, climate, or public-sector problems."
+    },
+    {
+      "id": "q24",
+      "split": "test",
+      "text": "I'm fascinated by how databases store, index, and query huge volumes of data efficiently."
+    },
+    {
+      "id": "q25",
+      "split": "test",
+      "text": "I want to work with SQL and dashboards to track revenue, customer retention, and marketing campaign performance."
+    }
+  ],
+  "runs": [
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q01",
+      "split": "dev",
+      "query": "I want to build backend APIs and services in Python or Go and learn how production databases scale.",
+      "ranked_ids": [
+        "3904710813",
+        "3899520616",
+        "3902745810",
+        "3905360656",
+        "3903838894"
+      ],
+      "scores": [
+        0.086346,
+        0.046484,
+        0.041608,
+        0.039976,
+        0.039466
+      ],
+      "hits": [
+        {
+          "posting_id": "3904710813",
+          "score": 0.086346,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3899520616",
+          "score": 0.046484,
+          "start": 2509,
+          "end": 3348
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.041608,
+          "start": 511,
+          "end": 1147
+        },
+        {
+          "posting_id": "3905360656",
+          "score": 0.039976,
+          "start": 3096,
+          "end": 3803
+        },
+        {
+          "posting_id": "3903838894",
+          "score": 0.039466,
+          "start": 1787,
+          "end": 2505
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q02",
+      "split": "dev",
+      "query": "I enjoy turning messy raw numbers into clear charts and stories that help business teams make decisions.",
+      "ranked_ids": [
+        "3901983526",
+        "3901182095",
+        "3891803982",
+        "3905300909",
+        "3889282670"
+      ],
+      "scores": [
+        0.048534,
+        0.038455,
+        0.034871,
+        0.031585,
+        0.031049
+      ],
+      "hits": [
+        {
+          "posting_id": "3901983526",
+          "score": 0.048534,
+          "start": 2487,
+          "end": 3000
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.038455,
+          "start": 2550,
+          "end": 3294
+        },
+        {
+          "posting_id": "3891803982",
+          "score": 0.034871,
+          "start": 4562,
+          "end": 5267
+        },
+        {
+          "posting_id": "3905300909",
+          "score": 0.031585,
+          "start": 832,
+          "end": 1655
+        },
+        {
+          "posting_id": "3889282670",
+          "score": 0.031049,
+          "start": 4905,
+          "end": 5592
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q03",
+      "split": "dev",
+      "query": "I'm looking for a frontend internship where I can work on responsive web interfaces using React and TypeScript.",
+      "ranked_ids": [
+        "3904412929",
+        "3901981534",
+        "3904981902",
+        "3902745810",
+        "3870389946"
+      ],
+      "scores": [
+        0.133939,
+        0.079646,
+        0.052624,
+        0.050498,
+        0.045481
+      ],
+      "hits": [
+        {
+          "posting_id": "3904412929",
+          "score": 0.133939,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.079646,
+          "start": 0,
+          "end": 646
+        },
+        {
+          "posting_id": "3904981902",
+          "score": 0.052624,
+          "start": 1447,
+          "end": 2213
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.050498,
+          "start": 511,
+          "end": 1147
+        },
+        {
+          "posting_id": "3870389946",
+          "score": 0.045481,
+          "start": 0,
+          "end": 822
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q04",
+      "split": "dev",
+      "query": "I want hands-on experience training predictive models on real customer or product datasets, not just cleaning spreadsheets all summer.",
+      "ranked_ids": [
+        "2735151240",
+        "3901182095",
+        "3901154660",
+        "3898177352",
+        "3905605787"
+      ],
+      "scores": [
+        0.06334,
+        0.05966,
+        0.054823,
+        0.05293,
+        0.052438
+      ],
+      "hits": [
+        {
+          "posting_id": "2735151240",
+          "score": 0.06334,
+          "start": 0,
+          "end": 756
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.05966,
+          "start": 3836,
+          "end": 4698
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.054823,
+          "start": 3926,
+          "end": 4533
+        },
+        {
+          "posting_id": "3898177352",
+          "score": 0.05293,
+          "start": 2059,
+          "end": 2957
+        },
+        {
+          "posting_id": "3905605787",
+          "score": 0.052438,
+          "start": 557,
+          "end": 1275
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q05",
+      "split": "dev",
+      "query": "I'm interested in automating deployments, writing infrastructure code, and keeping cloud services reliable.",
+      "ranked_ids": [
+        "3904722200",
+        "3902831409",
+        "3894568283",
+        "3903467710",
+        "3890895943"
+      ],
+      "scores": [
+        0.080975,
+        0.052423,
+        0.050384,
+        0.034569,
+        0.029297
+      ],
+      "hits": [
+        {
+          "posting_id": "3904722200",
+          "score": 0.080975,
+          "start": 1484,
+          "end": 2271
+        },
+        {
+          "posting_id": "3902831409",
+          "score": 0.052423,
+          "start": 2081,
+          "end": 2951
+        },
+        {
+          "posting_id": "3894568283",
+          "score": 0.050384,
+          "start": 1258,
+          "end": 2096
+        },
+        {
+          "posting_id": "3903467710",
+          "score": 0.034569,
+          "start": 4319,
+          "end": 5125
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.029297,
+          "start": 2035,
+          "end": 2643
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q06",
+      "split": "test",
+      "query": "I want to build iOS or Android apps that real people use every day, focusing on smooth animations and offline support.",
+      "ranked_ids": [
+        "3901981534",
+        "3905318852",
+        "3901358547",
+        "3903877729",
+        "3870389946"
+      ],
+      "scores": [
+        0.080613,
+        0.059816,
+        0.040693,
+        0.040021,
+        0.03704
+      ],
+      "hits": [
+        {
+          "posting_id": "3901981534",
+          "score": 0.080613,
+          "start": 964,
+          "end": 1823
+        },
+        {
+          "posting_id": "3905318852",
+          "score": 0.059816,
+          "start": 3098,
+          "end": 3975
+        },
+        {
+          "posting_id": "3901358547",
+          "score": 0.040693,
+          "start": 914,
+          "end": 1587
+        },
+        {
+          "posting_id": "3903877729",
+          "score": 0.040021,
+          "start": 1201,
+          "end": 1908
+        },
+        {
+          "posting_id": "3870389946",
+          "score": 0.03704,
+          "start": 0,
+          "end": 822
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q07",
+      "split": "test",
+      "query": "I like digging into user behavior logs to figure out why people drop off and presenting findings to product managers.",
+      "ranked_ids": [
+        "3885871137",
+        "3903803233",
+        "3904512313",
+        "3904390729",
+        "3891852983"
+      ],
+      "scores": [
+        0.084037,
+        0.03716,
+        0.035494,
+        0.034992,
+        0.033699
+      ],
+      "hits": [
+        {
+          "posting_id": "3885871137",
+          "score": 0.084037,
+          "start": 450,
+          "end": 1259
+        },
+        {
+          "posting_id": "3903803233",
+          "score": 0.03716,
+          "start": 2581,
+          "end": 3034
+        },
+        {
+          "posting_id": "3904512313",
+          "score": 0.035494,
+          "start": 1686,
+          "end": 2501
+        },
+        {
+          "posting_id": "3904390729",
+          "score": 0.034992,
+          "start": 558,
+          "end": 1267
+        },
+        {
+          "posting_id": "3891852983",
+          "score": 0.033699,
+          "start": 622,
+          "end": 1275
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q08",
+      "split": "test",
+      "query": "I'm a computer engineering student who enjoys low-level programming in C or C++ close to hardware and operating systems.",
+      "ranked_ids": [
+        "3891072419",
+        "3901946394",
+        "3905306914",
+        "3903804454",
+        "3903838894"
+      ],
+      "scores": [
+        0.054927,
+        0.048654,
+        0.045299,
+        0.041853,
+        0.040862
+      ],
+      "hits": [
+        {
+          "posting_id": "3891072419",
+          "score": 0.054927,
+          "start": 1283,
+          "end": 1726
+        },
+        {
+          "posting_id": "3901946394",
+          "score": 0.048654,
+          "start": 3280,
+          "end": 4138
+        },
+        {
+          "posting_id": "3905306914",
+          "score": 0.045299,
+          "start": 0,
+          "end": 723
+        },
+        {
+          "posting_id": "3903804454",
+          "score": 0.041853,
+          "start": 780,
+          "end": 1590
+        },
+        {
+          "posting_id": "3903838894",
+          "score": 0.040862,
+          "start": 1787,
+          "end": 2505
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q09",
+      "split": "test",
+      "query": "I want to design ETL pipelines, work with Spark or Airflow, and help maintain a cloud data warehouse.",
+      "ranked_ids": [
+        "3904098193",
+        "3904360838",
+        "3890895943",
+        "3886476851",
+        "3895210141"
+      ],
+      "scores": [
+        0.100629,
+        0.073547,
+        0.039344,
+        0.033133,
+        0.032448
+      ],
+      "hits": [
+        {
+          "posting_id": "3904098193",
+          "score": 0.100629,
+          "start": 565,
+          "end": 1416
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.073547,
+          "start": 1372,
+          "end": 2205
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.039344,
+          "start": 2035,
+          "end": 2643
+        },
+        {
+          "posting_id": "3886476851",
+          "score": 0.033133,
+          "start": 0,
+          "end": 681
+        },
+        {
+          "posting_id": "3895210141",
+          "score": 0.032448,
+          "start": 0,
+          "end": 659
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q10",
+      "split": "test",
+      "query": "I'm curious about finding vulnerabilities in web applications, hardening authentication flows, and learning defensive security practices.",
+      "ranked_ids": [
+        "3904412929",
+        "3886476851",
+        "3904429414",
+        "3903810892",
+        "3885115131"
+      ],
+      "scores": [
+        0.094434,
+        0.057691,
+        0.05442,
+        0.043169,
+        0.038217
+      ],
+      "hits": [
+        {
+          "posting_id": "3904412929",
+          "score": 0.094434,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3886476851",
+          "score": 0.057691,
+          "start": 3180,
+          "end": 3774
+        },
+        {
+          "posting_id": "3904429414",
+          "score": 0.05442,
+          "start": 671,
+          "end": 1417
+        },
+        {
+          "posting_id": "3903810892",
+          "score": 0.043169,
+          "start": 665,
+          "end": 1424
+        },
+        {
+          "posting_id": "3885115131",
+          "score": 0.038217,
+          "start": 760,
+          "end": 1571
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q11",
+      "split": "test",
+      "query": "I'd love to work on text understanding, search relevance, or building tools powered by large language models.",
+      "ranked_ids": [
+        "3901991739",
+        "3905605787",
+        "3901154660",
+        "3904385647",
+        "3899520616"
+      ],
+      "scores": [
+        0.097095,
+        0.062869,
+        0.054282,
+        0.052684,
+        0.040387
+      ],
+      "hits": [
+        {
+          "posting_id": "3901991739",
+          "score": 0.097095,
+          "start": 2190,
+          "end": 3009
+        },
+        {
+          "posting_id": "3905605787",
+          "score": 0.062869,
+          "start": 1693,
+          "end": 2539
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.054282,
+          "start": 2900,
+          "end": 3925
+        },
+        {
+          "posting_id": "3904385647",
+          "score": 0.052684,
+          "start": 1989,
+          "end": 2846
+        },
+        {
+          "posting_id": "3899520616",
+          "score": 0.040387,
+          "start": 4524,
+          "end": 4727
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q12",
+      "split": "test",
+      "query": "I enjoy owning features end to end, from designing the database schema and REST endpoints to polishing the UI components that users click on.",
+      "ranked_ids": [
+        "3904710813",
+        "3904414205",
+        "3904412929",
+        "3904722200",
+        "3901981534"
+      ],
+      "scores": [
+        0.059389,
+        0.0579,
+        0.056479,
+        0.04059,
+        0.031903
+      ],
+      "hits": [
+        {
+          "posting_id": "3904710813",
+          "score": 0.059389,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3904414205",
+          "score": 0.0579,
+          "start": 757,
+          "end": 1571
+        },
+        {
+          "posting_id": "3904412929",
+          "score": 0.056479,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3904722200",
+          "score": 0.04059,
+          "start": 1484,
+          "end": 2271
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.031903,
+          "start": 1768,
+          "end": 2587
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q13",
+      "split": "test",
+      "query": "I'm really into statistics and running controlled online experiments to measure whether a new feature actually moves the needle.",
+      "ranked_ids": [
+        "3901946394",
+        "3902745810",
+        "3891077280",
+        "3903818851",
+        "3885105100"
+      ],
+      "scores": [
+        0.041244,
+        0.037016,
+        0.03269,
+        0.031878,
+        0.024769
+      ],
+      "hits": [
+        {
+          "posting_id": "3901946394",
+          "score": 0.041244,
+          "start": 0,
+          "end": 717
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.037016,
+          "start": 0,
+          "end": 675
+        },
+        {
+          "posting_id": "3891077280",
+          "score": 0.03269,
+          "start": 697,
+          "end": 1561
+        },
+        {
+          "posting_id": "3903818851",
+          "score": 0.031878,
+          "start": 628,
+          "end": 1110
+        },
+        {
+          "posting_id": "3885105100",
+          "score": 0.024769,
+          "start": 639,
+          "end": 1567
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q14",
+      "split": "test",
+      "query": "I want to write automated test suites and build tooling that catches bugs before code ships.",
+      "ranked_ids": [
+        "3899928860",
+        "3900084843",
+        "3903838894",
+        "3901967272",
+        "3890895943"
+      ],
+      "scores": [
+        0.073822,
+        0.071922,
+        0.063322,
+        0.049531,
+        0.043982
+      ],
+      "hits": [
+        {
+          "posting_id": "3899928860",
+          "score": 0.073822,
+          "start": 556,
+          "end": 1444
+        },
+        {
+          "posting_id": "3900084843",
+          "score": 0.071922,
+          "start": 541,
+          "end": 1374
+        },
+        {
+          "posting_id": "3903838894",
+          "score": 0.063322,
+          "start": 1033,
+          "end": 1856
+        },
+        {
+          "posting_id": "3901967272",
+          "score": 0.049531,
+          "start": 2302,
+          "end": 3117
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.043982,
+          "start": 2035,
+          "end": 2643
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q15",
+      "split": "test",
+      "query": "I'm interested in teaching computers to interpret images or video, like object detection, medical imaging, or visual quality inspection.",
+      "ranked_ids": [
+        "3904414298",
+        "3885105100",
+        "3901154660",
+        "3901942525",
+        "3899928860"
+      ],
+      "scores": [
+        0.106554,
+        0.036584,
+        0.032823,
+        0.0326,
+        0.027549
+      ],
+      "hits": [
+        {
+          "posting_id": "3904414298",
+          "score": 0.106554,
+          "start": 1845,
+          "end": 2587
+        },
+        {
+          "posting_id": "3885105100",
+          "score": 0.036584,
+          "start": 1521,
+          "end": 1862
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.032823,
+          "start": 2900,
+          "end": 3925
+        },
+        {
+          "posting_id": "3901942525",
+          "score": 0.0326,
+          "start": 0,
+          "end": 823
+        },
+        {
+          "posting_id": "3899928860",
+          "score": 0.027549,
+          "start": 0,
+          "end": 664
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q16",
+      "split": "test",
+      "query": "I want to learn how large-scale distributed systems handle high traffic, message queues, and fault tolerance across microservices in Java or Go.",
+      "ranked_ids": [
+        "3903838894",
+        "3901489773",
+        "3885812237",
+        "3901946394",
+        "3895584764"
+      ],
+      "scores": [
+        0.041639,
+        0.039555,
+        0.033698,
+        0.031233,
+        0.029825
+      ],
+      "hits": [
+        {
+          "posting_id": "3903838894",
+          "score": 0.041639,
+          "start": 439,
+          "end": 1160
+        },
+        {
+          "posting_id": "3901489773",
+          "score": 0.039555,
+          "start": 499,
+          "end": 1342
+        },
+        {
+          "posting_id": "3885812237",
+          "score": 0.033698,
+          "start": 1330,
+          "end": 1687
+        },
+        {
+          "posting_id": "3901946394",
+          "score": 0.031233,
+          "start": 5087,
+          "end": 5711
+        },
+        {
+          "posting_id": "3895584764",
+          "score": 0.029825,
+          "start": 2280,
+          "end": 3084
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q17",
+      "split": "test",
+      "query": "I enjoy building mathematical models to forecast demand, detect unusual transactions, or estimate risk from historical time series.",
+      "ranked_ids": [
+        "3901182095",
+        "3885860524",
+        "3895584764",
+        "3902332069",
+        "3901989836"
+      ],
+      "scores": [
+        0.045565,
+        0.029856,
+        0.027636,
+        0.02654,
+        0.024977
+      ],
+      "hits": [
+        {
+          "posting_id": "3901182095",
+          "score": 0.045565,
+          "start": 2550,
+          "end": 3294
+        },
+        {
+          "posting_id": "3885860524",
+          "score": 0.029856,
+          "start": 0,
+          "end": 808
+        },
+        {
+          "posting_id": "3895584764",
+          "score": 0.027636,
+          "start": 1462,
+          "end": 2282
+        },
+        {
+          "posting_id": "3902332069",
+          "score": 0.02654,
+          "start": 8465,
+          "end": 9252
+        },
+        {
+          "posting_id": "3901989836",
+          "score": 0.024977,
+          "start": 669,
+          "end": 1344
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q18",
+      "split": "test",
+      "query": "I'd like to build internal tools, CLIs, or CI/CD workflows that make other engineers faster.",
+      "ranked_ids": [
+        "3899520616",
+        "3890895943",
+        "3902868196",
+        "3885869218",
+        "3904415699"
+      ],
+      "scores": [
+        0.069357,
+        0.056573,
+        0.056435,
+        0.053412,
+        0.048522
+      ],
+      "hits": [
+        {
+          "posting_id": "3899520616",
+          "score": 0.069357,
+          "start": 1795,
+          "end": 2573
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.056573,
+          "start": 2620,
+          "end": 3110
+        },
+        {
+          "posting_id": "3902868196",
+          "score": 0.056435,
+          "start": 2132,
+          "end": 2930
+        },
+        {
+          "posting_id": "3885869218",
+          "score": 0.053412,
+          "start": 802,
+          "end": 1049
+        },
+        {
+          "posting_id": "3904415699",
+          "score": 0.048522,
+          "start": 1423,
+          "end": 2216
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q19",
+      "split": "test",
+      "query": "As a sophomore just getting into data science, I want a supportive team where I can practice Python, SQL, and exploratory analysis on real-world datasets.",
+      "ranked_ids": [
+        "3885871137",
+        "3870389946",
+        "3901937798",
+        "3901342772",
+        "3903873371"
+      ],
+      "scores": [
+        0.056205,
+        0.055262,
+        0.054085,
+        0.053877,
+        0.050201
+      ],
+      "hits": [
+        {
+          "posting_id": "3885871137",
+          "score": 0.056205,
+          "start": 1192,
+          "end": 2033
+        },
+        {
+          "posting_id": "3870389946",
+          "score": 0.055262,
+          "start": 1556,
+          "end": 2376
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.054085,
+          "start": 2727,
+          "end": 4178
+        },
+        {
+          "posting_id": "3901342772",
+          "score": 0.053877,
+          "start": 481,
+          "end": 1308
+        },
+        {
+          "posting_id": "3903873371",
+          "score": 0.050201,
+          "start": 837,
+          "end": 1573
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q20",
+      "split": "test",
+      "query": "I care a lot about making websites fast, intuitive, and accessible for everyone, and collaborating closely with designers.",
+      "ranked_ids": [
+        "3886476851",
+        "3904512313",
+        "3894657693",
+        "3904414298",
+        "3901981534"
+      ],
+      "scores": [
+        0.037118,
+        0.033707,
+        0.032721,
+        0.03011,
+        0.028456
+      ],
+      "hits": [
+        {
+          "posting_id": "3886476851",
+          "score": 0.037118,
+          "start": 1738,
+          "end": 2512
+        },
+        {
+          "posting_id": "3904512313",
+          "score": 0.033707,
+          "start": 1686,
+          "end": 2501
+        },
+        {
+          "posting_id": "3894657693",
+          "score": 0.032721,
+          "start": 595,
+          "end": 1376
+        },
+        {
+          "posting_id": "3904414298",
+          "score": 0.03011,
+          "start": 0,
+          "end": 806
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.028456,
+          "start": 499,
+          "end": 1183
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q21",
+      "split": "test",
+      "query": "I want to bridge machine learning and software engineering by packaging models into low-latency APIs and monitoring them in production.",
+      "ranked_ids": [
+        "3885105100",
+        "3905605787",
+        "3784120102",
+        "3905366757",
+        "3895272631"
+      ],
+      "scores": [
+        0.047345,
+        0.044134,
+        0.043255,
+        0.04014,
+        0.03939
+      ],
+      "hits": [
+        {
+          "posting_id": "3885105100",
+          "score": 0.047345,
+          "start": 1521,
+          "end": 1862
+        },
+        {
+          "posting_id": "3905605787",
+          "score": 0.044134,
+          "start": 1693,
+          "end": 2539
+        },
+        {
+          "posting_id": "3784120102",
+          "score": 0.043255,
+          "start": 792,
+          "end": 1608
+        },
+        {
+          "posting_id": "3905366757",
+          "score": 0.04014,
+          "start": 1354,
+          "end": 2121
+        },
+        {
+          "posting_id": "3895272631",
+          "score": 0.03939,
+          "start": 3296,
+          "end": 4047
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q22",
+      "split": "test",
+      "query": "I'm excited about 3D graphics, real-time rendering, or physics simulations.",
+      "ranked_ids": [
+        "3902332069",
+        "3905306914",
+        "3899928860",
+        "3905664005",
+        "3901967272"
+      ],
+      "scores": [
+        0.057965,
+        0.032156,
+        0.02756,
+        0.027289,
+        0.020884
+      ],
+      "hits": [
+        {
+          "posting_id": "3902332069",
+          "score": 0.057965,
+          "start": 1334,
+          "end": 2191
+        },
+        {
+          "posting_id": "3905306914",
+          "score": 0.032156,
+          "start": 0,
+          "end": 723
+        },
+        {
+          "posting_id": "3899928860",
+          "score": 0.02756,
+          "start": 0,
+          "end": 664
+        },
+        {
+          "posting_id": "3905664005",
+          "score": 0.027289,
+          "start": 813,
+          "end": 1601
+        },
+        {
+          "posting_id": "3901967272",
+          "score": 0.020884,
+          "start": 0,
+          "end": 682
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q23",
+      "split": "test",
+      "query": "I want to apply statistical modeling and data visualization to real-world health, climate, or public-sector problems.",
+      "ranked_ids": [
+        "3898177352",
+        "3901182095",
+        "3894657693",
+        "3905391893",
+        "3905664005"
+      ],
+      "scores": [
+        0.080392,
+        0.060279,
+        0.057963,
+        0.056271,
+        0.04876
+      ],
+      "hits": [
+        {
+          "posting_id": "3898177352",
+          "score": 0.080392,
+          "start": 2892,
+          "end": 3735
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.060279,
+          "start": 5309,
+          "end": 5960
+        },
+        {
+          "posting_id": "3894657693",
+          "score": 0.057963,
+          "start": 595,
+          "end": 1376
+        },
+        {
+          "posting_id": "3905391893",
+          "score": 0.056271,
+          "start": 1726,
+          "end": 2574
+        },
+        {
+          "posting_id": "3905664005",
+          "score": 0.04876,
+          "start": 534,
+          "end": 1147
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q24",
+      "split": "test",
+      "query": "I'm fascinated by how databases store, index, and query huge volumes of data efficiently.",
+      "ranked_ids": [
+        "3901991739",
+        "3902951066",
+        "3890895943",
+        "3903467710",
+        "3903873371"
+      ],
+      "scores": [
+        0.039739,
+        0.025799,
+        0.025269,
+        0.023997,
+        0.02178
+      ],
+      "hits": [
+        {
+          "posting_id": "3901991739",
+          "score": 0.039739,
+          "start": 2190,
+          "end": 3009
+        },
+        {
+          "posting_id": "3902951066",
+          "score": 0.025799,
+          "start": 705,
+          "end": 1529
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.025269,
+          "start": 1362,
+          "end": 2062
+        },
+        {
+          "posting_id": "3903467710",
+          "score": 0.023997,
+          "start": 4319,
+          "end": 5125
+        },
+        {
+          "posting_id": "3903873371",
+          "score": 0.02178,
+          "start": 837,
+          "end": 1573
+        }
+      ]
+    },
+    {
+      "system": "tfidf_doc",
+      "model_name": "tfidf_doc",
+      "query_id": "q25",
+      "split": "test",
+      "query": "I want to work with SQL and dashboards to track revenue, customer retention, and marketing campaign performance.",
+      "ranked_ids": [
+        "3904574621",
+        "3903427732",
+        "3902745810",
+        "3901937798",
+        "3902951066"
+      ],
+      "scores": [
+        0.074685,
+        0.056453,
+        0.041885,
+        0.039782,
+        0.038015
+      ],
+      "hits": [
+        {
+          "posting_id": "3904574621",
+          "score": 0.074685,
+          "start": 679,
+          "end": 1401
+        },
+        {
+          "posting_id": "3903427732",
+          "score": 0.056453,
+          "start": 0,
+          "end": 682
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.041885,
+          "start": 0,
+          "end": 675
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.039782,
+          "start": 2294,
+          "end": 2726
+        },
+        {
+          "posting_id": "3902951066",
+          "score": 0.038015,
+          "start": 705,
+          "end": 1529
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q01",
+      "split": "dev",
+      "query": "I want to build backend APIs and services in Python or Go and learn how production databases scale.",
+      "ranked_ids": [
+        "3904710813",
+        "3905360656",
+        "3899520616",
+        "3891803982",
+        "3870389946"
+      ],
+      "scores": [
+        0.128455,
+        0.061643,
+        0.060045,
+        0.054899,
+        0.053312
+      ],
+      "hits": [
+        {
+          "posting_id": "3904710813",
+          "score": 0.128455,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3905360656",
+          "score": 0.061643,
+          "start": 3096,
+          "end": 3803
+        },
+        {
+          "posting_id": "3899520616",
+          "score": 0.060045,
+          "start": 2509,
+          "end": 3348
+        },
+        {
+          "posting_id": "3891803982",
+          "score": 0.054899,
+          "start": 412,
+          "end": 1306
+        },
+        {
+          "posting_id": "3870389946",
+          "score": 0.053312,
+          "start": 805,
+          "end": 1623
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q02",
+      "split": "dev",
+      "query": "I enjoy turning messy raw numbers into clear charts and stories that help business teams make decisions.",
+      "ranked_ids": [
+        "3901983526",
+        "3901182095",
+        "3902909928",
+        "3905300909",
+        "3904710813"
+      ],
+      "scores": [
+        0.087033,
+        0.077301,
+        0.067894,
+        0.054784,
+        0.054205
+      ],
+      "hits": [
+        {
+          "posting_id": "3901983526",
+          "score": 0.087033,
+          "start": 2487,
+          "end": 3000
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.077301,
+          "start": 2550,
+          "end": 3294
+        },
+        {
+          "posting_id": "3902909928",
+          "score": 0.067894,
+          "start": 0,
+          "end": 499
+        },
+        {
+          "posting_id": "3905300909",
+          "score": 0.054784,
+          "start": 832,
+          "end": 1655
+        },
+        {
+          "posting_id": "3904710813",
+          "score": 0.054205,
+          "start": 0,
+          "end": 645
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q03",
+      "split": "dev",
+      "query": "I'm looking for a frontend internship where I can work on responsive web interfaces using React and TypeScript.",
+      "ranked_ids": [
+        "3904412929",
+        "3902745810",
+        "3901981534",
+        "3904981902",
+        "3901946394"
+      ],
+      "scores": [
+        0.132985,
+        0.094304,
+        0.087298,
+        0.06037,
+        0.059427
+      ],
+      "hits": [
+        {
+          "posting_id": "3904412929",
+          "score": 0.132985,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.094304,
+          "start": 511,
+          "end": 1147
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.087298,
+          "start": 0,
+          "end": 646
+        },
+        {
+          "posting_id": "3904981902",
+          "score": 0.06037,
+          "start": 1447,
+          "end": 2213
+        },
+        {
+          "posting_id": "3901946394",
+          "score": 0.059427,
+          "start": 3280,
+          "end": 4138
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q04",
+      "split": "dev",
+      "query": "I want hands-on experience training predictive models on real customer or product datasets, not just cleaning spreadsheets all summer.",
+      "ranked_ids": [
+        "3901154660",
+        "3889282670",
+        "2735151240",
+        "3898177352",
+        "3901182095"
+      ],
+      "scores": [
+        0.092069,
+        0.089573,
+        0.086029,
+        0.085225,
+        0.083497
+      ],
+      "hits": [
+        {
+          "posting_id": "3901154660",
+          "score": 0.092069,
+          "start": 3926,
+          "end": 4533
+        },
+        {
+          "posting_id": "3889282670",
+          "score": 0.089573,
+          "start": 0,
+          "end": 674
+        },
+        {
+          "posting_id": "2735151240",
+          "score": 0.086029,
+          "start": 0,
+          "end": 756
+        },
+        {
+          "posting_id": "3898177352",
+          "score": 0.085225,
+          "start": 2059,
+          "end": 2957
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.083497,
+          "start": 3836,
+          "end": 4698
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q05",
+      "split": "dev",
+      "query": "I'm interested in automating deployments, writing infrastructure code, and keeping cloud services reliable.",
+      "ranked_ids": [
+        "3904722200",
+        "3902831409",
+        "3894568283",
+        "3901154660",
+        "3903467710"
+      ],
+      "scores": [
+        0.143556,
+        0.095137,
+        0.079551,
+        0.070259,
+        0.061955
+      ],
+      "hits": [
+        {
+          "posting_id": "3904722200",
+          "score": 0.143556,
+          "start": 1484,
+          "end": 2271
+        },
+        {
+          "posting_id": "3902831409",
+          "score": 0.095137,
+          "start": 2081,
+          "end": 2951
+        },
+        {
+          "posting_id": "3894568283",
+          "score": 0.079551,
+          "start": 1258,
+          "end": 2096
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.070259,
+          "start": 2183,
+          "end": 2899
+        },
+        {
+          "posting_id": "3903467710",
+          "score": 0.061955,
+          "start": 4319,
+          "end": 5125
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q06",
+      "split": "test",
+      "query": "I want to build iOS or Android apps that real people use every day, focusing on smooth animations and offline support.",
+      "ranked_ids": [
+        "3901981534",
+        "3905318852",
+        "3870389946",
+        "3903877729",
+        "3905609410"
+      ],
+      "scores": [
+        0.102184,
+        0.074616,
+        0.059827,
+        0.0507,
+        0.048081
+      ],
+      "hits": [
+        {
+          "posting_id": "3901981534",
+          "score": 0.102184,
+          "start": 964,
+          "end": 1823
+        },
+        {
+          "posting_id": "3905318852",
+          "score": 0.074616,
+          "start": 3098,
+          "end": 3975
+        },
+        {
+          "posting_id": "3870389946",
+          "score": 0.059827,
+          "start": 0,
+          "end": 822
+        },
+        {
+          "posting_id": "3903877729",
+          "score": 0.0507,
+          "start": 1201,
+          "end": 1908
+        },
+        {
+          "posting_id": "3905609410",
+          "score": 0.048081,
+          "start": 4238,
+          "end": 4991
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q07",
+      "split": "test",
+      "query": "I like digging into user behavior logs to figure out why people drop off and presenting findings to product managers.",
+      "ranked_ids": [
+        "3885871137",
+        "3902360542",
+        "3904512313",
+        "3905318852",
+        "3905366757"
+      ],
+      "scores": [
+        0.111577,
+        0.076951,
+        0.076407,
+        0.075717,
+        0.074005
+      ],
+      "hits": [
+        {
+          "posting_id": "3885871137",
+          "score": 0.111577,
+          "start": 450,
+          "end": 1259
+        },
+        {
+          "posting_id": "3902360542",
+          "score": 0.076951,
+          "start": 1499,
+          "end": 2262
+        },
+        {
+          "posting_id": "3904512313",
+          "score": 0.076407,
+          "start": 1686,
+          "end": 2501
+        },
+        {
+          "posting_id": "3905318852",
+          "score": 0.075717,
+          "start": 688,
+          "end": 1317
+        },
+        {
+          "posting_id": "3905366757",
+          "score": 0.074005,
+          "start": 1354,
+          "end": 2121
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q08",
+      "split": "test",
+      "query": "I'm a computer engineering student who enjoys low-level programming in C or C++ close to hardware and operating systems.",
+      "ranked_ids": [
+        "3901942655",
+        "3901946394",
+        "3891072419",
+        "3904924071",
+        "3900962418"
+      ],
+      "scores": [
+        0.109388,
+        0.097993,
+        0.09518,
+        0.082185,
+        0.079821
+      ],
+      "hits": [
+        {
+          "posting_id": "3901942655",
+          "score": 0.109388,
+          "start": 1745,
+          "end": 2594
+        },
+        {
+          "posting_id": "3901946394",
+          "score": 0.097993,
+          "start": 3280,
+          "end": 4138
+        },
+        {
+          "posting_id": "3891072419",
+          "score": 0.09518,
+          "start": 1283,
+          "end": 1726
+        },
+        {
+          "posting_id": "3904924071",
+          "score": 0.082185,
+          "start": 1429,
+          "end": 1881
+        },
+        {
+          "posting_id": "3900962418",
+          "score": 0.079821,
+          "start": 758,
+          "end": 1703
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q09",
+      "split": "test",
+      "query": "I want to design ETL pipelines, work with Spark or Airflow, and help maintain a cloud data warehouse.",
+      "ranked_ids": [
+        "3904098193",
+        "3904360838",
+        "3890895943",
+        "3895210141",
+        "3901154660"
+      ],
+      "scores": [
+        0.134857,
+        0.107992,
+        0.083076,
+        0.061545,
+        0.056357
+      ],
+      "hits": [
+        {
+          "posting_id": "3904098193",
+          "score": 0.134857,
+          "start": 565,
+          "end": 1416
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.107992,
+          "start": 1372,
+          "end": 2205
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.083076,
+          "start": 2035,
+          "end": 2643
+        },
+        {
+          "posting_id": "3895210141",
+          "score": 0.061545,
+          "start": 0,
+          "end": 659
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.056357,
+          "start": 1453,
+          "end": 2286
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q10",
+      "split": "test",
+      "query": "I'm curious about finding vulnerabilities in web applications, hardening authentication flows, and learning defensive security practices.",
+      "ranked_ids": [
+        "3904412929",
+        "3903810892",
+        "3886476851",
+        "3904429414",
+        "3885115131"
+      ],
+      "scores": [
+        0.102033,
+        0.100543,
+        0.077934,
+        0.074653,
+        0.056863
+      ],
+      "hits": [
+        {
+          "posting_id": "3904412929",
+          "score": 0.102033,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3903810892",
+          "score": 0.100543,
+          "start": 665,
+          "end": 1424
+        },
+        {
+          "posting_id": "3886476851",
+          "score": 0.077934,
+          "start": 3180,
+          "end": 3774
+        },
+        {
+          "posting_id": "3904429414",
+          "score": 0.074653,
+          "start": 671,
+          "end": 1417
+        },
+        {
+          "posting_id": "3885115131",
+          "score": 0.056863,
+          "start": 760,
+          "end": 1571
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q11",
+      "split": "test",
+      "query": "I'd love to work on text understanding, search relevance, or building tools powered by large language models.",
+      "ranked_ids": [
+        "3901991739",
+        "3899520616",
+        "3901154660",
+        "3904385647",
+        "3905605787"
+      ],
+      "scores": [
+        0.136079,
+        0.130659,
+        0.111419,
+        0.090009,
+        0.087905
+      ],
+      "hits": [
+        {
+          "posting_id": "3901991739",
+          "score": 0.136079,
+          "start": 2190,
+          "end": 3009
+        },
+        {
+          "posting_id": "3899520616",
+          "score": 0.130659,
+          "start": 4524,
+          "end": 4727
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.111419,
+          "start": 2900,
+          "end": 3925
+        },
+        {
+          "posting_id": "3904385647",
+          "score": 0.090009,
+          "start": 1989,
+          "end": 2846
+        },
+        {
+          "posting_id": "3905605787",
+          "score": 0.087905,
+          "start": 1693,
+          "end": 2539
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q12",
+      "split": "test",
+      "query": "I enjoy owning features end to end, from designing the database schema and REST endpoints to polishing the UI components that users click on.",
+      "ranked_ids": [
+        "3903467710",
+        "3904414205",
+        "3902756135",
+        "3904710813",
+        "3890895943"
+      ],
+      "scores": [
+        0.092475,
+        0.084847,
+        0.084474,
+        0.080129,
+        0.067839
+      ],
+      "hits": [
+        {
+          "posting_id": "3903467710",
+          "score": 0.092475,
+          "start": 3160,
+          "end": 3816
+        },
+        {
+          "posting_id": "3904414205",
+          "score": 0.084847,
+          "start": 757,
+          "end": 1571
+        },
+        {
+          "posting_id": "3902756135",
+          "score": 0.084474,
+          "start": 4446,
+          "end": 5274
+        },
+        {
+          "posting_id": "3904710813",
+          "score": 0.080129,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.067839,
+          "start": 2035,
+          "end": 2643
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q13",
+      "split": "test",
+      "query": "I'm really into statistics and running controlled online experiments to measure whether a new feature actually moves the needle.",
+      "ranked_ids": [
+        "3902745810",
+        "3891077280",
+        "3891803982",
+        "3889282674",
+        "3902909928"
+      ],
+      "scores": [
+        0.065783,
+        0.062105,
+        0.045207,
+        0.044981,
+        0.044774
+      ],
+      "hits": [
+        {
+          "posting_id": "3902745810",
+          "score": 0.065783,
+          "start": 0,
+          "end": 675
+        },
+        {
+          "posting_id": "3891077280",
+          "score": 0.062105,
+          "start": 697,
+          "end": 1561
+        },
+        {
+          "posting_id": "3891803982",
+          "score": 0.045207,
+          "start": 3954,
+          "end": 4637
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.044981,
+          "start": 3261,
+          "end": 3955
+        },
+        {
+          "posting_id": "3902909928",
+          "score": 0.044774,
+          "start": 3678,
+          "end": 4373
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q14",
+      "split": "test",
+      "query": "I want to write automated test suites and build tooling that catches bugs before code ships.",
+      "ranked_ids": [
+        "3903838894",
+        "3900084843",
+        "3890895943",
+        "3901967272",
+        "3889283644"
+      ],
+      "scores": [
+        0.119278,
+        0.113894,
+        0.111881,
+        0.099822,
+        0.08494
+      ],
+      "hits": [
+        {
+          "posting_id": "3903838894",
+          "score": 0.119278,
+          "start": 1033,
+          "end": 1856
+        },
+        {
+          "posting_id": "3900084843",
+          "score": 0.113894,
+          "start": 541,
+          "end": 1374
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.111881,
+          "start": 2035,
+          "end": 2643
+        },
+        {
+          "posting_id": "3901967272",
+          "score": 0.099822,
+          "start": 2302,
+          "end": 3117
+        },
+        {
+          "posting_id": "3889283644",
+          "score": 0.08494,
+          "start": 1821,
+          "end": 2728
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q15",
+      "split": "test",
+      "query": "I'm interested in teaching computers to interpret images or video, like object detection, medical imaging, or visual quality inspection.",
+      "ranked_ids": [
+        "3904414298",
+        "3901154660",
+        "3901942525",
+        "3885105100",
+        "3905391893"
+      ],
+      "scores": [
+        0.137385,
+        0.076036,
+        0.070195,
+        0.058293,
+        0.042639
+      ],
+      "hits": [
+        {
+          "posting_id": "3904414298",
+          "score": 0.137385,
+          "start": 1845,
+          "end": 2587
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.076036,
+          "start": 2900,
+          "end": 3925
+        },
+        {
+          "posting_id": "3901942525",
+          "score": 0.070195,
+          "start": 0,
+          "end": 823
+        },
+        {
+          "posting_id": "3885105100",
+          "score": 0.058293,
+          "start": 1521,
+          "end": 1862
+        },
+        {
+          "posting_id": "3905391893",
+          "score": 0.042639,
+          "start": 1069,
+          "end": 1897
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q16",
+      "split": "test",
+      "query": "I want to learn how large-scale distributed systems handle high traffic, message queues, and fault tolerance across microservices in Java or Go.",
+      "ranked_ids": [
+        "3885812237",
+        "3903838894",
+        "3901489773",
+        "3904710813",
+        "3895584764"
+      ],
+      "scores": [
+        0.085584,
+        0.081292,
+        0.077708,
+        0.067767,
+        0.067182
+      ],
+      "hits": [
+        {
+          "posting_id": "3885812237",
+          "score": 0.085584,
+          "start": 1330,
+          "end": 1687
+        },
+        {
+          "posting_id": "3903838894",
+          "score": 0.081292,
+          "start": 439,
+          "end": 1160
+        },
+        {
+          "posting_id": "3901489773",
+          "score": 0.077708,
+          "start": 499,
+          "end": 1342
+        },
+        {
+          "posting_id": "3904710813",
+          "score": 0.067767,
+          "start": 550,
+          "end": 1255
+        },
+        {
+          "posting_id": "3895584764",
+          "score": 0.067182,
+          "start": 2280,
+          "end": 3084
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q17",
+      "split": "test",
+      "query": "I enjoy building mathematical models to forecast demand, detect unusual transactions, or estimate risk from historical time series.",
+      "ranked_ids": [
+        "3901182095",
+        "3905376504",
+        "3904428566",
+        "3901989836",
+        "3886873643"
+      ],
+      "scores": [
+        0.047132,
+        0.041841,
+        0.041783,
+        0.038651,
+        0.037002
+      ],
+      "hits": [
+        {
+          "posting_id": "3901182095",
+          "score": 0.047132,
+          "start": 2550,
+          "end": 3294
+        },
+        {
+          "posting_id": "3905376504",
+          "score": 0.041841,
+          "start": 2580,
+          "end": 2863
+        },
+        {
+          "posting_id": "3904428566",
+          "score": 0.041783,
+          "start": 671,
+          "end": 1443
+        },
+        {
+          "posting_id": "3901989836",
+          "score": 0.038651,
+          "start": 669,
+          "end": 1344
+        },
+        {
+          "posting_id": "3886873643",
+          "score": 0.037002,
+          "start": 1536,
+          "end": 2379
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q18",
+      "split": "test",
+      "query": "I'd like to build internal tools, CLIs, or CI/CD workflows that make other engineers faster.",
+      "ranked_ids": [
+        "3885869218",
+        "3899520616",
+        "3901154660",
+        "3904415699",
+        "3890895943"
+      ],
+      "scores": [
+        0.112557,
+        0.103414,
+        0.101924,
+        0.092363,
+        0.084703
+      ],
+      "hits": [
+        {
+          "posting_id": "3885869218",
+          "score": 0.112557,
+          "start": 802,
+          "end": 1049
+        },
+        {
+          "posting_id": "3899520616",
+          "score": 0.103414,
+          "start": 1795,
+          "end": 2573
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.101924,
+          "start": 2183,
+          "end": 2899
+        },
+        {
+          "posting_id": "3904415699",
+          "score": 0.092363,
+          "start": 1423,
+          "end": 2216
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.084703,
+          "start": 2620,
+          "end": 3110
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q19",
+      "split": "test",
+      "query": "As a sophomore just getting into data science, I want a supportive team where I can practice Python, SQL, and exploratory analysis on real-world datasets.",
+      "ranked_ids": [
+        "3902332069",
+        "3901154660",
+        "3903873371",
+        "3885871137",
+        "3870389946"
+      ],
+      "scores": [
+        0.085311,
+        0.084643,
+        0.083408,
+        0.081254,
+        0.077575
+      ],
+      "hits": [
+        {
+          "posting_id": "3902332069",
+          "score": 0.085311,
+          "start": 1334,
+          "end": 2191
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.084643,
+          "start": 3926,
+          "end": 4533
+        },
+        {
+          "posting_id": "3903873371",
+          "score": 0.083408,
+          "start": 837,
+          "end": 1573
+        },
+        {
+          "posting_id": "3885871137",
+          "score": 0.081254,
+          "start": 1192,
+          "end": 2033
+        },
+        {
+          "posting_id": "3870389946",
+          "score": 0.077575,
+          "start": 1556,
+          "end": 2376
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q20",
+      "split": "test",
+      "query": "I care a lot about making websites fast, intuitive, and accessible for everyone, and collaborating closely with designers.",
+      "ranked_ids": [
+        "3886476851",
+        "3901981534",
+        "3903434239",
+        "3904512313",
+        "3901991739"
+      ],
+      "scores": [
+        0.099348,
+        0.061856,
+        0.054395,
+        0.053047,
+        0.045194
+      ],
+      "hits": [
+        {
+          "posting_id": "3886476851",
+          "score": 0.099348,
+          "start": 1738,
+          "end": 2512
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.061856,
+          "start": 499,
+          "end": 1183
+        },
+        {
+          "posting_id": "3903434239",
+          "score": 0.054395,
+          "start": 3682,
+          "end": 4129
+        },
+        {
+          "posting_id": "3904512313",
+          "score": 0.053047,
+          "start": 1686,
+          "end": 2501
+        },
+        {
+          "posting_id": "3901991739",
+          "score": 0.045194,
+          "start": 1132,
+          "end": 1698
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q21",
+      "split": "test",
+      "query": "I want to bridge machine learning and software engineering by packaging models into low-latency APIs and monitoring them in production.",
+      "ranked_ids": [
+        "3905605787",
+        "3895272631",
+        "3901154660",
+        "3905366757",
+        "3901942525"
+      ],
+      "scores": [
+        0.088291,
+        0.088285,
+        0.084546,
+        0.080957,
+        0.075985
+      ],
+      "hits": [
+        {
+          "posting_id": "3905605787",
+          "score": 0.088291,
+          "start": 1693,
+          "end": 2539
+        },
+        {
+          "posting_id": "3895272631",
+          "score": 0.088285,
+          "start": 3296,
+          "end": 4047
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.084546,
+          "start": 2183,
+          "end": 2899
+        },
+        {
+          "posting_id": "3905366757",
+          "score": 0.080957,
+          "start": 1354,
+          "end": 2121
+        },
+        {
+          "posting_id": "3901942525",
+          "score": 0.075985,
+          "start": 0,
+          "end": 823
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q22",
+      "split": "test",
+      "query": "I'm excited about 3D graphics, real-time rendering, or physics simulations.",
+      "ranked_ids": [
+        "3902332069",
+        "3902868196",
+        "3891852983",
+        "3903810892",
+        "3901967272"
+      ],
+      "scores": [
+        0.111481,
+        0.055729,
+        0.055326,
+        0.053535,
+        0.049816
+      ],
+      "hits": [
+        {
+          "posting_id": "3902332069",
+          "score": 0.111481,
+          "start": 1334,
+          "end": 2191
+        },
+        {
+          "posting_id": "3902868196",
+          "score": 0.055729,
+          "start": 631,
+          "end": 1292
+        },
+        {
+          "posting_id": "3891852983",
+          "score": 0.055326,
+          "start": 2487,
+          "end": 2889
+        },
+        {
+          "posting_id": "3903810892",
+          "score": 0.053535,
+          "start": 0,
+          "end": 731
+        },
+        {
+          "posting_id": "3901967272",
+          "score": 0.049816,
+          "start": 0,
+          "end": 682
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q23",
+      "split": "test",
+      "query": "I want to apply statistical modeling and data visualization to real-world health, climate, or public-sector problems.",
+      "ranked_ids": [
+        "3898177352",
+        "3894657693",
+        "3905391893",
+        "2735151240",
+        "3902868196"
+      ],
+      "scores": [
+        0.133423,
+        0.107093,
+        0.076684,
+        0.073334,
+        0.067199
+      ],
+      "hits": [
+        {
+          "posting_id": "3898177352",
+          "score": 0.133423,
+          "start": 2892,
+          "end": 3735
+        },
+        {
+          "posting_id": "3894657693",
+          "score": 0.107093,
+          "start": 595,
+          "end": 1376
+        },
+        {
+          "posting_id": "3905391893",
+          "score": 0.076684,
+          "start": 1726,
+          "end": 2574
+        },
+        {
+          "posting_id": "2735151240",
+          "score": 0.073334,
+          "start": 670,
+          "end": 1506
+        },
+        {
+          "posting_id": "3902868196",
+          "score": 0.067199,
+          "start": 631,
+          "end": 1292
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q24",
+      "split": "test",
+      "query": "I'm fascinated by how databases store, index, and query huge volumes of data efficiently.",
+      "ranked_ids": [
+        "3901991739",
+        "3890895943",
+        "3884442712",
+        "3904360838",
+        "3903873371"
+      ],
+      "scores": [
+        0.082518,
+        0.056307,
+        0.047798,
+        0.04604,
+        0.041499
+      ],
+      "hits": [
+        {
+          "posting_id": "3901991739",
+          "score": 0.082518,
+          "start": 2190,
+          "end": 3009
+        },
+        {
+          "posting_id": "3890895943",
+          "score": 0.056307,
+          "start": 1362,
+          "end": 2062
+        },
+        {
+          "posting_id": "3884442712",
+          "score": 0.047798,
+          "start": 1932,
+          "end": 2684
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.04604,
+          "start": 3565,
+          "end": 4317
+        },
+        {
+          "posting_id": "3903873371",
+          "score": 0.041499,
+          "start": 837,
+          "end": 1573
+        }
+      ]
+    },
+    {
+      "system": "tfidf_passage",
+      "model_name": "tfidf_passage",
+      "query_id": "q25",
+      "split": "test",
+      "query": "I want to work with SQL and dashboards to track revenue, customer retention, and marketing campaign performance.",
+      "ranked_ids": [
+        "3904574621",
+        "3902745810",
+        "3903427732",
+        "3903473732",
+        "3901489773"
+      ],
+      "scores": [
+        0.118161,
+        0.070995,
+        0.064204,
+        0.060554,
+        0.060057
+      ],
+      "hits": [
+        {
+          "posting_id": "3904574621",
+          "score": 0.118161,
+          "start": 679,
+          "end": 1401
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.070995,
+          "start": 0,
+          "end": 675
+        },
+        {
+          "posting_id": "3903427732",
+          "score": 0.064204,
+          "start": 0,
+          "end": 682
+        },
+        {
+          "posting_id": "3903473732",
+          "score": 0.060554,
+          "start": 580,
+          "end": 1315
+        },
+        {
+          "posting_id": "3901489773",
+          "score": 0.060057,
+          "start": 499,
+          "end": 1342
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q01",
+      "split": "dev",
+      "query": "I want to build backend APIs and services in Python or Go and learn how production databases scale.",
+      "ranked_ids": [
+        "3890895943",
+        "3903466848",
+        "3904722200",
+        "3889282674",
+        "3886449157"
+      ],
+      "scores": [
+        0.425692,
+        0.421771,
+        0.414413,
+        0.408224,
+        0.398603
+      ],
+      "hits": [
+        {
+          "posting_id": "3890895943",
+          "score": 0.425692,
+          "start": 2035,
+          "end": 2643
+        },
+        {
+          "posting_id": "3903466848",
+          "score": 0.421771,
+          "start": 1219,
+          "end": 1954
+        },
+        {
+          "posting_id": "3904722200",
+          "score": 0.414413,
+          "start": 1484,
+          "end": 2271
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.408224,
+          "start": 763,
+          "end": 1438
+        },
+        {
+          "posting_id": "3886449157",
+          "score": 0.398603,
+          "start": 611,
+          "end": 1426
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q02",
+      "split": "dev",
+      "query": "I enjoy turning messy raw numbers into clear charts and stories that help business teams make decisions.",
+      "ranked_ids": [
+        "3901983526",
+        "3901937798",
+        "3889282674",
+        "3901182095",
+        "3902943589"
+      ],
+      "scores": [
+        0.453858,
+        0.363018,
+        0.323772,
+        0.322256,
+        0.319989
+      ],
+      "hits": [
+        {
+          "posting_id": "3901983526",
+          "score": 0.453858,
+          "start": 2487,
+          "end": 3000
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.363018,
+          "start": 1086,
+          "end": 1753
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.323772,
+          "start": 2670,
+          "end": 3392
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.322256,
+          "start": 1788,
+          "end": 2583
+        },
+        {
+          "posting_id": "3902943589",
+          "score": 0.319989,
+          "start": 741,
+          "end": 1535
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q03",
+      "split": "dev",
+      "query": "I'm looking for a frontend internship where I can work on responsive web interfaces using React and TypeScript.",
+      "ranked_ids": [
+        "3902745810",
+        "3904412929",
+        "3901981534",
+        "3905259183",
+        "3904415699"
+      ],
+      "scores": [
+        0.590053,
+        0.55954,
+        0.546094,
+        0.513642,
+        0.49024
+      ],
+      "hits": [
+        {
+          "posting_id": "3902745810",
+          "score": 0.590053,
+          "start": 1007,
+          "end": 1646
+        },
+        {
+          "posting_id": "3904412929",
+          "score": 0.55954,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.546094,
+          "start": 499,
+          "end": 1183
+        },
+        {
+          "posting_id": "3905259183",
+          "score": 0.513642,
+          "start": 1733,
+          "end": 2629
+        },
+        {
+          "posting_id": "3904415699",
+          "score": 0.49024,
+          "start": 698,
+          "end": 1489
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q04",
+      "split": "dev",
+      "query": "I want hands-on experience training predictive models on real customer or product datasets, not just cleaning spreadsheets all summer.",
+      "ranked_ids": [
+        "3898177352",
+        "3904385647",
+        "3901992642",
+        "3901983526",
+        "3905366757"
+      ],
+      "scores": [
+        0.524088,
+        0.479539,
+        0.473884,
+        0.471083,
+        0.459959
+      ],
+      "hits": [
+        {
+          "posting_id": "3898177352",
+          "score": 0.524088,
+          "start": 2059,
+          "end": 2957
+        },
+        {
+          "posting_id": "3904385647",
+          "score": 0.479539,
+          "start": 1295,
+          "end": 2114
+        },
+        {
+          "posting_id": "3901992642",
+          "score": 0.473884,
+          "start": 1875,
+          "end": 2710
+        },
+        {
+          "posting_id": "3901983526",
+          "score": 0.471083,
+          "start": 1647,
+          "end": 2555
+        },
+        {
+          "posting_id": "3905366757",
+          "score": 0.459959,
+          "start": 1354,
+          "end": 2121
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q05",
+      "split": "dev",
+      "query": "I'm interested in automating deployments, writing infrastructure code, and keeping cloud services reliable.",
+      "ranked_ids": [
+        "3902831409",
+        "3904360838",
+        "3904722200",
+        "3901154660",
+        "3903467710"
+      ],
+      "scores": [
+        0.607586,
+        0.604889,
+        0.572574,
+        0.542819,
+        0.512678
+      ],
+      "hits": [
+        {
+          "posting_id": "3902831409",
+          "score": 0.607586,
+          "start": 1290,
+          "end": 2173
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.604889,
+          "start": 2089,
+          "end": 2968
+        },
+        {
+          "posting_id": "3904722200",
+          "score": 0.572574,
+          "start": 1484,
+          "end": 2271
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.542819,
+          "start": 2183,
+          "end": 2899
+        },
+        {
+          "posting_id": "3903467710",
+          "score": 0.512678,
+          "start": 1231,
+          "end": 2047
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q06",
+      "split": "test",
+      "query": "I want to build iOS or Android apps that real people use every day, focusing on smooth animations and offline support.",
+      "ranked_ids": [
+        "3905318852",
+        "3901981534",
+        "3891852983",
+        "3894657693",
+        "3904710813"
+      ],
+      "scores": [
+        0.488251,
+        0.449849,
+        0.42985,
+        0.42052,
+        0.41738
+      ],
+      "hits": [
+        {
+          "posting_id": "3905318852",
+          "score": 0.488251,
+          "start": 0,
+          "end": 736
+        },
+        {
+          "posting_id": "3901981534",
+          "score": 0.449849,
+          "start": 1768,
+          "end": 2587
+        },
+        {
+          "posting_id": "3891852983",
+          "score": 0.42985,
+          "start": 2487,
+          "end": 2889
+        },
+        {
+          "posting_id": "3894657693",
+          "score": 0.42052,
+          "start": 595,
+          "end": 1376
+        },
+        {
+          "posting_id": "3904710813",
+          "score": 0.41738,
+          "start": 1607,
+          "end": 2436
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q07",
+      "split": "test",
+      "query": "I like digging into user behavior logs to figure out why people drop off and presenting findings to product managers.",
+      "ranked_ids": [
+        "3901983526",
+        "3901177266",
+        "3901937798",
+        "3904574621",
+        "3903887926"
+      ],
+      "scores": [
+        0.406951,
+        0.374186,
+        0.358549,
+        0.357787,
+        0.350855
+      ],
+      "hits": [
+        {
+          "posting_id": "3901983526",
+          "score": 0.406951,
+          "start": 3575,
+          "end": 4337
+        },
+        {
+          "posting_id": "3901177266",
+          "score": 0.374186,
+          "start": 612,
+          "end": 1376
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.358549,
+          "start": 1086,
+          "end": 1753
+        },
+        {
+          "posting_id": "3904574621",
+          "score": 0.357787,
+          "start": 1310,
+          "end": 1460
+        },
+        {
+          "posting_id": "3903887926",
+          "score": 0.350855,
+          "start": 1210,
+          "end": 2021
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q08",
+      "split": "test",
+      "query": "I'm a computer engineering student who enjoys low-level programming in C or C++ close to hardware and operating systems.",
+      "ranked_ids": [
+        "3901946394",
+        "3901991739",
+        "3904710813",
+        "3904722200",
+        "3902952176"
+      ],
+      "scores": [
+        0.514746,
+        0.483865,
+        0.445292,
+        0.437319,
+        0.433614
+      ],
+      "hits": [
+        {
+          "posting_id": "3901946394",
+          "score": 0.514746,
+          "start": 3232,
+          "end": 4110
+        },
+        {
+          "posting_id": "3901991739",
+          "score": 0.483865,
+          "start": 2190,
+          "end": 3009
+        },
+        {
+          "posting_id": "3904710813",
+          "score": 0.445292,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3904722200",
+          "score": 0.437319,
+          "start": 2223,
+          "end": 2849
+        },
+        {
+          "posting_id": "3902952176",
+          "score": 0.433614,
+          "start": 1785,
+          "end": 2597
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q09",
+      "split": "test",
+      "query": "I want to design ETL pipelines, work with Spark or Airflow, and help maintain a cloud data warehouse.",
+      "ranked_ids": [
+        "3904360838",
+        "3901154660",
+        "3902831409",
+        "3889282674",
+        "3905366757"
+      ],
+      "scores": [
+        0.534268,
+        0.501947,
+        0.498128,
+        0.467606,
+        0.465163
+      ],
+      "hits": [
+        {
+          "posting_id": "3904360838",
+          "score": 0.534268,
+          "start": 1372,
+          "end": 2205
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.501947,
+          "start": 2183,
+          "end": 2899
+        },
+        {
+          "posting_id": "3902831409",
+          "score": 0.498128,
+          "start": 1290,
+          "end": 2173
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.467606,
+          "start": 763,
+          "end": 1438
+        },
+        {
+          "posting_id": "3905366757",
+          "score": 0.465163,
+          "start": 1354,
+          "end": 2121
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q10",
+      "split": "test",
+      "query": "I'm curious about finding vulnerabilities in web applications, hardening authentication flows, and learning defensive security practices.",
+      "ranked_ids": [
+        "3904429414",
+        "3895584764",
+        "3901989836",
+        "3901960129",
+        "3887934099"
+      ],
+      "scores": [
+        0.436018,
+        0.388948,
+        0.376305,
+        0.356642,
+        0.352721
+      ],
+      "hits": [
+        {
+          "posting_id": "3904429414",
+          "score": 0.436018,
+          "start": 2713,
+          "end": 3507
+        },
+        {
+          "posting_id": "3895584764",
+          "score": 0.388948,
+          "start": 1462,
+          "end": 2282
+        },
+        {
+          "posting_id": "3901989836",
+          "score": 0.376305,
+          "start": 1324,
+          "end": 2121
+        },
+        {
+          "posting_id": "3901960129",
+          "score": 0.356642,
+          "start": 2326,
+          "end": 3254
+        },
+        {
+          "posting_id": "3887934099",
+          "score": 0.352721,
+          "start": 1834,
+          "end": 2608
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q11",
+      "split": "test",
+      "query": "I'd love to work on text understanding, search relevance, or building tools powered by large language models.",
+      "ranked_ids": [
+        "3901154660",
+        "3889282674",
+        "3904385647",
+        "3898177352",
+        "3901991739"
+      ],
+      "scores": [
+        0.458388,
+        0.410212,
+        0.409171,
+        0.4005,
+        0.374858
+      ],
+      "hits": [
+        {
+          "posting_id": "3901154660",
+          "score": 0.458388,
+          "start": 2900,
+          "end": 3925
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.410212,
+          "start": 763,
+          "end": 1438
+        },
+        {
+          "posting_id": "3904385647",
+          "score": 0.409171,
+          "start": 1989,
+          "end": 2846
+        },
+        {
+          "posting_id": "3898177352",
+          "score": 0.4005,
+          "start": 2059,
+          "end": 2957
+        },
+        {
+          "posting_id": "3901991739",
+          "score": 0.374858,
+          "start": 2190,
+          "end": 3009
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q12",
+      "split": "test",
+      "query": "I enjoy owning features end to end, from designing the database schema and REST endpoints to polishing the UI components that users click on.",
+      "ranked_ids": [
+        "3904710813",
+        "3901182095",
+        "3902745810",
+        "3901943712",
+        "3891803982"
+      ],
+      "scores": [
+        0.361606,
+        0.344489,
+        0.331595,
+        0.32267,
+        0.308071
+      ],
+      "hits": [
+        {
+          "posting_id": "3904710813",
+          "score": 0.361606,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.344489,
+          "start": 2550,
+          "end": 3294
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.331595,
+          "start": 1007,
+          "end": 1646
+        },
+        {
+          "posting_id": "3901943712",
+          "score": 0.32267,
+          "start": 1262,
+          "end": 1970
+        },
+        {
+          "posting_id": "3891803982",
+          "score": 0.308071,
+          "start": 5185,
+          "end": 5910
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q13",
+      "split": "test",
+      "query": "I'm really into statistics and running controlled online experiments to measure whether a new feature actually moves the needle.",
+      "ranked_ids": [
+        "3901983526",
+        "3903887926",
+        "3891077280",
+        "3891047150",
+        "3904360838"
+      ],
+      "scores": [
+        0.308643,
+        0.288941,
+        0.271247,
+        0.259609,
+        0.256701
+      ],
+      "hits": [
+        {
+          "posting_id": "3901983526",
+          "score": 0.308643,
+          "start": 1647,
+          "end": 2555
+        },
+        {
+          "posting_id": "3903887926",
+          "score": 0.288941,
+          "start": 1210,
+          "end": 2021
+        },
+        {
+          "posting_id": "3891077280",
+          "score": 0.271247,
+          "start": 697,
+          "end": 1561
+        },
+        {
+          "posting_id": "3891047150",
+          "score": 0.259609,
+          "start": 3619,
+          "end": 4316
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.256701,
+          "start": 0,
+          "end": 763
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q14",
+      "split": "test",
+      "query": "I want to write automated test suites and build tooling that catches bugs before code ships.",
+      "ranked_ids": [
+        "3903838894",
+        "3900084843",
+        "3902837870",
+        "3899928860",
+        "3905360656"
+      ],
+      "scores": [
+        0.458484,
+        0.406869,
+        0.404245,
+        0.402392,
+        0.379231
+      ],
+      "hits": [
+        {
+          "posting_id": "3903838894",
+          "score": 0.458484,
+          "start": 1033,
+          "end": 1856
+        },
+        {
+          "posting_id": "3900084843",
+          "score": 0.406869,
+          "start": 541,
+          "end": 1374
+        },
+        {
+          "posting_id": "3902837870",
+          "score": 0.404245,
+          "start": 1156,
+          "end": 1892
+        },
+        {
+          "posting_id": "3899928860",
+          "score": 0.402392,
+          "start": 1402,
+          "end": 1599
+        },
+        {
+          "posting_id": "3905360656",
+          "score": 0.379231,
+          "start": 699,
+          "end": 1581
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q15",
+      "split": "test",
+      "query": "I'm interested in teaching computers to interpret images or video, like object detection, medical imaging, or visual quality inspection.",
+      "ranked_ids": [
+        "3904414298",
+        "3902332069",
+        "3901942525",
+        "3885108780",
+        "3891072419"
+      ],
+      "scores": [
+        0.602125,
+        0.521028,
+        0.50975,
+        0.492654,
+        0.402336
+      ],
+      "hits": [
+        {
+          "posting_id": "3904414298",
+          "score": 0.602125,
+          "start": 1845,
+          "end": 2587
+        },
+        {
+          "posting_id": "3902332069",
+          "score": 0.521028,
+          "start": 2080,
+          "end": 2828
+        },
+        {
+          "posting_id": "3901942525",
+          "score": 0.50975,
+          "start": 0,
+          "end": 823
+        },
+        {
+          "posting_id": "3885108780",
+          "score": 0.492654,
+          "start": 1387,
+          "end": 2198
+        },
+        {
+          "posting_id": "3891072419",
+          "score": 0.402336,
+          "start": 1283,
+          "end": 1726
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q16",
+      "split": "test",
+      "query": "I want to learn how large-scale distributed systems handle high traffic, message queues, and fault tolerance across microservices in Java or Go.",
+      "ranked_ids": [
+        "3904722200",
+        "3901489773",
+        "3903818851",
+        "3901998338",
+        "3905605787"
+      ],
+      "scores": [
+        0.357543,
+        0.346126,
+        0.318485,
+        0.302957,
+        0.30231
+      ],
+      "hits": [
+        {
+          "posting_id": "3904722200",
+          "score": 0.357543,
+          "start": 0,
+          "end": 804
+        },
+        {
+          "posting_id": "3901489773",
+          "score": 0.346126,
+          "start": 1264,
+          "end": 2199
+        },
+        {
+          "posting_id": "3903818851",
+          "score": 0.318485,
+          "start": 1085,
+          "end": 1978
+        },
+        {
+          "posting_id": "3901998338",
+          "score": 0.302957,
+          "start": 548,
+          "end": 1197
+        },
+        {
+          "posting_id": "3905605787",
+          "score": 0.30231,
+          "start": 557,
+          "end": 1275
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q17",
+      "split": "test",
+      "query": "I enjoy building mathematical models to forecast demand, detect unusual transactions, or estimate risk from historical time series.",
+      "ranked_ids": [
+        "3901182095",
+        "3901983526",
+        "3898177352",
+        "3901937798",
+        "3904360838"
+      ],
+      "scores": [
+        0.443629,
+        0.425474,
+        0.421454,
+        0.333424,
+        0.327439
+      ],
+      "hits": [
+        {
+          "posting_id": "3901182095",
+          "score": 0.443629,
+          "start": 1788,
+          "end": 2583
+        },
+        {
+          "posting_id": "3901983526",
+          "score": 0.425474,
+          "start": 659,
+          "end": 1371
+        },
+        {
+          "posting_id": "3898177352",
+          "score": 0.421454,
+          "start": 2059,
+          "end": 2957
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.333424,
+          "start": 2294,
+          "end": 2726
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.327439,
+          "start": 692,
+          "end": 1529
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q18",
+      "split": "test",
+      "query": "I'd like to build internal tools, CLIs, or CI/CD workflows that make other engineers faster.",
+      "ranked_ids": [
+        "3904710813",
+        "3903838894",
+        "3901946394",
+        "3902837870",
+        "3904367799"
+      ],
+      "scores": [
+        0.542085,
+        0.537155,
+        0.523196,
+        0.48614,
+        0.480365
+      ],
+      "hits": [
+        {
+          "posting_id": "3904710813",
+          "score": 0.542085,
+          "start": 1607,
+          "end": 2436
+        },
+        {
+          "posting_id": "3903838894",
+          "score": 0.537155,
+          "start": 439,
+          "end": 1160
+        },
+        {
+          "posting_id": "3901946394",
+          "score": 0.523196,
+          "start": 2343,
+          "end": 3242
+        },
+        {
+          "posting_id": "3902837870",
+          "score": 0.48614,
+          "start": 1831,
+          "end": 2670
+        },
+        {
+          "posting_id": "3904367799",
+          "score": 0.480365,
+          "start": 1565,
+          "end": 2348
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q19",
+      "split": "test",
+      "query": "As a sophomore just getting into data science, I want a supportive team where I can practice Python, SQL, and exploratory analysis on real-world datasets.",
+      "ranked_ids": [
+        "3901182095",
+        "3901983526",
+        "3903873371",
+        "3885107986",
+        "3889282674"
+      ],
+      "scores": [
+        0.585918,
+        0.564155,
+        0.552897,
+        0.548299,
+        0.546988
+      ],
+      "hits": [
+        {
+          "posting_id": "3901182095",
+          "score": 0.585918,
+          "start": 3836,
+          "end": 4698
+        },
+        {
+          "posting_id": "3901983526",
+          "score": 0.564155,
+          "start": 3001,
+          "end": 3574
+        },
+        {
+          "posting_id": "3903873371",
+          "score": 0.552897,
+          "start": 837,
+          "end": 1573
+        },
+        {
+          "posting_id": "3885107986",
+          "score": 0.548299,
+          "start": 633,
+          "end": 1416
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.546988,
+          "start": 763,
+          "end": 1438
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q20",
+      "split": "test",
+      "query": "I care a lot about making websites fast, intuitive, and accessible for everyone, and collaborating closely with designers.",
+      "ranked_ids": [
+        "3904512313",
+        "3904710813",
+        "3902745810",
+        "3904412929",
+        "3901946394"
+      ],
+      "scores": [
+        0.446635,
+        0.441718,
+        0.424152,
+        0.422626,
+        0.39795
+      ],
+      "hits": [
+        {
+          "posting_id": "3904512313",
+          "score": 0.446635,
+          "start": 1686,
+          "end": 2501
+        },
+        {
+          "posting_id": "3904710813",
+          "score": 0.441718,
+          "start": 3106,
+          "end": 3910
+        },
+        {
+          "posting_id": "3902745810",
+          "score": 0.424152,
+          "start": 1007,
+          "end": 1646
+        },
+        {
+          "posting_id": "3904412929",
+          "score": 0.422626,
+          "start": 0,
+          "end": 739
+        },
+        {
+          "posting_id": "3901946394",
+          "score": 0.39795,
+          "start": 2343,
+          "end": 3242
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q21",
+      "split": "test",
+      "query": "I want to bridge machine learning and software engineering by packaging models into low-latency APIs and monitoring them in production.",
+      "ranked_ids": [
+        "3905366757",
+        "3901154660",
+        "3904722200",
+        "3904360838",
+        "3901942525"
+      ],
+      "scores": [
+        0.477311,
+        0.435533,
+        0.433293,
+        0.421545,
+        0.413864
+      ],
+      "hits": [
+        {
+          "posting_id": "3905366757",
+          "score": 0.477311,
+          "start": 1354,
+          "end": 2121
+        },
+        {
+          "posting_id": "3901154660",
+          "score": 0.435533,
+          "start": 2183,
+          "end": 2899
+        },
+        {
+          "posting_id": "3904722200",
+          "score": 0.433293,
+          "start": 751,
+          "end": 1550
+        },
+        {
+          "posting_id": "3904360838",
+          "score": 0.421545,
+          "start": 1372,
+          "end": 2205
+        },
+        {
+          "posting_id": "3901942525",
+          "score": 0.413864,
+          "start": 0,
+          "end": 823
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q22",
+      "split": "test",
+      "query": "I'm excited about 3D graphics, real-time rendering, or physics simulations.",
+      "ranked_ids": [
+        "3902332069",
+        "3904414298",
+        "3894657693",
+        "3905306914",
+        "3902868196"
+      ],
+      "scores": [
+        0.448575,
+        0.408532,
+        0.382202,
+        0.380528,
+        0.379855
+      ],
+      "hits": [
+        {
+          "posting_id": "3902332069",
+          "score": 0.448575,
+          "start": 2080,
+          "end": 2828
+        },
+        {
+          "posting_id": "3904414298",
+          "score": 0.408532,
+          "start": 1845,
+          "end": 2587
+        },
+        {
+          "posting_id": "3894657693",
+          "score": 0.382202,
+          "start": 1326,
+          "end": 2090
+        },
+        {
+          "posting_id": "3905306914",
+          "score": 0.380528,
+          "start": 0,
+          "end": 723
+        },
+        {
+          "posting_id": "3902868196",
+          "score": 0.379855,
+          "start": 631,
+          "end": 1292
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q23",
+      "split": "test",
+      "query": "I want to apply statistical modeling and data visualization to real-world health, climate, or public-sector problems.",
+      "ranked_ids": [
+        "3904385647",
+        "3901182095",
+        "3898177352",
+        "3901983526",
+        "3889282674"
+      ],
+      "scores": [
+        0.466988,
+        0.447477,
+        0.43004,
+        0.42639,
+        0.390123
+      ],
+      "hits": [
+        {
+          "posting_id": "3904385647",
+          "score": 0.466988,
+          "start": 649,
+          "end": 1418
+        },
+        {
+          "posting_id": "3901182095",
+          "score": 0.447477,
+          "start": 1788,
+          "end": 2583
+        },
+        {
+          "posting_id": "3898177352",
+          "score": 0.43004,
+          "start": 2059,
+          "end": 2957
+        },
+        {
+          "posting_id": "3901983526",
+          "score": 0.42639,
+          "start": 1647,
+          "end": 2555
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.390123,
+          "start": 4594,
+          "end": 5380
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q24",
+      "split": "test",
+      "query": "I'm fascinated by how databases store, index, and query huge volumes of data efficiently.",
+      "ranked_ids": [
+        "3901983526",
+        "3902943589",
+        "3889282674",
+        "3901937798",
+        "3887710955"
+      ],
+      "scores": [
+        0.363655,
+        0.322338,
+        0.316187,
+        0.315399,
+        0.297187
+      ],
+      "hits": [
+        {
+          "posting_id": "3901983526",
+          "score": 0.363655,
+          "start": 1647,
+          "end": 2555
+        },
+        {
+          "posting_id": "3902943589",
+          "score": 0.322338,
+          "start": 741,
+          "end": 1535
+        },
+        {
+          "posting_id": "3889282674",
+          "score": 0.316187,
+          "start": 2670,
+          "end": 3392
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.315399,
+          "start": 2616,
+          "end": 2726
+        },
+        {
+          "posting_id": "3887710955",
+          "score": 0.297187,
+          "start": 469,
+          "end": 1146
+        }
+      ]
+    },
+    {
+      "system": "sbert",
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+      "query_id": "q25",
+      "split": "test",
+      "query": "I want to work with SQL and dashboards to track revenue, customer retention, and marketing campaign performance.",
+      "ranked_ids": [
+        "3904574621",
+        "3901983526",
+        "3902943589",
+        "3901937798",
+        "3891852983"
+      ],
+      "scores": [
+        0.559528,
+        0.482803,
+        0.45156,
+        0.438824,
+        0.437818
+      ],
+      "hits": [
+        {
+          "posting_id": "3904574621",
+          "score": 0.559528,
+          "start": 1310,
+          "end": 1460
+        },
+        {
+          "posting_id": "3901983526",
+          "score": 0.482803,
+          "start": 1260,
+          "end": 1732
+        },
+        {
+          "posting_id": "3902943589",
+          "score": 0.45156,
+          "start": 741,
+          "end": 1535
+        },
+        {
+          "posting_id": "3901937798",
+          "score": 0.438824,
+          "start": 2294,
+          "end": 2726
+        },
+        {
+          "posting_id": "3891852983",
+          "score": 0.437818,
+          "start": 622,
+          "end": 1275
+        }
+      ]
+    }
+  ],
+  "seed": 42
+}
