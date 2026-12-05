@@ -1,0 +1,3266 @@
+{
+ "annotator": "a1",
+ "guideline_version": 2,
+ "postings": {
+  "3891072419": {
+   "done": true,
+   "text_sha1": "0c520fad1d935b41fc76444a73bc1e957dfd1279",
+   "spans": [
+    {
+     "start": 416,
+     "end": 441,
+     "label": "SKILL"
+    },
+    {
+     "start": 443,
+     "end": 466,
+     "label": "SKILL"
+    },
+    {
+     "start": 468,
+     "end": 488,
+     "label": "SKILL"
+    },
+    {
+     "start": 1112,
+     "end": 1129,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1312,
+     "end": 1394,
+     "label": "SKILL"
+    },
+    {
+     "start": 1485,
+     "end": 1520,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1522,
+     "end": 1547,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1549,
+     "end": 1595,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1601,
+     "end": 1651,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1709,
+     "end": 1725,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3891086969": {
+   "done": true,
+   "text_sha1": "56b18778bd14b04efe8c52a63429b06b47d7df42",
+   "spans": [
+    {
+     "start": 233,
+     "end": 283,
+     "label": "SKILL"
+    },
+    {
+     "start": 284,
+     "end": 327,
+     "label": "SKILL"
+    },
+    {
+     "start": 343,
+     "end": 361,
+     "label": "SKILL"
+    },
+    {
+     "start": 431,
+     "end": 451,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 453,
+     "end": 469,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 477,
+     "end": 507,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 927,
+     "end": 991,
+     "label": "SKILL"
+    },
+    {
+     "start": 993,
+     "end": 1008,
+     "label": "SKILL"
+    },
+    {
+     "start": 1049,
+     "end": 1075,
+     "label": "SKILL"
+    },
+    {
+     "start": 1117,
+     "end": 1154,
+     "label": "SKILL"
+    },
+    {
+     "start": 1156,
+     "end": 1174,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3894568283": {
+   "done": true,
+   "text_sha1": "77a8478097ddd0452f3f261c943568f99e5b5580",
+   "spans": [
+    {
+     "start": 107,
+     "end": 155,
+     "label": "SKILL"
+    },
+    {
+     "start": 242,
+     "end": 258,
+     "label": "SKILL"
+    },
+    {
+     "start": 337,
+     "end": 353,
+     "label": "SKILL"
+    },
+    {
+     "start": 636,
+     "end": 656,
+     "label": "SKILL"
+    },
+    {
+     "start": 700,
+     "end": 718,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 720,
+     "end": 737,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 739,
+     "end": 767,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 769,
+     "end": 787,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 792,
+     "end": 806,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1327,
+     "end": 1337,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1339,
+     "end": 1343,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1348,
+     "end": 1358,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1529,
+     "end": 1556,
+     "label": "SKILL"
+    },
+    {
+     "start": 1558,
+     "end": 1592,
+     "label": "SKILL"
+    },
+    {
+     "start": 1594,
+     "end": 1618,
+     "label": "SKILL"
+    },
+    {
+     "start": 1915,
+     "end": 1964,
+     "label": "SKILL"
+    },
+    {
+     "start": 2052,
+     "end": 2095,
+     "label": "SKILL"
+    },
+    {
+     "start": 2126,
+     "end": 2207,
+     "label": "SKILL"
+    },
+    {
+     "start": 2252,
+     "end": 2280,
+     "label": "SKILL"
+    },
+    {
+     "start": 2335,
+     "end": 2408,
+     "label": "SKILL"
+    },
+    {
+     "start": 2427,
+     "end": 2446,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2450,
+     "end": 2540,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2550,
+     "end": 2563,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2567,
+     "end": 2583,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2592,
+     "end": 2631,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2651,
+     "end": 2667,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2676,
+     "end": 2688,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2697,
+     "end": 2708,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2717,
+     "end": 2756,
+     "label": "SKILL"
+    },
+    {
+     "start": 2758,
+     "end": 2773,
+     "label": "SKILL"
+    },
+    {
+     "start": 2786,
+     "end": 2847,
+     "label": "SKILL"
+    },
+    {
+     "start": 2849,
+     "end": 2885,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3899928860": {
+   "done": true,
+   "text_sha1": "d91e60ec1df93c5a2e25a12c1526fdf38bb94bab",
+   "spans": [
+    {
+     "start": 637,
+     "end": 663,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 683,
+     "end": 714,
+     "label": "SKILL"
+    },
+    {
+     "start": 716,
+     "end": 751,
+     "label": "SKILL"
+    },
+    {
+     "start": 757,
+     "end": 811,
+     "label": "SKILL"
+    },
+    {
+     "start": 868,
+     "end": 906,
+     "label": "SKILL"
+    },
+    {
+     "start": 969,
+     "end": 995,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1085,
+     "end": 1133,
+     "label": "SKILL"
+    },
+    {
+     "start": 1147,
+     "end": 1202,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1203,
+     "end": 1250,
+     "label": "SKILL"
+    },
+    {
+     "start": 1268,
+     "end": 1298,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1309,
+     "end": 1354,
+     "label": "SKILL"
+    },
+    {
+     "start": 1362,
+     "end": 1401,
+     "label": "SKILL"
+    },
+    {
+     "start": 1413,
+     "end": 1444,
+     "label": "SKILL"
+    },
+    {
+     "start": 1461,
+     "end": 1484,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1512,
+     "end": 1543,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1571,
+     "end": 1575,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1577,
+     "end": 1587,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1593,
+     "end": 1598,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3901182095": {
+   "done": true,
+   "text_sha1": "a372275fc45dc5e06a6ddf9831246e22ff37984e",
+   "spans": [
+    {
+     "start": 937,
+     "end": 949,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1213,
+     "end": 1225,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1259,
+     "end": 1275,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1281,
+     "end": 1322,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1326,
+     "end": 1342,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1358,
+     "end": 1395,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1788,
+     "end": 1865,
+     "label": "SKILL"
+    },
+    {
+     "start": 1867,
+     "end": 1973,
+     "label": "SKILL"
+    },
+    {
+     "start": 1951,
+     "end": 1973,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1975,
+     "end": 2048,
+     "label": "SKILL"
+    },
+    {
+     "start": 2050,
+     "end": 2116,
+     "label": "SKILL"
+    },
+    {
+     "start": 2118,
+     "end": 2189,
+     "label": "SKILL"
+    },
+    {
+     "start": 2206,
+     "end": 2229,
+     "label": "SKILL"
+    },
+    {
+     "start": 2231,
+     "end": 2340,
+     "label": "SKILL"
+    },
+    {
+     "start": 2342,
+     "end": 2420,
+     "label": "SKILL"
+    },
+    {
+     "start": 2422,
+     "end": 2471,
+     "label": "SKILL"
+    },
+    {
+     "start": 2473,
+     "end": 2522,
+     "label": "SKILL"
+    },
+    {
+     "start": 2716,
+     "end": 2801,
+     "label": "SKILL"
+    },
+    {
+     "start": 2838,
+     "end": 2890,
+     "label": "SKILL"
+    },
+    {
+     "start": 2926,
+     "end": 2981,
+     "label": "SKILL"
+    },
+    {
+     "start": 3025,
+     "end": 3099,
+     "label": "SKILL"
+    },
+    {
+     "start": 3123,
+     "end": 3175,
+     "label": "SKILL"
+    },
+    {
+     "start": 3187,
+     "end": 3293,
+     "label": "SKILL"
+    },
+    {
+     "start": 3332,
+     "end": 3429,
+     "label": "SKILL"
+    },
+    {
+     "start": 3471,
+     "end": 3515,
+     "label": "SKILL"
+    },
+    {
+     "start": 3636,
+     "end": 3710,
+     "label": "SKILL"
+    },
+    {
+     "start": 3749,
+     "end": 3772,
+     "label": "SKILL"
+    },
+    {
+     "start": 3855,
+     "end": 3900,
+     "label": "SKILL"
+    },
+    {
+     "start": 3991,
+     "end": 3999,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4003,
+     "end": 4029,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4033,
+     "end": 4044,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4046,
+     "end": 4056,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4058,
+     "end": 4074,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4076,
+     "end": 4088,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4099,
+     "end": 4118,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4170,
+     "end": 4178,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4180,
+     "end": 4194,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4196,
+     "end": 4207,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4213,
+     "end": 4223,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4244,
+     "end": 4256,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4353,
+     "end": 4359,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4363,
+     "end": 4364,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4429,
+     "end": 4455,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4460,
+     "end": 4510,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4541,
+     "end": 4587,
+     "label": "SKILL"
+    },
+    {
+     "start": 4589,
+     "end": 4610,
+     "label": "SKILL"
+    },
+    {
+     "start": 4616,
+     "end": 4697,
+     "label": "SKILL"
+    },
+    {
+     "start": 4763,
+     "end": 4804,
+     "label": "SKILL"
+    },
+    {
+     "start": 4816,
+     "end": 4878,
+     "label": "SKILL"
+    },
+    {
+     "start": 4880,
+     "end": 4896,
+     "label": "SKILL"
+    },
+    {
+     "start": 4904,
+     "end": 4969,
+     "label": "SKILL"
+    },
+    {
+     "start": 5012,
+     "end": 5050,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3901345525": {
+   "done": true,
+   "text_sha1": "51c931d95c07262c586998b1547c7c422d33775f",
+   "spans": [
+    {
+     "start": 33,
+     "end": 56,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 69,
+     "end": 85,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 779,
+     "end": 781,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 786,
+     "end": 790,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 940,
+     "end": 953,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1441,
+     "end": 1461,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3901937798": {
+   "done": true,
+   "text_sha1": "748b0e2d964e9a0f29ac9c996050c77f2673b281",
+   "spans": [
+    {
+     "start": 1592,
+     "end": 1598,
+     "label": "SKILL"
+    },
+    {
+     "start": 1600,
+     "end": 1608,
+     "label": "SKILL"
+    },
+    {
+     "start": 1610,
+     "end": 1620,
+     "label": "SKILL"
+    },
+    {
+     "start": 1626,
+     "end": 1638,
+     "label": "SKILL"
+    },
+    {
+     "start": 1934,
+     "end": 1980,
+     "label": "SKILL"
+    },
+    {
+     "start": 2056,
+     "end": 2105,
+     "label": "SKILL"
+    },
+    {
+     "start": 2117,
+     "end": 2159,
+     "label": "SKILL"
+    },
+    {
+     "start": 2193,
+     "end": 2229,
+     "label": "SKILL"
+    },
+    {
+     "start": 2234,
+     "end": 2292,
+     "label": "SKILL"
+    },
+    {
+     "start": 2363,
+     "end": 2412,
+     "label": "SKILL"
+    },
+    {
+     "start": 2500,
+     "end": 2505,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2507,
+     "end": 2511,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2513,
+     "end": 2536,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2538,
+     "end": 2568,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2596,
+     "end": 2614,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2766,
+     "end": 2798,
+     "label": "SKILL"
+    },
+    {
+     "start": 2851,
+     "end": 2886,
+     "label": "SKILL"
+    },
+    {
+     "start": 2902,
+     "end": 2949,
+     "label": "SKILL"
+    },
+    {
+     "start": 2953,
+     "end": 3011,
+     "label": "SKILL"
+    },
+    {
+     "start": 3027,
+     "end": 3179,
+     "label": "SKILL"
+    },
+    {
+     "start": 3224,
+     "end": 3339,
+     "label": "SKILL"
+    },
+    {
+     "start": 3382,
+     "end": 3489,
+     "label": "SKILL"
+    },
+    {
+     "start": 3530,
+     "end": 3640,
+     "label": "SKILL"
+    },
+    {
+     "start": 3743,
+     "end": 3752,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3754,
+     "end": 3760,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3765,
+     "end": 3771,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3783,
+     "end": 3800,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3806,
+     "end": 3824,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3834,
+     "end": 3841,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3843,
+     "end": 3846,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3848,
+     "end": 3864,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3866,
+     "end": 3885,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3887,
+     "end": 3899,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3901,
+     "end": 3911,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3913,
+     "end": 3926,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3928,
+     "end": 3939,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3941,
+     "end": 3953,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4028,
+     "end": 4052,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4067,
+     "end": 4079,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4080,
+     "end": 4178,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4179,
+     "end": 4203,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4205,
+     "end": 4218,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4224,
+     "end": 4249,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4297,
+     "end": 4312,
+     "label": "SKILL"
+    },
+    {
+     "start": 4323,
+     "end": 4343,
+     "label": "SKILL"
+    },
+    {
+     "start": 4517,
+     "end": 4520,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4528,
+     "end": 4534,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4556,
+     "end": 4576,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4593,
+     "end": 4600,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4602,
+     "end": 4610,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4621,
+     "end": 4648,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4660,
+     "end": 4716,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3901942525": {
+   "done": true,
+   "text_sha1": "927ae70828de9b9340b565bc6ca121353d6b09b2",
+   "spans": [
+    {
+     "start": 82,
+     "end": 126,
+     "label": "SKILL"
+    },
+    {
+     "start": 131,
+     "end": 166,
+     "label": "SKILL"
+    },
+    {
+     "start": 256,
+     "end": 383,
+     "label": "SKILL"
+    },
+    {
+     "start": 454,
+     "end": 538,
+     "label": "SKILL"
+    },
+    {
+     "start": 539,
+     "end": 592,
+     "label": "SKILL"
+    },
+    {
+     "start": 593,
+     "end": 673,
+     "label": "SKILL"
+    },
+    {
+     "start": 674,
+     "end": 734,
+     "label": "SKILL"
+    },
+    {
+     "start": 749,
+     "end": 805,
+     "label": "SKILL"
+    },
+    {
+     "start": 852,
+     "end": 858,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 870,
+     "end": 892,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 894,
+     "end": 914,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 919,
+     "end": 936,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 978,
+     "end": 996,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1063,
+     "end": 1078,
+     "label": "SKILL"
+    },
+    {
+     "start": 1080,
+     "end": 1118,
+     "label": "SKILL"
+    },
+    {
+     "start": 1163,
+     "end": 1173,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1227,
+     "end": 1244,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1246,
+     "end": 1262,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1264,
+     "end": 1279,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1281,
+     "end": 1297,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1301,
+     "end": 1316,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1333,
+     "end": 1339,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1344,
+     "end": 1350,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3901946394": {
+   "done": true,
+   "text_sha1": "85ab76477259226cd3b962f625c04b6c33a6e604",
+   "spans": [
+    {
+     "start": 2157,
+     "end": 2214,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2224,
+     "end": 2254,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2343,
+     "end": 2366,
+     "label": "SKILL"
+    },
+    {
+     "start": 2367,
+     "end": 2408,
+     "label": "SKILL"
+    },
+    {
+     "start": 2409,
+     "end": 2443,
+     "label": "SKILL"
+    },
+    {
+     "start": 2444,
+     "end": 2479,
+     "label": "SKILL"
+    },
+    {
+     "start": 2480,
+     "end": 2538,
+     "label": "SKILL"
+    },
+    {
+     "start": 2826,
+     "end": 2827,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2829,
+     "end": 2832,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2834,
+     "end": 2840,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2842,
+     "end": 2852,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2854,
+     "end": 2858,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2869,
+     "end": 2872,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2874,
+     "end": 2883,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2885,
+     "end": 2888,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2890,
+     "end": 2895,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2897,
+     "end": 2900,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2905,
+     "end": 2923,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2946,
+     "end": 2952,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2953,
+     "end": 2989,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2991,
+     "end": 3006,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3011,
+     "end": 3030,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3032,
+     "end": 3060,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3062,
+     "end": 3099,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3101,
+     "end": 3133,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3298,
+     "end": 3324,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3341,
+     "end": 3357,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3359,
+     "end": 3379,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3381,
+     "end": 3401,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3480,
+     "end": 3481,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3483,
+     "end": 3486,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3488,
+     "end": 3494,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3496,
+     "end": 3506,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3508,
+     "end": 3512,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3538,
+     "end": 3549,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3561,
+     "end": 3587,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3716,
+     "end": 3749,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3763,
+     "end": 3790,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3824,
+     "end": 3827,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3830,
+     "end": 3839,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3841,
+     "end": 3844,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3846,
+     "end": 3851,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3853,
+     "end": 3856,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3861,
+     "end": 3879,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3906,
+     "end": 3912,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3930,
+     "end": 3966,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3968,
+     "end": 4007,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4009,
+     "end": 4037,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4039,
+     "end": 4076,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4078,
+     "end": 4110,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 4162,
+     "end": 4230,
+     "label": "SKILL"
+    },
+    {
+     "start": 4231,
+     "end": 4300,
+     "label": "SKILL"
+    },
+    {
+     "start": 4393,
+     "end": 4464,
+     "label": "SKILL"
+    },
+    {
+     "start": 4465,
+     "end": 4514,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3902308715": {
+   "done": true,
+   "text_sha1": "d9ab2bd2c6622de137a584ba0493dffd52db082a",
+   "spans": [
+    {
+     "start": 654,
+     "end": 733,
+     "label": "SKILL"
+    },
+    {
+     "start": 735,
+     "end": 848,
+     "label": "SKILL"
+    },
+    {
+     "start": 850,
+     "end": 888,
+     "label": "SKILL"
+    },
+    {
+     "start": 890,
+     "end": 907,
+     "label": "SKILL"
+    },
+    {
+     "start": 909,
+     "end": 944,
+     "label": "SKILL"
+    },
+    {
+     "start": 946,
+     "end": 1010,
+     "label": "SKILL"
+    },
+    {
+     "start": 1012,
+     "end": 1049,
+     "label": "SKILL"
+    },
+    {
+     "start": 1051,
+     "end": 1067,
+     "label": "SKILL"
+    },
+    {
+     "start": 1072,
+     "end": 1094,
+     "label": "SKILL"
+    },
+    {
+     "start": 1128,
+     "end": 1135,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1139,
+     "end": 1155,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1185,
+     "end": 1211,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1213,
+     "end": 1215,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1239,
+     "end": 1259,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1286,
+     "end": 1301,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1322,
+     "end": 1335,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1360,
+     "end": 1371,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1390,
+     "end": 1404,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1426,
+     "end": 1451,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1456,
+     "end": 1470,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1510,
+     "end": 1518,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1543,
+     "end": 1549,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1551,
+     "end": 1554,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1606,
+     "end": 1618,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1620,
+     "end": 1624,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1649,
+     "end": 1654,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1671,
+     "end": 1683,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1685,
+     "end": 1703,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1705,
+     "end": 1721,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3902756135": {
+   "done": true,
+   "text_sha1": "ec15c842b65aefc25820976ceaf827bce45e3ddc",
+   "spans": [
+    {
+     "start": 1706,
+     "end": 1735,
+     "label": "SKILL"
+    },
+    {
+     "start": 1737,
+     "end": 1798,
+     "label": "SKILL"
+    },
+    {
+     "start": 1804,
+     "end": 1854,
+     "label": "SKILL"
+    },
+    {
+     "start": 2101,
+     "end": 2177,
+     "label": "SKILL"
+    },
+    {
+     "start": 2188,
+     "end": 2232,
+     "label": "SKILL"
+    },
+    {
+     "start": 2292,
+     "end": 2374,
+     "label": "SKILL"
+    },
+    {
+     "start": 2376,
+     "end": 2436,
+     "label": "SKILL"
+    },
+    {
+     "start": 2441,
+     "end": 2488,
+     "label": "SKILL"
+    },
+    {
+     "start": 2588,
+     "end": 2701,
+     "label": "SKILL"
+    },
+    {
+     "start": 2748,
+     "end": 2768,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2782,
+     "end": 2798,
+     "label": "SKILL"
+    },
+    {
+     "start": 2800,
+     "end": 2810,
+     "label": "SKILL"
+    },
+    {
+     "start": 2816,
+     "end": 2828,
+     "label": "SKILL"
+    },
+    {
+     "start": 2834,
+     "end": 2880,
+     "label": "SKILL"
+    },
+    {
+     "start": 2889,
+     "end": 2980,
+     "label": "SKILL"
+    },
+    {
+     "start": 3006,
+     "end": 3014,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3016,
+     "end": 3022,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3026,
+     "end": 3030,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3042,
+     "end": 3058,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3060,
+     "end": 3083,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3138,
+     "end": 3201,
+     "label": "SKILL"
+    },
+    {
+     "start": 3184,
+     "end": 3189,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3209,
+     "end": 3247,
+     "label": "SKILL"
+    },
+    {
+     "start": 3507,
+     "end": 3520,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3522,
+     "end": 3526,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3528,
+     "end": 3533,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3545,
+     "end": 3548,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3575,
+     "end": 3581,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3597,
+     "end": 3607,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3665,
+     "end": 3677,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3681,
+     "end": 3697,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3718,
+     "end": 3721,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3768,
+     "end": 3772,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3774,
+     "end": 3777,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3779,
+     "end": 3785,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3787,
+     "end": 3797,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3799,
+     "end": 3802,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 3804,
+     "end": 3807,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3902949098": {
+   "done": true,
+   "text_sha1": "8fdfa9cf95e573113ead5b449344f6a59ddee640",
+   "spans": [
+    {
+     "start": 673,
+     "end": 741,
+     "label": "SKILL"
+    },
+    {
+     "start": 742,
+     "end": 801,
+     "label": "SKILL"
+    },
+    {
+     "start": 950,
+     "end": 967,
+     "label": "SKILL"
+    },
+    {
+     "start": 972,
+     "end": 991,
+     "label": "SKILL"
+    },
+    {
+     "start": 1047,
+     "end": 1085,
+     "label": "SKILL"
+    },
+    {
+     "start": 1093,
+     "end": 1110,
+     "label": "SKILL"
+    },
+    {
+     "start": 1115,
+     "end": 1134,
+     "label": "SKILL"
+    },
+    {
+     "start": 1135,
+     "end": 1170,
+     "label": "SKILL"
+    },
+    {
+     "start": 1171,
+     "end": 1188,
+     "label": "SKILL"
+    },
+    {
+     "start": 1193,
+     "end": 1215,
+     "label": "SKILL"
+    },
+    {
+     "start": 1253,
+     "end": 1276,
+     "label": "SKILL"
+    },
+    {
+     "start": 1329,
+     "end": 1332,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1350,
+     "end": 1356,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1358,
+     "end": 1360,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1362,
+     "end": 1365,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1367,
+     "end": 1370,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1419,
+     "end": 1423,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1427,
+     "end": 1429,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1431,
+     "end": 1447,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1493,
+     "end": 1498,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1500,
+     "end": 1510,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1525,
+     "end": 1538,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1540,
+     "end": 1548,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1577,
+     "end": 1587,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1591,
+     "end": 1597,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1616,
+     "end": 1637,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1639,
+     "end": 1646,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3902951066": {
+   "done": true,
+   "text_sha1": "629f4906c39abb674911eadca13f83b0fccf5a02",
+   "spans": [
+    {
+     "start": 165,
+     "end": 177,
+     "label": "SKILL"
+    },
+    {
+     "start": 179,
+     "end": 189,
+     "label": "SKILL"
+    },
+    {
+     "start": 191,
+     "end": 212,
+     "label": "SKILL"
+    },
+    {
+     "start": 220,
+     "end": 237,
+     "label": "SKILL"
+    },
+    {
+     "start": 308,
+     "end": 315,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 319,
+     "end": 331,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 333,
+     "end": 355,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 357,
+     "end": 368,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 370,
+     "end": 380,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 705,
+     "end": 722,
+     "label": "SKILL"
+    },
+    {
+     "start": 724,
+     "end": 770,
+     "label": "SKILL"
+    },
+    {
+     "start": 775,
+     "end": 800,
+     "label": "SKILL"
+    },
+    {
+     "start": 802,
+     "end": 855,
+     "label": "SKILL"
+    },
+    {
+     "start": 860,
+     "end": 894,
+     "label": "SKILL"
+    },
+    {
+     "start": 896,
+     "end": 976,
+     "label": "SKILL"
+    },
+    {
+     "start": 978,
+     "end": 1112,
+     "label": "SKILL"
+    },
+    {
+     "start": 1114,
+     "end": 1182,
+     "label": "SKILL"
+    },
+    {
+     "start": 1184,
+     "end": 1243,
+     "label": "SKILL"
+    },
+    {
+     "start": 1245,
+     "end": 1311,
+     "label": "SKILL"
+    },
+    {
+     "start": 1251,
+     "end": 1258,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1316,
+     "end": 1359,
+     "label": "SKILL"
+    },
+    {
+     "start": 1361,
+     "end": 1436,
+     "label": "SKILL"
+    },
+    {
+     "start": 1376,
+     "end": 1381,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3903427732": {
+   "done": true,
+   "text_sha1": "7a87a03d1c1dd8e7d99672d2f6af2e08c76a7e70",
+   "spans": [
+    {
+     "start": 113,
+     "end": 153,
+     "label": "SKILL"
+    },
+    {
+     "start": 322,
+     "end": 353,
+     "label": "SKILL"
+    },
+    {
+     "start": 388,
+     "end": 424,
+     "label": "SKILL"
+    },
+    {
+     "start": 465,
+     "end": 496,
+     "label": "SKILL"
+    },
+    {
+     "start": 769,
+     "end": 786,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 876,
+     "end": 883,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 885,
+     "end": 894,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 896,
+     "end": 900,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 902,
+     "end": 912,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 917,
+     "end": 929,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 943,
+     "end": 959,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 981,
+     "end": 986,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 991,
+     "end": 995,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1008,
+     "end": 1015,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1080,
+     "end": 1101,
+     "label": "SKILL"
+    },
+    {
+     "start": 1103,
+     "end": 1122,
+     "label": "SKILL"
+    },
+    {
+     "start": 1124,
+     "end": 1134,
+     "label": "SKILL"
+    },
+    {
+     "start": 1140,
+     "end": 1189,
+     "label": "SKILL"
+    },
+    {
+     "start": 1201,
+     "end": 1240,
+     "label": "SKILL"
+    },
+    {
+     "start": 1251,
+     "end": 1271,
+     "label": "SKILL"
+    },
+    {
+     "start": 1361,
+     "end": 1362,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1367,
+     "end": 1380,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1396,
+     "end": 1403,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1465,
+     "end": 1468,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1475,
+     "end": 1495,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1501,
+     "end": 1509,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3903467710": {
+   "done": true,
+   "text_sha1": "213749967e58baa4c3a1564ca30f5d5401756a9c",
+   "spans": [
+    {
+     "start": 1231,
+     "end": 1308,
+     "label": "SKILL"
+    },
+    {
+     "start": 1310,
+     "end": 1330,
+     "label": "SKILL"
+    },
+    {
+     "start": 1335,
+     "end": 1365,
+     "label": "SKILL"
+    },
+    {
+     "start": 1519,
+     "end": 1588,
+     "label": "SKILL"
+    },
+    {
+     "start": 1618,
+     "end": 1759,
+     "label": "SKILL"
+    },
+    {
+     "start": 1764,
+     "end": 1849,
+     "label": "SKILL"
+    },
+    {
+     "start": 1850,
+     "end": 1908,
+     "label": "SKILL"
+    },
+    {
+     "start": 1909,
+     "end": 1944,
+     "label": "SKILL"
+    },
+    {
+     "start": 1945,
+     "end": 1971,
+     "label": "SKILL"
+    },
+    {
+     "start": 2070,
+     "end": 2146,
+     "label": "SKILL"
+    },
+    {
+     "start": 2147,
+     "end": 2170,
+     "label": "SKILL"
+    },
+    {
+     "start": 2203,
+     "end": 2246,
+     "label": "SKILL"
+    },
+    {
+     "start": 2350,
+     "end": 2431,
+     "label": "SKILL"
+    },
+    {
+     "start": 2432,
+     "end": 2549,
+     "label": "SKILL"
+    },
+    {
+     "start": 2550,
+     "end": 2599,
+     "label": "SKILL"
+    },
+    {
+     "start": 2627,
+     "end": 2666,
+     "label": "SKILL"
+    },
+    {
+     "start": 2667,
+     "end": 2682,
+     "label": "SKILL"
+    },
+    {
+     "start": 2684,
+     "end": 2692,
+     "label": "SKILL"
+    },
+    {
+     "start": 2694,
+     "end": 2742,
+     "label": "SKILL"
+    },
+    {
+     "start": 2778,
+     "end": 2790,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2795,
+     "end": 2806,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2832,
+     "end": 2874,
+     "label": "SKILL"
+    },
+    {
+     "start": 2933,
+     "end": 2939,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2963,
+     "end": 2971,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3903803233": {
+   "done": true,
+   "text_sha1": "5e4e58bd0378638c01d6d382a4c52f69c28b3973",
+   "spans": [
+    {
+     "start": 157,
+     "end": 170,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 175,
+     "end": 190,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 222,
+     "end": 286,
+     "label": "SKILL"
+    },
+    {
+     "start": 727,
+     "end": 759,
+     "label": "SKILL"
+    },
+    {
+     "start": 1459,
+     "end": 1483,
+     "label": "SKILL"
+    },
+    {
+     "start": 1485,
+     "end": 1540,
+     "label": "SKILL"
+    },
+    {
+     "start": 1546,
+     "end": 1594,
+     "label": "SKILL"
+    },
+    {
+     "start": 1601,
+     "end": 1661,
+     "label": "SKILL"
+    },
+    {
+     "start": 1815,
+     "end": 1889,
+     "label": "SKILL"
+    },
+    {
+     "start": 2132,
+     "end": 2150,
+     "label": "SKILL"
+    },
+    {
+     "start": 2449,
+     "end": 2462,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2581,
+     "end": 2595,
+     "label": "SKILL"
+    },
+    {
+     "start": 2596,
+     "end": 2608,
+     "label": "SKILL"
+    },
+    {
+     "start": 2659,
+     "end": 2682,
+     "label": "SKILL"
+    },
+    {
+     "start": 2687,
+     "end": 2724,
+     "label": "SKILL"
+    },
+    {
+     "start": 2736,
+     "end": 2747,
+     "label": "SKILL"
+    },
+    {
+     "start": 2781,
+     "end": 2797,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3903848028": {
+   "done": true,
+   "text_sha1": "45985125702aaa1f36a6d134fba465c3f1c5f624",
+   "spans": [
+    {
+     "start": 769,
+     "end": 808,
+     "label": "SKILL"
+    },
+    {
+     "start": 824,
+     "end": 867,
+     "label": "SKILL"
+    },
+    {
+     "start": 869,
+     "end": 927,
+     "label": "SKILL"
+    },
+    {
+     "start": 933,
+     "end": 995,
+     "label": "SKILL"
+    },
+    {
+     "start": 1114,
+     "end": 1184,
+     "label": "SKILL"
+    },
+    {
+     "start": 1186,
+     "end": 1228,
+     "label": "SKILL"
+    },
+    {
+     "start": 1230,
+     "end": 1244,
+     "label": "SKILL"
+    },
+    {
+     "start": 1249,
+     "end": 1283,
+     "label": "SKILL"
+    },
+    {
+     "start": 1348,
+     "end": 1410,
+     "label": "SKILL"
+    },
+    {
+     "start": 1427,
+     "end": 1506,
+     "label": "SKILL"
+    },
+    {
+     "start": 1523,
+     "end": 1625,
+     "label": "SKILL"
+    },
+    {
+     "start": 1643,
+     "end": 1659,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1677,
+     "end": 1682,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1684,
+     "end": 1688,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1690,
+     "end": 1700,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1705,
+     "end": 1712,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1714,
+     "end": 1721,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1782,
+     "end": 1812,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1828,
+     "end": 1831,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1833,
+     "end": 1852,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1858,
+     "end": 1870,
+     "label": "SKILL"
+    },
+    {
+     "start": 1917,
+     "end": 1923,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1925,
+     "end": 1926,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1973,
+     "end": 2000,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2121,
+     "end": 2130,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2134,
+     "end": 2142,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2143,
+     "end": 2149,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2153,
+     "end": 2175,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2177,
+     "end": 2193,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2229,
+     "end": 2251,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2253,
+     "end": 2269,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3904390729": {
+   "done": true,
+   "text_sha1": "46e8d9324256b5ba332b511e4ad6f3805ddaec62",
+   "spans": [
+    {
+     "start": 929,
+     "end": 961,
+     "label": "SKILL"
+    },
+    {
+     "start": 978,
+     "end": 993,
+     "label": "SKILL"
+    },
+    {
+     "start": 1008,
+     "end": 1052,
+     "label": "SKILL"
+    },
+    {
+     "start": 1058,
+     "end": 1085,
+     "label": "SKILL"
+    },
+    {
+     "start": 1137,
+     "end": 1153,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1155,
+     "end": 1167,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1210,
+     "end": 1213,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1231,
+     "end": 1267,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1285,
+     "end": 1287,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1345,
+     "end": 1351,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3904412929": {
+   "done": true,
+   "text_sha1": "505233f1d579cc88739379e3503d03234303e407",
+   "spans": [
+    {
+     "start": 44,
+     "end": 128,
+     "label": "SKILL"
+    },
+    {
+     "start": 152,
+     "end": 162,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 164,
+     "end": 168,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 174,
+     "end": 177,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 210,
+     "end": 275,
+     "label": "SKILL"
+    },
+    {
+     "start": 294,
+     "end": 363,
+     "label": "SKILL"
+    },
+    {
+     "start": 364,
+     "end": 412,
+     "label": "SKILL"
+    },
+    {
+     "start": 413,
+     "end": 487,
+     "label": "SKILL"
+    },
+    {
+     "start": 503,
+     "end": 520,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 538,
+     "end": 554,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 618,
+     "end": 655,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 676,
+     "end": 708,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 712,
+     "end": 722,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 724,
+     "end": 729,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 735,
+     "end": 739,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3904512313": {
+   "done": true,
+   "text_sha1": "2157e1abf1e1024f7e3fa1a6484e8d4663be0846",
+   "spans": [
+    {
+     "start": 1588,
+     "end": 1637,
+     "label": "SKILL"
+    },
+    {
+     "start": 1874,
+     "end": 1880,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1882,
+     "end": 1886,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1888,
+     "end": 1900,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1902,
+     "end": 1910,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1912,
+     "end": 1916,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1964,
+     "end": 1971,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1975,
+     "end": 1985,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2013,
+     "end": 2031,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2033,
+     "end": 2044,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2050,
+     "end": 2056,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2237,
+     "end": 2287,
+     "label": "SKILL"
+    },
+    {
+     "start": 2292,
+     "end": 2362,
+     "label": "SKILL"
+    },
+    {
+     "start": 2441,
+     "end": 2501,
+     "label": "SKILL"
+    },
+    {
+     "start": 2537,
+     "end": 2590,
+     "label": "SKILL"
+    },
+    {
+     "start": 2591,
+     "end": 2625,
+     "label": "SKILL"
+    },
+    {
+     "start": 2626,
+     "end": 2659,
+     "label": "SKILL"
+    },
+    {
+     "start": 2660,
+     "end": 2691,
+     "label": "SKILL"
+    },
+    {
+     "start": 2743,
+     "end": 2753,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2757,
+     "end": 2765,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2766,
+     "end": 2772,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2776,
+     "end": 2792,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2794,
+     "end": 2805,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2949,
+     "end": 2976,
+     "label": "SKILL"
+    },
+    {
+     "start": 2978,
+     "end": 3002,
+     "label": "SKILL"
+    },
+    {
+     "start": 3004,
+     "end": 3039,
+     "label": "SKILL"
+    },
+    {
+     "start": 3044,
+     "end": 3098,
+     "label": "SKILL"
+    },
+    {
+     "start": 3099,
+     "end": 3156,
+     "label": "SKILL"
+    },
+    {
+     "start": 3157,
+     "end": 3208,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3904574621": {
+   "done": true,
+   "text_sha1": "3adfa83c05aec1d4a96ac3e38b8e78bc4f805c58",
+   "spans": [
+    {
+     "start": 1016,
+     "end": 1115,
+     "label": "SKILL"
+    },
+    {
+     "start": 1156,
+     "end": 1217,
+     "label": "SKILL"
+    },
+    {
+     "start": 1218,
+     "end": 1309,
+     "label": "SKILL"
+    },
+    {
+     "start": 1310,
+     "end": 1401,
+     "label": "SKILL"
+    },
+    {
+     "start": 1402,
+     "end": 1460,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3904981902": {
+   "done": true,
+   "text_sha1": "56ec082610fd9f9b826e41560b0ebeb9fa775c53",
+   "spans": [
+    {
+     "start": 643,
+     "end": 762,
+     "label": "SKILL"
+    },
+    {
+     "start": 719,
+     "end": 729,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 757,
+     "end": 762,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 764,
+     "end": 834,
+     "label": "SKILL"
+    },
+    {
+     "start": 836,
+     "end": 905,
+     "label": "SKILL"
+    },
+    {
+     "start": 907,
+     "end": 1014,
+     "label": "SKILL"
+    },
+    {
+     "start": 1265,
+     "end": 1273,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1277,
+     "end": 1285,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1286,
+     "end": 1292,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1385,
+     "end": 1407,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1409,
+     "end": 1425,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1498,
+     "end": 1551,
+     "label": "SKILL"
+    },
+    {
+     "start": 1575,
+     "end": 1619,
+     "label": "SKILL"
+    },
+    {
+     "start": 1666,
+     "end": 1671,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1704,
+     "end": 1709,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1711,
+     "end": 1715,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1720,
+     "end": 1730,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  },
+  "3905259183": {
+   "done": true,
+   "text_sha1": "9a0308745ecc15b646f95c68047803acb08d0edb",
+   "spans": [
+    {
+     "start": 778,
+     "end": 911,
+     "label": "SKILL"
+    },
+    {
+     "start": 964,
+     "end": 1097,
+     "label": "SKILL"
+    },
+    {
+     "start": 1258,
+     "end": 1346,
+     "label": "SKILL"
+    },
+    {
+     "start": 1827,
+     "end": 1842,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1847,
+     "end": 1861,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2008,
+     "end": 2014,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2016,
+     "end": 2020,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2022,
+     "end": 2028,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2030,
+     "end": 2035,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2037,
+     "end": 2047,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2049,
+     "end": 2056,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2058,
+     "end": 2066,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2068,
+     "end": 2070,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2077,
+     "end": 2111,
+     "label": "SKILL"
+    },
+    {
+     "start": 2113,
+     "end": 2178,
+     "label": "SKILL"
+    },
+    {
+     "start": 2178,
+     "end": 2195,
+     "label": "SKILL"
+    },
+    {
+     "start": 2197,
+     "end": 2303,
+     "label": "SKILL"
+    },
+    {
+     "start": 2304,
+     "end": 2311,
+     "label": "SKILL"
+    },
+    {
+     "start": 2313,
+     "end": 2322,
+     "label": "SKILL"
+    },
+    {
+     "start": 2328,
+     "end": 2388,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3905391893": {
+   "done": true,
+   "text_sha1": "26c983273aec2c676f95f8d35cf53011ab69705f",
+   "spans": [
+    {
+     "start": 499,
+     "end": 600,
+     "label": "SKILL"
+    },
+    {
+     "start": 641,
+     "end": 654,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 700,
+     "end": 711,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 713,
+     "end": 723,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 725,
+     "end": 741,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 743,
+     "end": 752,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 754,
+     "end": 761,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 785,
+     "end": 839,
+     "label": "SKILL"
+    },
+    {
+     "start": 1069,
+     "end": 1083,
+     "label": "SKILL"
+    },
+    {
+     "start": 1085,
+     "end": 1098,
+     "label": "SKILL"
+    },
+    {
+     "start": 1104,
+     "end": 1119,
+     "label": "SKILL"
+    },
+    {
+     "start": 1217,
+     "end": 1337,
+     "label": "SKILL"
+    },
+    {
+     "start": 1339,
+     "end": 1478,
+     "label": "SKILL"
+    },
+    {
+     "start": 1480,
+     "end": 1619,
+     "label": "SKILL"
+    },
+    {
+     "start": 1621,
+     "end": 1692,
+     "label": "SKILL"
+    },
+    {
+     "start": 1744,
+     "end": 1753,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1791,
+     "end": 1802,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1804,
+     "end": 1814,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1816,
+     "end": 1832,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1834,
+     "end": 1843,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1845,
+     "end": 1852,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1854,
+     "end": 1864,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1865,
+     "end": 1884,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 1898,
+     "end": 1972,
+     "label": "SKILL"
+    },
+    {
+     "start": 1974,
+     "end": 2016,
+     "label": "SKILL"
+    },
+    {
+     "start": 2101,
+     "end": 2128,
+     "label": "SKILL"
+    },
+    {
+     "start": 2130,
+     "end": 2149,
+     "label": "SKILL"
+    },
+    {
+     "start": 2151,
+     "end": 2170,
+     "label": "SKILL"
+    },
+    {
+     "start": 2188,
+     "end": 2195,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2197,
+     "end": 2201,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2203,
+     "end": 2207,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2212,
+     "end": 2216,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2238,
+     "end": 2247,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2258,
+     "end": 2262,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2264,
+     "end": 2269,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2271,
+     "end": 2281,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2283,
+     "end": 2298,
+     "label": "SKILL"
+    },
+    {
+     "start": 2303,
+     "end": 2324,
+     "label": "SKILL"
+    },
+    {
+     "start": 2349,
+     "end": 2370,
+     "label": "SKILL"
+    },
+    {
+     "start": 2383,
+     "end": 2451,
+     "label": "SKILL"
+    },
+    {
+     "start": 2463,
+     "end": 2502,
+     "label": "SKILL"
+    },
+    {
+     "start": 2504,
+     "end": 2556,
+     "label": "SKILL"
+    }
+   ]
+  },
+  "3906249573": {
+   "done": true,
+   "text_sha1": "3c7c581347a932cf5cf3c540fa830d63685b5dce",
+   "spans": [
+    {
+     "start": 17,
+     "end": 53,
+     "label": "SKILL"
+    },
+    {
+     "start": 55,
+     "end": 123,
+     "label": "SKILL"
+    },
+    {
+     "start": 125,
+     "end": 165,
+     "label": "SKILL"
+    },
+    {
+     "start": 186,
+     "end": 246,
+     "label": "SKILL"
+    },
+    {
+     "start": 248,
+     "end": 333,
+     "label": "SKILL"
+    },
+    {
+     "start": 335,
+     "end": 395,
+     "label": "SKILL"
+    },
+    {
+     "start": 527,
+     "end": 533,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 537,
+     "end": 545,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 547,
+     "end": 549,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 551,
+     "end": 563,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 568,
+     "end": 584,
+     "label": "KNOWLEDGE"
+    }
+   ]
+  }
+ }
+}
