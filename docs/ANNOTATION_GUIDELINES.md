@@ -47,6 +47,8 @@ If you really cannot decide between the two, choose SKILL.
 - Job titles, even with a skill inside: "Java Engineer" stays unlabeled. The same goes for the posting's title.
 - Skills, products or values that describe only the company or the team.
 - Vague items: in "**Jest** or other test libraries", only "Jest" is labeled.
+- Section headings such as "Computer Skills", "Reasoning Ability" or "Certificates, Licenses, Registrations".
+  Label the specific items written under them instead.
 - "Participate in" and "contribute to" statements with no concrete skill: "contribute to a collaborative environment".
 - Years of experience, GPA, work authorization, clearance, pay, benefits, equal-opportunity text.
 
