@@ -229,7 +229,17 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 2450,
+     "start": 2477,
+     "end": 2508,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2510,
+     "end": 2519,
+     "label": "KNOWLEDGE"
+    },
+    {
+     "start": 2527,
      "end": 2540,
      "label": "KNOWLEDGE"
     },
@@ -244,9 +254,9 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 2592,
+     "start": 2611,
      "end": 2631,
-     "label": "KNOWLEDGE"
+     "label": "SKILL"
     },
     {
      "start": 2651,
@@ -279,7 +289,7 @@
      "label": "SKILL"
     },
     {
-     "start": 2849,
+     "start": 2864,
      "end": 2885,
      "label": "SKILL"
     }
@@ -320,7 +330,12 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 1085,
+     "start": 1092,
+     "end": 1109,
+     "label": "SKILL"
+    },
+    {
+     "start": 1114,
      "end": 1133,
      "label": "SKILL"
     },
@@ -330,7 +345,7 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 1203,
+     "start": 1217,
      "end": 1250,
      "label": "SKILL"
     },
@@ -345,7 +360,7 @@
      "label": "SKILL"
     },
     {
-     "start": 1362,
+     "start": 1381,
      "end": 1401,
      "label": "SKILL"
     },
@@ -511,11 +526,6 @@
      "label": "SKILL"
     },
     {
-     "start": 3636,
-     "end": 3710,
-     "label": "SKILL"
-    },
-    {
      "start": 3749,
      "end": 3772,
      "label": "SKILL"
@@ -621,7 +631,7 @@
      "label": "SKILL"
     },
     {
-     "start": 4763,
+     "start": 4780,
      "end": 4804,
      "label": "SKILL"
     },
@@ -784,6 +794,16 @@
     },
     {
      "start": 3027,
+     "end": 3104,
+     "label": "SKILL"
+    },
+    {
+     "start": 3106,
+     "end": 3146,
+     "label": "SKILL"
+    },
+    {
+     "start": 3152,
      "end": 3179,
      "label": "SKILL"
     },
@@ -794,6 +814,16 @@
     },
     {
      "start": 3382,
+     "end": 3416,
+     "label": "SKILL"
+    },
+    {
+     "start": 3418,
+     "end": 3457,
+     "label": "SKILL"
+    },
+    {
+     "start": 3463,
      "end": 3489,
      "label": "SKILL"
     },
@@ -883,7 +913,7 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 4080,
+     "start": 4169,
      "end": 4178,
      "label": "KNOWLEDGE"
     },
@@ -1019,7 +1049,7 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 1063,
+     "start": 1070,
      "end": 1078,
      "label": "SKILL"
     },
@@ -1325,22 +1355,32 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 4162,
+     "start": 4175,
+     "end": 4195,
+     "label": "SKILL"
+    },
+    {
+     "start": 4203,
      "end": 4230,
      "label": "SKILL"
     },
     {
-     "start": 4231,
+     "start": 4233,
+     "end": 4271,
+     "label": "SKILL"
+    },
+    {
+     "start": 4284,
      "end": 4300,
      "label": "SKILL"
     },
     {
-     "start": 4393,
+     "start": 4406,
      "end": 4464,
      "label": "SKILL"
     },
     {
-     "start": 4465,
+     "start": 4477,
      "end": 4514,
      "label": "SKILL"
     }
@@ -1602,7 +1642,7 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 3138,
+     "start": 3149,
      "end": 3201,
      "label": "SKILL"
     },
@@ -2050,7 +2090,7 @@
      "label": "SKILL"
     },
     {
-     "start": 1201,
+     "start": 1220,
      "end": 1240,
      "label": "SKILL"
     },
@@ -2171,7 +2211,7 @@
      "label": "SKILL"
     },
     {
-     "start": 2627,
+     "start": 2646,
      "end": 2666,
      "label": "SKILL"
     },
@@ -2186,7 +2226,12 @@
      "label": "SKILL"
     },
     {
-     "start": 2694,
+     "start": 2705,
+     "end": 2731,
+     "label": "SKILL"
+    },
+    {
+     "start": 2733,
      "end": 2742,
      "label": "SKILL"
     },
@@ -2257,7 +2302,7 @@
      "label": "SKILL"
     },
     {
-     "start": 1601,
+     "start": 1612,
      "end": 1661,
      "label": "SKILL"
     },
@@ -2287,7 +2332,7 @@
      "label": "SKILL"
     },
     {
-     "start": 2659,
+     "start": 2670,
      "end": 2682,
      "label": "SKILL"
     },
@@ -2353,7 +2398,12 @@
      "label": "SKILL"
     },
     {
-     "start": 1348,
+     "start": 1359,
+     "end": 1371,
+     "label": "SKILL"
+    },
+    {
+     "start": 1376,
      "end": 1410,
      "label": "SKILL"
     },
@@ -2363,7 +2413,12 @@
      "label": "SKILL"
     },
     {
-     "start": 1523,
+     "start": 1549,
+     "end": 1569,
+     "label": "SKILL"
+    },
+    {
+     "start": 1573,
      "end": 1625,
      "label": "SKILL"
     },
@@ -2667,12 +2722,7 @@
     },
     {
      "start": 2237,
-     "end": 2287,
-     "label": "SKILL"
-    },
-    {
-     "start": 2292,
-     "end": 2362,
+     "end": 2302,
      "label": "SKILL"
     },
     {
@@ -2726,17 +2776,17 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 2949,
+     "start": 2956,
      "end": 2976,
      "label": "SKILL"
     },
     {
-     "start": 2978,
+     "start": 2988,
      "end": 3002,
      "label": "SKILL"
     },
     {
-     "start": 3004,
+     "start": 3012,
      "end": 3039,
      "label": "SKILL"
     },
@@ -2895,6 +2945,31 @@
     },
     {
      "start": 1258,
+     "end": 1271,
+     "label": "SKILL"
+    },
+    {
+     "start": 1273,
+     "end": 1284,
+     "label": "SKILL"
+    },
+    {
+     "start": 1286,
+     "end": 1291,
+     "label": "SKILL"
+    },
+    {
+     "start": 1293,
+     "end": 1300,
+     "label": "SKILL"
+    },
+    {
+     "start": 1306,
+     "end": 1313,
+     "label": "SKILL"
+    },
+    {
+     "start": 1328,
      "end": 1346,
      "label": "SKILL"
     },
@@ -2954,7 +3029,7 @@
      "label": "SKILL"
     },
     {
-     "start": 2113,
+     "start": 2125,
      "end": 2178,
      "label": "SKILL"
     },
@@ -2964,7 +3039,12 @@
      "label": "SKILL"
     },
     {
-     "start": 2197,
+     "start": 2208,
+     "end": 2241,
+     "label": "SKILL"
+    },
+    {
+     "start": 2246,
      "end": 2303,
      "label": "SKILL"
     },
@@ -3105,7 +3185,12 @@
      "label": "KNOWLEDGE"
     },
     {
-     "start": 1898,
+     "start": 1913,
+     "end": 1928,
+     "label": "SKILL"
+    },
+    {
+     "start": 1933,
      "end": 1972,
      "label": "SKILL"
     },
@@ -3190,12 +3275,12 @@
      "label": "SKILL"
     },
     {
-     "start": 2463,
+     "start": 2482,
      "end": 2502,
      "label": "SKILL"
     },
     {
-     "start": 2504,
+     "start": 2515,
      "end": 2556,
      "label": "SKILL"
     }

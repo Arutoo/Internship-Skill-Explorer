@@ -34,9 +34,11 @@ The five were drawn at random with a fixed seed. The second person works alone, 
 ```
 When you have both finished these five, and **before** you discuss them, measure agreement and keep the output for the report:
 ```powershell
-.\.venv\Scripts\python.exe tools\label_server.py --agreement a1 a2
+.\.venv\Scripts\python.exe tools\label_server.py --agreement a1raw a2
 ```
-Save a copy of `spans_a1.json` first, then settle the differences in your own version (a1). That becomes the gold standard.
+`spans_a1raw.json` is the first annotator's original labels, before the consistency review that produced `spans_a1.json`.
+Agreement uses the original so both sides are independent first passes. Do not edit `spans_a1raw.json`.
+Then settle the differences in `spans_a1.json` (a1). That becomes the gold standard.
 
 ## 3. Search relevance (206 pairs)
 Same tool, at http://127.0.0.1:8765/judge. Press 1 for relevant or 0 for not relevant.
