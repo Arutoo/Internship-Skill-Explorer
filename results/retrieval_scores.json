@@ -1,0 +1,443 @@
+{
+  "k": 5,
+  "systems": {
+    "tfidf_doc": {
+      "model_name": "tfidf_doc"
+    },
+    "tfidf_passage": {
+      "model_name": "tfidf_passage"
+    },
+    "sbert": {
+      "model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1"
+    }
+  },
+  "unjudged": {
+    "q01": [
+      "3870389946",
+      "3886449157",
+      "3889282674",
+      "3890895943",
+      "3891803982",
+      "3899520616",
+      "3902745810",
+      "3903466848",
+      "3903838894",
+      "3904710813",
+      "3904722200",
+      "3905360656"
+    ],
+    "q02": [
+      "3889282670",
+      "3889282674",
+      "3891803982",
+      "3901182095",
+      "3901937798",
+      "3901983526",
+      "3902909928",
+      "3902943589",
+      "3904710813",
+      "3905300909"
+    ],
+    "q03": [
+      "3870389946",
+      "3901946394",
+      "3901981534",
+      "3902745810",
+      "3904412929",
+      "3904415699",
+      "3904981902",
+      "3905259183"
+    ],
+    "q04": [
+      "2735151240",
+      "3889282670",
+      "3898177352",
+      "3901154660",
+      "3901182095",
+      "3901983526",
+      "3901992642",
+      "3904385647",
+      "3905366757",
+      "3905605787"
+    ],
+    "q05": [
+      "3890895943",
+      "3894568283",
+      "3901154660",
+      "3902831409",
+      "3903467710",
+      "3904360838",
+      "3904722200"
+    ]
+  },
+  "splits": {
+    "test": {
+      "complete": true,
+      "num_queries": 20,
+      "num_scored": 20,
+      "unjudged_queries": {},
+      "systems": {
+        "tfidf_doc": {
+          "mean_p_at_5": 0.68,
+          "total_relevant_at_k": 68
+        },
+        "tfidf_passage": {
+          "mean_p_at_5": 0.53,
+          "total_relevant_at_k": 53
+        },
+        "sbert": {
+          "mean_p_at_5": 0.77,
+          "total_relevant_at_k": 77
+        }
+      },
+      "paired_bootstrap_95_ci": {
+        "sbert_minus_tfidf_doc": {
+          "diff": 0.09,
+          "ci_low": -0.02,
+          "ci_high": 0.19,
+          "n_queries": 20,
+          "n_bootstrap": 10000,
+          "seed": 42
+        },
+        "sbert_minus_tfidf_passage": {
+          "diff": 0.24,
+          "ci_low": 0.12,
+          "ci_high": 0.36,
+          "n_queries": 20,
+          "n_bootstrap": 10000,
+          "seed": 42
+        }
+      },
+      "per_query": {
+        "q06": {
+          "relevant_found": 6,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 3,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.6,
+            "sbert": 0.8
+          }
+        },
+        "q07": {
+          "relevant_found": 8,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 1,
+            "sbert": 5
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.2,
+            "sbert": 1.0
+          }
+        },
+        "q08": {
+          "relevant_found": 8,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 3,
+            "sbert": 3
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.6,
+            "sbert": 0.6
+          }
+        },
+        "q09": {
+          "relevant_found": 5,
+          "relevant_at_k": {
+            "tfidf_doc": 2,
+            "tfidf_passage": 2,
+            "sbert": 3
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.4,
+            "tfidf_passage": 0.4,
+            "sbert": 0.6
+          }
+        },
+        "q10": {
+          "relevant_found": 6,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 3,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.6,
+            "sbert": 0.8
+          }
+        },
+        "q11": {
+          "relevant_found": 5,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 4,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.8,
+            "sbert": 0.8
+          }
+        },
+        "q12": {
+          "relevant_found": 8,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 3,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.6,
+            "sbert": 0.8
+          }
+        },
+        "q13": {
+          "relevant_found": 9,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 3,
+            "sbert": 5
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.6,
+            "sbert": 1.0
+          }
+        },
+        "q14": {
+          "relevant_found": 5,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 3,
+            "sbert": 3
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.6,
+            "sbert": 0.6
+          }
+        },
+        "q15": {
+          "relevant_found": 4,
+          "relevant_at_k": {
+            "tfidf_doc": 2,
+            "tfidf_passage": 2,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.4,
+            "tfidf_passage": 0.4,
+            "sbert": 0.8
+          }
+        },
+        "q16": {
+          "relevant_found": 5,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 3,
+            "sbert": 2
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.6,
+            "sbert": 0.4
+          }
+        },
+        "q17": {
+          "relevant_found": 8,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 3,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.6,
+            "sbert": 0.8
+          }
+        },
+        "q18": {
+          "relevant_found": 8,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 3,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.6,
+            "sbert": 0.8
+          }
+        },
+        "q19": {
+          "relevant_found": 8,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 2,
+            "sbert": 5
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.4,
+            "sbert": 1.0
+          }
+        },
+        "q20": {
+          "relevant_found": 6,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 2,
+            "sbert": 4
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.4,
+            "sbert": 0.8
+          }
+        },
+        "q21": {
+          "relevant_found": 7,
+          "relevant_at_k": {
+            "tfidf_doc": 5,
+            "tfidf_passage": 5,
+            "sbert": 3
+          },
+          "p_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 0.6
+          }
+        },
+        "q22": {
+          "relevant_found": 3,
+          "relevant_at_k": {
+            "tfidf_doc": 2,
+            "tfidf_passage": 1,
+            "sbert": 3
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.4,
+            "tfidf_passage": 0.2,
+            "sbert": 0.6
+          }
+        },
+        "q23": {
+          "relevant_found": 5,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 2,
+            "sbert": 3
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.4,
+            "sbert": 0.6
+          }
+        },
+        "q24": {
+          "relevant_found": 10,
+          "relevant_at_k": {
+            "tfidf_doc": 4,
+            "tfidf_passage": 3,
+            "sbert": 5
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.8,
+            "tfidf_passage": 0.6,
+            "sbert": 1.0
+          }
+        },
+        "q25": {
+          "relevant_found": 7,
+          "relevant_at_k": {
+            "tfidf_doc": 3,
+            "tfidf_passage": 2,
+            "sbert": 5
+          },
+          "p_at_5": {
+            "tfidf_doc": 0.6,
+            "tfidf_passage": 0.4,
+            "sbert": 1.0
+          }
+        }
+      }
+    },
+    "dev": {
+      "complete": false,
+      "num_queries": 5,
+      "num_scored": 0,
+      "unjudged_queries": {
+        "q01": [
+          "3870389946",
+          "3886449157",
+          "3889282674",
+          "3890895943",
+          "3891803982",
+          "3899520616",
+          "3902745810",
+          "3903466848",
+          "3903838894",
+          "3904710813",
+          "3904722200",
+          "3905360656"
+        ],
+        "q02": [
+          "3889282670",
+          "3889282674",
+          "3891803982",
+          "3901182095",
+          "3901937798",
+          "3901983526",
+          "3902909928",
+          "3902943589",
+          "3904710813",
+          "3905300909"
+        ],
+        "q03": [
+          "3870389946",
+          "3901946394",
+          "3901981534",
+          "3902745810",
+          "3904412929",
+          "3904415699",
+          "3904981902",
+          "3905259183"
+        ],
+        "q04": [
+          "2735151240",
+          "3889282670",
+          "3898177352",
+          "3901154660",
+          "3901182095",
+          "3901983526",
+          "3901992642",
+          "3904385647",
+          "3905366757",
+          "3905605787"
+        ],
+        "q05": [
+          "3890895943",
+          "3894568283",
+          "3901154660",
+          "3902831409",
+          "3903467710",
+          "3904360838",
+          "3904722200"
+        ]
+      },
+      "systems": null,
+      "paired_bootstrap_95_ci": null,
+      "per_query": {}
+    }
+  },
+  "judgments_file": "C:\\Users\\nicka\\Documents\\projects\\BINUS\\NLP\\internship-skill-explorer\\data\\annotations\\relevance_a1.json"
+}
