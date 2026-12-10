@@ -1,0 +1,6 @@
+Inter-annotator agreement: a1raw vs a2
+Shared done postings: 5
+Postings: 3901345525, 3901946394, 3902308715, 3904574621, 3904981902
+  SKILL       exact-span F1 = 0.7000 (matches=21, a1raw=30, a2=30)  token Cohen's kappa = 0.9309 (n_tokens=2754)
+  KNOWLEDGE   exact-span F1 = 0.5954 (matches=39, a1raw=81, a2=50)  token Cohen's kappa = 0.6149 (n_tokens=2754)
+  MICRO       exact-span F1 = 0.6283
