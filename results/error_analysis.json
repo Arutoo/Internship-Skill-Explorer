@@ -1,0 +1,2244 @@
+{
+ "annotation_file": "C:\\Users\\nicka\\Documents\\projects\\BINUS\\NLP\\internship-skill-explorer\\data\\annotations\\spans_a1.json",
+ "n_postings": 25,
+ "extraction": {
+  "jobbert": {
+   "predicted_spans": {
+    "SKILL": {
+     "spurious": 122,
+     "exact": 149,
+     "boundary": 187,
+     "wrong_label": 3
+    },
+    "KNOWLEDGE": {
+     "exact": 247,
+     "spurious": 76,
+     "boundary": 71,
+     "wrong_label": 52,
+     "wrong_label_nested_inside_gold": 52
+    }
+   },
+   "gold_spans": {
+    "SKILL": {
+     "exact": 149,
+     "boundary": 119,
+     "wrong_label": 19,
+     "missed": 13
+    },
+    "KNOWLEDGE": {
+     "exact": 247,
+     "boundary": 67,
+     "missed": 24,
+     "wrong_label": 1
+    }
+   },
+   "boundary_errors": {
+    "SKILL": {
+     "too_short": 162,
+     "too_long": 20,
+     "shifted": 5
+    },
+    "KNOWLEDGE": {
+     "too_short": 36,
+     "too_long": 33,
+     "shifted": 2
+    }
+   },
+   "spurious_location": {
+    "SKILL": {
+     "sentence_has_no_gold_spans": 69,
+     "sentence_has_gold_spans": 53,
+     "same_text_is_gold_elsewhere": 8
+    },
+    "KNOWLEDGE": {
+     "sentence_has_gold_spans": 40,
+     "sentence_has_no_gold_spans": 36,
+     "same_text_is_gold_elsewhere": 11
+    }
+   },
+   "mean_words": {
+    "SKILL": {
+     "pred": 3.97,
+     "gold": 6.04
+    },
+    "KNOWLEDGE": {
+     "pred": 1.78,
+     "gold": 1.66
+    }
+   },
+   "top_spurious": {
+    "SKILL": [
+     [
+      "passion",
+      3
+     ],
+     [
+      "talented",
+      2
+     ],
+     [
+      "delivering business-critical projects",
+      2
+     ],
+     [
+      "drive",
+      2
+     ],
+     [
+      "an active leader",
+      2
+     ],
+     [
+      "strives",
+      2
+     ],
+     [
+      "make a positive impact",
+      2
+     ],
+     [
+      "world",
+      2
+     ],
+     [
+      "learn",
+      2
+     ],
+     [
+      "not",
+      2
+     ],
+     [
+      "handle diverse tasks",
+      1
+     ],
+     [
+      "calls",
+      1
+     ],
+     [
+      "marketing",
+      1
+     ],
+     [
+      "planning",
+      1
+     ],
+     [
+      "performing day-to-day tasks",
+      1
+     ]
+    ],
+    "KNOWLEDGE": [
+     [
+      "data analysis",
+      2
+     ],
+     [
+      "data science",
+      2
+     ],
+     [
+      "networking protocols",
+      2
+     ],
+     [
+      "planning",
+      2
+     ],
+     [
+      "cybersecurity",
+      2
+     ],
+     [
+      "software development",
+      2
+     ],
+     [
+      "college",
+      1
+     ],
+     [
+      "internet2 net+",
+      1
+     ],
+     [
+      "sustainability",
+      1
+     ],
+     [
+      "data analyses and visualization",
+      1
+     ],
+     [
+      "mathematical background",
+      1
+     ],
+     [
+      "modeling",
+      1
+     ],
+     [
+      "mathematical",
+      1
+     ],
+     [
+      "collection",
+      1
+     ],
+     [
+      "databases, apis, and spreadsheets",
+      1
+     ]
+    ]
+   },
+   "top_missed": {
+    "SKILL": [
+     [
+      "high-performance networking",
+      1
+     ],
+     [
+      "trust and identity infrastructures",
+      1
+     ],
+     [
+      "cloud services brokering",
+      1
+     ],
+     [
+      "supports program participants in creating content",
+      1
+     ],
+     [
+      "driven",
+      1
+     ],
+     [
+      "positive",
+      1
+     ],
+     [
+      "relentless",
+      1
+     ],
+     [
+      "team players",
+      1
+     ],
+     [
+      "developing cutting-edge tools",
+      1
+     ],
+     [
+      "collaborating on groundbreaking Gen AI initiatives",
+      1
+     ],
+     [
+      "support several AI research initiatives",
+      1
+     ],
+     [
+      "determine how a feature should behave and how it could break",
+      1
+     ],
+     [
+      "research and find opportunities to improve member health outcomes and make healthcare more affordable",
+      1
+     ]
+    ],
+    "KNOWLEDGE": [
+     [
+      "undergraduate",
+      2
+     ],
+     [
+      "graduate student",
+      2
+     ],
+     [
+      "Academic background",
+      1
+     ],
+     [
+      "Sustainability and Global Engineering",
+      1
+     ],
+     [
+      "visualization software",
+      1
+     ],
+     [
+      "quantitative fields",
+      1
+     ],
+     [
+      "AI",
+      1
+     ],
+     [
+      "Sophomore",
+      1
+     ],
+     [
+      "Junior",
+      1
+     ],
+     [
+      "Senior",
+      1
+     ],
+     [
+      "quantitative field",
+      1
+     ],
+     [
+      "recent transcripts",
+      1
+     ],
+     [
+      "Coursework",
+      1
+     ],
+     [
+      "full stack developer",
+      1
+     ],
+     [
+      "degrees",
+      1
+     ]
+    ]
+   },
+   "examples": {
+    "boundary": [
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "apply common sense understanding",
+      "gold": "apply common sense understanding to carry out detailed but uninvolved instructions"
+     },
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "carry out detailed but uninvolved instructions",
+      "gold": "apply common sense understanding to carry out detailed but uninvolved instructions"
+     },
+     {
+      "posting": "3891072419",
+      "label": "KNOWLEDGE",
+      "pred": "Mobile devices",
+      "gold": "Mobile devices (i.e., smartphones and tablets)"
+     },
+     {
+      "posting": "3891072419",
+      "label": "KNOWLEDGE",
+      "pred": "computer hardware and peripheral",
+      "gold": "general computer hardware and peripheral knowledge"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Provide our workforce",
+      "gold": "Provide our workforce with new and fresh ideas of doing business"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Take initiative on projects and daily responsibilities",
+      "gold": "Take initiative"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Communicate professionally with all levels",
+      "gold": "Communicate professionally"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Work independently remote and in an open environment",
+      "gold": "Work independently"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "pred": "generate metrics for virtual events,",
+      "gold": "generate metrics"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "pred": "collaborative",
+      "gold": "highly collaborative"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "pred": "drafting technical communication",
+      "gold": "writing or drafting technical communication"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "pred": "writing blog posts, articles, newsletters, communications materials",
+      "gold": "writing blog posts, articles, newsletters, communications materials, and material"
+     }
+    ],
+    "wrong_label": [
+     {
+      "posting": "3891086969",
+      "pred_label": "KNOWLEDGE",
+      "pred": "web",
+      "gold_label": "SKILL",
+      "gold": "Developing software using web related technologies"
+     },
+     {
+      "posting": "3891086969",
+      "pred_label": "KNOWLEDGE",
+      "pred": "production support",
+      "gold_label": "SKILL",
+      "gold": "production support"
+     },
+     {
+      "posting": "3901182095",
+      "pred_label": "SKILL",
+      "pred": "using data science",
+      "gold_label": "KNOWLEDGE",
+      "gold": "data science"
+     },
+     {
+      "posting": "3901182095",
+      "pred_label": "KNOWLEDGE",
+      "pred": "science",
+      "gold_label": "SKILL",
+      "gold": "Modernize existing models to leverage the latest advancements in data science"
+     },
+     {
+      "posting": "3901182095",
+      "pred_label": "KNOWLEDGE",
+      "pred": "cross-validations",
+      "gold_label": "SKILL",
+      "gold": "Validate and optimize models using techniques such as cross-validations"
+     },
+     {
+      "posting": "3901937798",
+      "pred_label": "KNOWLEDGE",
+      "pred": "SaaS",
+      "gold_label": "SKILL",
+      "gold": "Upload data into the SaaS platform"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "machine learning",
+      "gold_label": "SKILL",
+      "gold": "research and development of machine learning"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "neuromorphic computing",
+      "gold_label": "SKILL",
+      "gold": "neuromorphic computing technologies"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "machine learning",
+      "gold_label": "SKILL",
+      "gold": "support the design, development and testing of advanced machine learning tools to leverage radar and communication systems data"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "radar and communication systems",
+      "gold_label": "SKILL",
+      "gold": "support the design, development and testing of advanced machine learning tools to leverage radar and communication systems data"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "machine",
+      "gold_label": "SKILL",
+      "gold": "Apply machine learning tools and techniques to images, video, signals and other data"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "Machine learning integration",
+      "gold_label": "SKILL",
+      "gold": "Machine learning integration with hardware components"
+     }
+    ],
+    "spurious_unlabeled_sentence": [
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "handle diverse tasks",
+      "sentence": "As a general assistant, you'll handle diverse tasks that contribute to the smooth operation of our organization."
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "pred": "Internet2 NET+",
+      "sentence": "Internships with the Internet2 NET+ Program and What You'll Learn:"
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "passion",
+      "sentence": "To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "commitment",
+      "sentence": "To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "innovation",
+      "sentence": "To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people."
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "pred": "Data Analyses and visualization",
+      "sentence": "Data Analyses and visualization:"
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "collaborating and building relationships",
+      "sentence": "Skilled at Building Partnerships: You enjoy collaborating and building relationships as you work toward a common goal."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "work toward a common goal",
+      "sentence": "Skilled at Building Partnerships: You enjoy collaborating and building relationships as you work toward a common goal."
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "pred": "data science",
+      "sentence": "If you are a data science enthusiast with a strong desire to contribute to a sustainable future, we encourage you to apply!"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "pred": "mathematical",
+      "sentence": "Join our team and embark on a rewarding internship experience where you'll have the opportunity to apply your mathematical and statistical expertise to solve real-world challenges."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "mathematical and statistical expertise",
+      "sentence": "Join our team and embark on a rewarding internship experience where you'll have the opportunity to apply your mathematical and statistical expertise to solve real-world challenges."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "solve real-world challenges",
+      "sentence": "Join our team and embark on a rewarding internship experience where you'll have the opportunity to apply your mathematical and statistical expertise to solve real-world challenges."
+     }
+    ],
+    "missed": [
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "high-performance networking"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "trust and identity infrastructures"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "cloud services brokering"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "supports program participants in creating content"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "gold": "Academic background"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "gold": "undergraduate"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "gold": "graduate student"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "graduate student"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "Sustainability and Global Engineering"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "visualization software"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "quantitative fields"
+     },
+     {
+      "posting": "3901345525",
+      "label": "KNOWLEDGE",
+      "gold": "AI"
+     }
+    ]
+   }
+  },
+  "bert": {
+   "predicted_spans": {
+    "SKILL": {
+     "spurious": 151,
+     "exact": 145,
+     "boundary": 197,
+     "wrong_label": 11,
+     "wrong_label_nested_inside_gold": 5
+    },
+    "KNOWLEDGE": {
+     "exact": 247,
+     "boundary": 74,
+     "wrong_label": 67,
+     "wrong_label_nested_inside_gold": 66,
+     "spurious": 88
+    }
+   },
+   "gold_spans": {
+    "SKILL": {
+     "exact": 145,
+     "boundary": 127,
+     "missed": 12,
+     "wrong_label": 16
+    },
+    "KNOWLEDGE": {
+     "exact": 247,
+     "boundary": 63,
+     "missed": 26,
+     "wrong_label": 3
+    }
+   },
+   "boundary_errors": {
+    "SKILL": {
+     "too_long": 22,
+     "too_short": 167,
+     "shifted": 8
+    },
+    "KNOWLEDGE": {
+     "too_short": 44,
+     "too_long": 29,
+     "shifted": 1
+    }
+   },
+   "spurious_location": {
+    "SKILL": {
+     "sentence_has_no_gold_spans": 95,
+     "sentence_has_gold_spans": 56,
+     "same_text_is_gold_elsewhere": 5
+    },
+    "KNOWLEDGE": {
+     "sentence_has_no_gold_spans": 51,
+     "sentence_has_gold_spans": 37,
+     "same_text_is_gold_elsewhere": 11
+    }
+   },
+   "mean_words": {
+    "SKILL": {
+     "pred": 4.03,
+     "gold": 6.04
+    },
+    "KNOWLEDGE": {
+     "pred": 1.7,
+     "gold": 1.66
+    }
+   },
+   "top_spurious": {
+    "SKILL": [
+     [
+      "passion",
+      3
+     ],
+     [
+      "contribute to a sustainable future",
+      2
+     ],
+     [
+      "talented",
+      2
+     ],
+     [
+      "learn",
+      2
+     ],
+     [
+      "delivering business-critical projects",
+      2
+     ],
+     [
+      "active leader",
+      2
+     ],
+     [
+      "strives to make a positive impact on the world",
+      2
+     ],
+     [
+      "handle diverse tasks",
+      1
+     ],
+     [
+      "professional acumen",
+      1
+     ],
+     [
+      "exploration",
+      1
+     ],
+     [
+      "and high-priority services",
+      1
+     ],
+     [
+      "marketing content creation",
+      1
+     ],
+     [
+      "event planning",
+      1
+     ],
+     [
+      "conferences",
+      1
+     ],
+     [
+      "performing day-to-day tasks",
+      1
+     ]
+    ],
+    "KNOWLEDGE": [
+     [
+      "data analysis",
+      2
+     ],
+     [
+      "networking protocols",
+      2
+     ],
+     [
+      "agile",
+      2
+     ],
+     [
+      "enterprise resource planning (erp) software",
+      2
+     ],
+     [
+      "aa",
+      2
+     ],
+     [
+      "m/f/vet/disability",
+      2
+     ],
+     [
+      "cybersecurity",
+      2
+     ],
+     [
+      "internet2 net+",
+      1
+     ],
+     [
+      "toyota",
+      1
+     ],
+     [
+      "popular software applications",
+      1
+     ],
+     [
+      "webinars",
+      1
+     ],
+     [
+      "programming environment",
+      1
+     ],
+     [
+      "modeling",
+      1
+     ],
+     [
+      "collection",
+      1
+     ],
+     [
+      "databases,",
+      1
+     ]
+    ]
+   },
+   "top_missed": {
+    "SKILL": [
+     [
+      "highly collaborative",
+      1
+     ],
+     [
+      "high-performance networking",
+      1
+     ],
+     [
+      "trust and identity infrastructures",
+      1
+     ],
+     [
+      "cloud services brokering",
+      1
+     ],
+     [
+      "Detail-oriented",
+      1
+     ],
+     [
+      "Results oriented",
+      1
+     ],
+     [
+      "stay curious",
+      1
+     ],
+     [
+      "Complete system testing",
+      1
+     ],
+     [
+      "organized",
+      1
+     ],
+     [
+      "Documentation and Reporting",
+      1
+     ],
+     [
+      "research and find opportunities to improve member health outcomes and make healthcare more affordable",
+      1
+     ],
+     [
+      "Share knowledge withing the organization",
+      1
+     ]
+    ],
+    "KNOWLEDGE": [
+     [
+      "undergraduate",
+      2
+     ],
+     [
+      "graduate student",
+      2
+     ],
+     [
+      "degree",
+      2
+     ],
+     [
+      "Academic background",
+      1
+     ],
+     [
+      "visualization software",
+      1
+     ],
+     [
+      "quantitative fields",
+      1
+     ],
+     [
+      "entrepreneurship",
+      1
+     ],
+     [
+      "reporting software",
+      1
+     ],
+     [
+      "Sophomore",
+      1
+     ],
+     [
+      "Junior",
+      1
+     ],
+     [
+      "Senior",
+      1
+     ],
+     [
+      "quantitative field",
+      1
+     ],
+     [
+      "healthcare-related field",
+      1
+     ],
+     [
+      "Excel skills",
+      1
+     ],
+     [
+      "Care reimbursement model",
+      1
+     ]
+    ]
+   },
+   "examples": {
+    "boundary": [
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "setting up computers,",
+      "gold": "setting up computers"
+     },
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "apply common sense understanding",
+      "gold": "apply common sense understanding to carry out detailed but uninvolved instructions"
+     },
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "carry out detailed but uninvolved instructions",
+      "gold": "apply common sense understanding to carry out detailed but uninvolved instructions"
+     },
+     {
+      "posting": "3891072419",
+      "label": "KNOWLEDGE",
+      "pred": "Mobile devices",
+      "gold": "Mobile devices (i.e., smartphones and tablets)"
+     },
+     {
+      "posting": "3891072419",
+      "label": "KNOWLEDGE",
+      "pred": "smartphones",
+      "gold": "Mobile devices (i.e., smartphones and tablets)"
+     },
+     {
+      "posting": "3891072419",
+      "label": "KNOWLEDGE",
+      "pred": "tablets",
+      "gold": "Mobile devices (i.e., smartphones and tablets)"
+     },
+     {
+      "posting": "3891072419",
+      "label": "KNOWLEDGE",
+      "pred": "computer hardware and peripheral",
+      "gold": "general computer hardware and peripheral knowledge"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "support of high profile applications",
+      "gold": "production support"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Take initiative on projects and daily responsibilities",
+      "gold": "Take initiative"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Communicate professionally with all levels",
+      "gold": "Communicate professionally"
+     },
+     {
+      "posting": "3891086969",
+      "label": "SKILL",
+      "pred": "Work independently remote and in an open environment",
+      "gold": "Work independently"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "pred": "generate metrics for virtual events, community calls",
+      "gold": "generate metrics"
+     }
+    ],
+    "wrong_label": [
+     {
+      "posting": "3891086969",
+      "pred_label": "KNOWLEDGE",
+      "pred": "web",
+      "gold_label": "SKILL",
+      "gold": "Developing software using web related technologies"
+     },
+     {
+      "posting": "3891086969",
+      "pred_label": "KNOWLEDGE",
+      "pred": "data analytics",
+      "gold_label": "SKILL",
+      "gold": "Assisting with data analytics and reporting"
+     },
+     {
+      "posting": "3891086969",
+      "pred_label": "KNOWLEDGE",
+      "pred": "production support",
+      "gold_label": "SKILL",
+      "gold": "production support"
+     },
+     {
+      "posting": "3901182095",
+      "pred_label": "SKILL",
+      "pred": "data science",
+      "gold_label": "KNOWLEDGE",
+      "gold": "data science"
+     },
+     {
+      "posting": "3901182095",
+      "pred_label": "KNOWLEDGE",
+      "pred": "data science",
+      "gold_label": "SKILL",
+      "gold": "Modernize existing models to leverage the latest advancements in data science"
+     },
+     {
+      "posting": "3901182095",
+      "pred_label": "KNOWLEDGE",
+      "pred": "cross-validations",
+      "gold_label": "SKILL",
+      "gold": "Validate and optimize models using techniques such as cross-validations"
+     },
+     {
+      "posting": "3901345525",
+      "pred_label": "SKILL",
+      "pred": "AI",
+      "gold_label": "KNOWLEDGE",
+      "gold": "AI"
+     },
+     {
+      "posting": "3901937798",
+      "pred_label": "KNOWLEDGE",
+      "pred": "Saas",
+      "gold_label": "SKILL",
+      "gold": "uploading client data to our Saas platform"
+     },
+     {
+      "posting": "3901937798",
+      "pred_label": "KNOWLEDGE",
+      "pred": "statistical",
+      "gold_label": "SKILL",
+      "gold": "Utilize statistical techniques and analytical tools to analyze large datasets"
+     },
+     {
+      "posting": "3901937798",
+      "pred_label": "KNOWLEDGE",
+      "pred": "SaaS",
+      "gold_label": "SKILL",
+      "gold": "Upload data into the SaaS platform"
+     },
+     {
+      "posting": "3901937798",
+      "pred_label": "SKILL",
+      "pred": "processes",
+      "gold_label": "KNOWLEDGE",
+      "gold": "Insurance Payer processes"
+     },
+     {
+      "posting": "3901942525",
+      "pred_label": "KNOWLEDGE",
+      "pred": "machine learning",
+      "gold_label": "SKILL",
+      "gold": "research and development of machine learning"
+     }
+    ],
+    "spurious_unlabeled_sentence": [
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "handle diverse tasks",
+      "sentence": "As a general assistant, you'll handle diverse tasks that contribute to the smooth operation of our organization."
+     },
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "professional acumen",
+      "sentence": "We aim to expose interns to a real-world professional setting where they can develop their own professional acumen."
+     },
+     {
+      "posting": "3891072419",
+      "label": "SKILL",
+      "pred": "exploration",
+      "sentence": "If you're a college student seeking hands-on experience, growth, and exploration, this internship is the perfect opportunity for you."
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "pred": "Internet2 NET+",
+      "sentence": "Internships with the Internet2 NET+ Program and What You'll Learn:"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "pred": "Toyota",
+      "sentence": "Past interns have gone on to take roles at companies like Uber, Google, Toyota and Net"
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "passion",
+      "sentence": "To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "commitment",
+      "sentence": "To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "innovation",
+      "sentence": "To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "crafting pure, sustainable, brand-building glass packaging",
+      "sentence": "O-I has more than a century of experience crafting pure, sustainable, brand-building glass packaging for many of the world's best-known food and beverage brands."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "contribute to a sustainable future",
+      "sentence": "Are you eager to contribute to a sustainable future for high-impact industries?"
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "Partnerships",
+      "sentence": "Skilled at Building Partnerships: You enjoy collaborating and building relationships as you work toward a common goal."
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "pred": "collaborating and building relationships",
+      "sentence": "Skilled at Building Partnerships: You enjoy collaborating and building relationships as you work toward a common goal."
+     }
+    ],
+    "missed": [
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "highly collaborative"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "high-performance networking"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "trust and identity infrastructures"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "cloud services brokering"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "gold": "Academic background"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "gold": "undergraduate"
+     },
+     {
+      "posting": "3894568283",
+      "label": "KNOWLEDGE",
+      "gold": "graduate student"
+     },
+     {
+      "posting": "3894568283",
+      "label": "SKILL",
+      "gold": "Detail-oriented"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "graduate student"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "visualization software"
+     },
+     {
+      "posting": "3901182095",
+      "label": "KNOWLEDGE",
+      "gold": "quantitative fields"
+     },
+     {
+      "posting": "3901182095",
+      "label": "SKILL",
+      "gold": "Results oriented"
+     }
+    ]
+   }
+  }
+ },
+ "retrieval_sbert_vs_tfidf_doc": {
+  "wins": 12,
+  "losses": 5,
+  "ties": 3,
+  "queries": {
+   "q06": {
+    "query": "I want to build iOS or Android apps that real people use every day, focusing on smooth animations and offline support.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "iOS Software Engineer Intern (Creative Tools) - 2024 Summer (BS/MS)",
+      1
+     ],
+     [
+      "Software Developer Intern",
+      1
+     ],
+     [
+      "Business Analytics Intern",
+      0
+     ],
+     [
+      "Internship, Android Engineer, Mobile Software (Fall 2024)",
+      1
+     ],
+     [
+      "Full Stack Software Engineer Intern, Developer Infrastructure- Offcycle",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Software Developer Intern",
+      1
+     ],
+     [
+      "iOS Software Engineer Intern (Creative Tools) - 2024 Summer (BS/MS)",
+      1
+     ],
+     [
+      "Software Security Engineer Intern - Summer 2024",
+      1
+     ],
+     [
+      "2024 Intern - Software Engineer",
+      0
+     ],
+     [
+      "Android Developer Intern (Unpaid)",
+      1
+     ]
+    ]
+   },
+   "q07": {
+    "query": "I like digging into user behavior logs to figure out why people drop off and presenting findings to product managers.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 1.0
+    },
+    "sbert_top5": [
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      1
+     ],
+     [
+      "Analytics & Project Governance Intern",
+      1
+     ],
+     [
+      "Data Analyst Intern",
+      1
+     ],
+     [
+      "2024 Summer Intern - Data Analytics - Dallas, TX",
+      1
+     ],
+     [
+      "Data Science Intern (Ads)",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Data Science Intern",
+      1
+     ],
+     [
+      "Cyber Security Intern to Permanent",
+      0
+     ],
+     [
+      "Software Quality Assurance Intern",
+      0
+     ],
+     [
+      "Data Engineer Intern",
+      1
+     ],
+     [
+      "Business Analytics Intern",
+      1
+     ]
+    ]
+   },
+   "q08": {
+    "query": "I'm a computer engineering student who enjoys low-level programming in C or C++ close to hardware and operating systems.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.6
+    },
+    "sbert_top5": [
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "Machine Learning Engineer, PhD Intern",
+      0
+     ],
+     [
+      "Full Stack Software Engineer Intern, Developer Infrastructure- Offcycle",
+      0
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Summer Intern 2024 - Software Engineering Internship - Firmware",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Information Technology Intern",
+      0
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "2023 Internship - Software Development",
+      1
+     ],
+     [
+      "Robotics Software Engineering Internship (UNPAID)",
+      1
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ]
+    ]
+   },
+   "q09": {
+    "query": "I want to design ETL pipelines, work with Spark or Airflow, and help maintain a cloud data warehouse.",
+    "p5": {
+     "tfidf_doc": 0.4,
+     "sbert": 0.6
+    },
+    "sbert_top5": [
+     [
+      "Computer Science Intern (Summer 2024)",
+      0
+     ],
+     [
+      "AI & Data Science Intern",
+      1
+     ],
+     [
+      "Intern, Data Science and Analytics (Cloud Infrastructure)",
+      1
+     ],
+     [
+      "Data Scientist Intern",
+      1
+     ],
+     [
+      "Intern, Machine Learning",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Data Engineer Intern (Remote but needs to be in Eastern or Central Time zone)",
+      1
+     ],
+     [
+      "Computer Science Intern (Summer 2024)",
+      0
+     ],
+     [
+      "Software Engineering- Summer Internship",
+      0
+     ],
+     [
+      "Cloud Security Engineer Intern",
+      1
+     ],
+     [
+      "Data Operations Intern",
+      0
+     ]
+    ]
+   },
+   "q10": {
+    "query": "I'm curious about finding vulnerabilities in web applications, hardening authentication flows, and learning defensive security practices.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "Intern, Information Security Analyst",
+      1
+     ],
+     [
+      "AI Security Research Scientist Intern - 2024 PhD",
+      1
+     ],
+     [
+      "Cyber Security Internship",
+      1
+     ],
+     [
+      "Summer 2024, Intern: Cybersecurity Engineering (Remote)",
+      1
+     ],
+     [
+      "Internship, Business Analyst, Security Engineering (Fall 2024)",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Unpaid Front-end Developer Intern",
+      0
+     ],
+     [
+      "Cloud Security Engineer Intern",
+      1
+     ],
+     [
+      "Intern, Information Security Analyst",
+      1
+     ],
+     [
+      "Software Developer Intern - Federal Health Grants - Campus 2024 -",
+      0
+     ],
+     [
+      "SOC Analyst Internship",
+      1
+     ]
+    ]
+   },
+   "q11": {
+    "query": "I'd love to work on text understanding, search relevance, or building tools powered by large language models.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "AI & Data Science Intern",
+      1
+     ],
+     [
+      "Data Scientist Intern",
+      1
+     ],
+     [
+      "Data Science Intern, Summer 2024",
+      1
+     ],
+     [
+      "Data Scientist / Statistician Intern Summer 2024 (MS/PhD)",
+      0
+     ],
+     [
+      "Machine Learning Engineer, PhD Intern",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Machine Learning Engineer, PhD Intern",
+      1
+     ],
+     [
+      "Graduate Intern, AI Technologies",
+      1
+     ],
+     [
+      "AI & Data Science Intern",
+      1
+     ],
+     [
+      "Data Science Intern, Summer 2024",
+      1
+     ],
+     [
+      "Software Engineering Intern - Summer 2024",
+      0
+     ]
+    ]
+   },
+   "q12": {
+    "query": "I enjoy owning features end to end, from designing the database schema and REST endpoints to polishing the UI components that users click on.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "Full Stack Software Engineer Intern, Developer Infrastructure- Offcycle",
+      1
+     ],
+     [
+      "Data Science Sustainability Co-Op (Summer & Fall 2024)",
+      0
+     ],
+     [
+      "Software engineer, intern",
+      1
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Software Quality Engineer Intern",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Full Stack Software Engineer Intern, Developer Infrastructure- Offcycle",
+      1
+     ],
+     [
+      "Data Analytics Intern",
+      0
+     ],
+     [
+      "Unpaid Front-end Developer Intern",
+      0
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Software Developer Intern",
+      1
+     ]
+    ]
+   },
+   "q13": {
+    "query": "I'm really into statistics and running controlled online experiments to measure whether a new feature actually moves the needle.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 1.0
+    },
+    "sbert_top5": [
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      1
+     ],
+     [
+      "Data Science Intern (Ads)",
+      1
+     ],
+     [
+      "Vineyard Analytics Intern",
+      1
+     ],
+     [
+      "IT Applicaitons Intern",
+      1
+     ],
+     [
+      "Computer Science Intern (Summer 2024)",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Software Engineering Intern",
+      0
+     ],
+     [
+      "Software engineer, intern",
+      0
+     ],
+     [
+      "Vineyard Analytics Intern",
+      1
+     ],
+     [
+      "INTERN - Data Quality",
+      1
+     ],
+     [
+      "MLE/AI Engineer Summer Intern",
+      1
+     ]
+    ]
+   },
+   "q14": {
+    "query": "I want to write automated test suites and build tooling that catches bugs before code ships.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.6
+    },
+    "sbert_top5": [
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Summer 2024 Internship - Software Development",
+      0
+     ],
+     [
+      "Intern - DevOps Engineer",
+      1
+     ],
+     [
+      "Software Quality Assurance Intern",
+      1
+     ],
+     [
+      "Software Developer Intern - Backend",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Software Quality Assurance Intern",
+      1
+     ],
+     [
+      "Summer 2024 Internship - Software Development",
+      0
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Cloud QA Intern",
+      1
+     ],
+     [
+      "Software Engineering- Summer Internship",
+      1
+     ]
+    ]
+   },
+   "q15": {
+    "query": "I'm interested in teaching computers to interpret images or video, like object detection, medical imaging, or visual quality inspection.",
+    "p5": {
+     "tfidf_doc": 0.4,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "Research Intern - Computer Vision and Medical Imaging",
+      1
+     ],
+     [
+      "Summer 2024, Intern: Computer Vision Research (Ph.D. students)",
+      1
+     ],
+     [
+      "Machine Learning Engineer (Intern - Summer 2024)",
+      1
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Information Technology Intern",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Research Intern - Computer Vision and Medical Imaging",
+      1
+     ],
+     [
+      "MLE/AI Engineer Summer Intern",
+      0
+     ],
+     [
+      "AI & Data Science Intern",
+      0
+     ],
+     [
+      "Machine Learning Engineer (Intern - Summer 2024)",
+      1
+     ],
+     [
+      "Software Quality Assurance Intern",
+      0
+     ]
+    ]
+   },
+   "q16": {
+    "query": "I want to learn how large-scale distributed systems handle high traffic, message queues, and fault tolerance across microservices in Java or Go.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.4
+    },
+    "sbert_top5": [
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "INTERN - Data Quality",
+      0
+     ],
+     [
+      "IT Intern",
+      0
+     ],
+     [
+      "Graduate Intern, AI Technologies",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "Internship, ML Performance Software Engineer, Dojo (Fall 2024)",
+      0
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "AI Security Research Scientist Intern - 2024 PhD",
+      1
+     ]
+    ]
+   },
+   "q17": {
+    "query": "I enjoy building mathematical models to forecast demand, detect unusual transactions, or estimate risk from historical time series.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "Data Science Sustainability Co-Op (Summer & Fall 2024)",
+      1
+     ],
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      1
+     ],
+     [
+      "Data Scientist / Statistician Intern Summer 2024 (MS/PhD)",
+      1
+     ],
+     [
+      "Data Analyst Intern",
+      1
+     ],
+     [
+      "Computer Science Intern (Summer 2024)",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Data Science Sustainability Co-Op (Summer & Fall 2024)",
+      1
+     ],
+     [
+      "Cybersecurity Analyst Intern (Hybrid)",
+      1
+     ],
+     [
+      "AI Security Research Scientist Intern - 2024 PhD",
+      1
+     ],
+     [
+      "Summer 2024, Intern: Computer Vision Research (Ph.D. students)",
+      0
+     ],
+     [
+      "Cyber Security Internship",
+      0
+     ]
+    ]
+   },
+   "q18": {
+    "query": "I'd like to build internal tools, CLIs, or CI/CD workflows that make other engineers faster.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "Full Stack Software Engineer Intern, Developer Infrastructure- Offcycle",
+      1
+     ],
+     [
+      "Software Engineer Intern",
+      1
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "Intern - DevOps Engineer",
+      1
+     ],
+     [
+      "Software Development Engineering Intern",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Software Engineering Intern - Summer 2024",
+      1
+     ],
+     [
+      "Software Engineering- Summer Internship",
+      1
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ],
+     [
+      "Full-Stack Engineer Intern (Unpaid)",
+      0
+     ],
+     [
+      "Student Intern, Syndemics Lab Computer Science",
+      1
+     ]
+    ]
+   },
+   "q19": {
+    "query": "As a sophomore just getting into data science, I want a supportive team where I can practice Python, SQL, and exploratory analysis on real-world datasets.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 1.0
+    },
+    "sbert_top5": [
+     [
+      "Data Science Sustainability Co-Op (Summer & Fall 2024)",
+      1
+     ],
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      1
+     ],
+     [
+      "Data Science Intern",
+      1
+     ],
+     [
+      "Data Engineer (Internship)",
+      1
+     ],
+     [
+      "Data Scientist Intern",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Data Science Intern",
+      1
+     ],
+     [
+      "Android Developer Intern (Unpaid)",
+      0
+     ],
+     [
+      "Data Analyst Intern",
+      1
+     ],
+     [
+      "Data Science intern -DIN51",
+      1
+     ],
+     [
+      "Data Science Intern",
+      1
+     ]
+    ]
+   },
+   "q20": {
+    "query": "I care a lot about making websites fast, intuitive, and accessible for everyone, and collaborating closely with designers.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 0.8
+    },
+    "sbert_top5": [
+     [
+      "Software Quality Assurance Intern",
+      1
+     ],
+     [
+      "Full Stack Software Engineer Intern, Developer Infrastructure- Offcycle",
+      1
+     ],
+     [
+      "Software engineer, intern",
+      1
+     ],
+     [
+      "Unpaid Front-end Developer Intern",
+      0
+     ],
+     [
+      "Software Engineering Intern",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Cloud Security Engineer Intern",
+      0
+     ],
+     [
+      "Software Quality Assurance Intern",
+      1
+     ],
+     [
+      "Internship, Android Engineer, Mobile Software (Fall 2024)",
+      1
+     ],
+     [
+      "Research Intern - Computer Vision and Medical Imaging",
+      0
+     ],
+     [
+      "Software Developer Intern",
+      1
+     ]
+    ]
+   },
+   "q21": {
+    "query": "I want to bridge machine learning and software engineering by packaging models into low-latency APIs and monitoring them in production.",
+    "p5": {
+     "tfidf_doc": 1.0,
+     "sbert": 0.6
+    },
+    "sbert_top5": [
+     [
+      "Intern, Machine Learning",
+      1
+     ],
+     [
+      "AI & Data Science Intern",
+      1
+     ],
+     [
+      "Software Engineer Intern",
+      0
+     ],
+     [
+      "Computer Science Intern (Summer 2024)",
+      0
+     ],
+     [
+      "Machine Learning Engineer (Intern - Summer 2024)",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "MLE/AI Engineer Summer Intern",
+      1
+     ],
+     [
+      "Graduate Intern, AI Technologies",
+      1
+     ],
+     [
+      "Artificial Intelligence Engineer Intern - Chatbot",
+      1
+     ],
+     [
+      "Intern, Machine Learning",
+      1
+     ],
+     [
+      "Software Developer - Intern",
+      1
+     ]
+    ]
+   },
+   "q22": {
+    "query": "I'm excited about 3D graphics, real-time rendering, or physics simulations.",
+    "p5": {
+     "tfidf_doc": 0.4,
+     "sbert": 0.6
+    },
+    "sbert_top5": [
+     [
+      "Summer 2024, Intern: Computer Vision Research (Ph.D. students)",
+      1
+     ],
+     [
+      "Research Intern - Computer Vision and Medical Imaging",
+      1
+     ],
+     [
+      "Internship, Android Engineer, Mobile Software (Fall 2024)",
+      0
+     ],
+     [
+      "2023 Internship - Software Development",
+      1
+     ],
+     [
+      "Software Engineering Intern",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Summer 2024, Intern: Computer Vision Research (Ph.D. students)",
+      1
+     ],
+     [
+      "2023 Internship - Software Development",
+      1
+     ],
+     [
+      "Software Quality Assurance Intern",
+      0
+     ],
+     [
+      "Data Engineering intern",
+      0
+     ],
+     [
+      "Cloud QA Intern",
+      0
+     ]
+    ]
+   },
+   "q23": {
+    "query": "I want to apply statistical modeling and data visualization to real-world health, climate, or public-sector problems.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 0.6
+    },
+    "sbert_top5": [
+     [
+      "Data Science Intern, Summer 2024",
+      1
+     ],
+     [
+      "Data Science Sustainability Co-Op (Summer & Fall 2024)",
+      1
+     ],
+     [
+      "Data Scientist / Statistician Intern Summer 2024 (MS/PhD)",
+      1
+     ],
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      0
+     ],
+     [
+      "Data Scientist Intern",
+      0
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Data Scientist / Statistician Intern Summer 2024 (MS/PhD)",
+      1
+     ],
+     [
+      "Data Science Sustainability Co-Op (Summer & Fall 2024)",
+      1
+     ],
+     [
+      "Internship, Android Engineer, Mobile Software (Fall 2024)",
+      0
+     ],
+     [
+      "Intern - Analytics",
+      1
+     ],
+     [
+      "Data Engineering intern",
+      1
+     ]
+    ]
+   },
+   "q24": {
+    "query": "I'm fascinated by how databases store, index, and query huge volumes of data efficiently.",
+    "p5": {
+     "tfidf_doc": 0.8,
+     "sbert": 1.0
+    },
+    "sbert_top5": [
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      1
+     ],
+     [
+      "Data Analytics Internship",
+      1
+     ],
+     [
+      "Data Scientist Intern",
+      1
+     ],
+     [
+      "Data Analyst Intern",
+      1
+     ],
+     [
+      "Data Science/Data Engineering Intern",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "Machine Learning Engineer, PhD Intern",
+      1
+     ],
+     [
+      "Summer Data Scientist Internship",
+      1
+     ],
+     [
+      "Software Engineering- Summer Internship",
+      0
+     ],
+     [
+      "SAP NS2 Cloud Infrastructure Intern- Virtual",
+      1
+     ],
+     [
+      "Data Science Intern",
+      1
+     ]
+    ]
+   },
+   "q25": {
+    "query": "I want to work with SQL and dashboards to track revenue, customer retention, and marketing campaign performance.",
+    "p5": {
+     "tfidf_doc": 0.6,
+     "sbert": 1.0
+    },
+    "sbert_top5": [
+     [
+      "2024 Summer Intern - Data Analytics - Dallas, TX",
+      1
+     ],
+     [
+      "Data Science & Analytics Intern - Summer 2024",
+      1
+     ],
+     [
+      "Data Analytics Internship",
+      1
+     ],
+     [
+      "Data Analyst Intern",
+      1
+     ],
+     [
+      "Business Analytics Intern",
+      1
+     ]
+    ],
+    "tfidf_doc_top5": [
+     [
+      "2024 Summer Intern - Data Analytics - Dallas, TX",
+      1
+     ],
+     [
+      "Business Intelligence Internship",
+      0
+     ],
+     [
+      "Software engineer, intern",
+      0
+     ],
+     [
+      "Data Analyst Intern",
+      1
+     ],
+     [
+      "Summer Data Scientist Internship",
+      1
+     ]
+    ]
+   }
+  }
+ }
+}
