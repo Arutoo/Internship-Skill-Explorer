@@ -1,0 +1,366 @@
+{
+  "skillspan": {
+    "train": {
+      "sentences": 4800,
+      "sentences_without_spans": 3216,
+      "tokens": 93453,
+      "spans": {
+        "SKILL": 2221,
+        "KNOWLEDGE": 2969
+      },
+      "mean_span_tokens": {
+        "SKILL": 4.53,
+        "KNOWLEDGE": 1.87
+      },
+      "token_share_inside_span": {
+        "SKILL": 0.1078,
+        "KNOWLEDGE": 0.0595
+      },
+      "by_source": {
+        "house": {
+          "sentences": 1667,
+          "SKILL": 984,
+          "KNOWLEDGE": 781
+        },
+        "tech": {
+          "sentences": 3133,
+          "KNOWLEDGE": 2188,
+          "SKILL": 1237
+        }
+      }
+    },
+    "dev": {
+      "sentences": 3174,
+      "sentences_without_spans": 2260,
+      "tokens": 40057,
+      "spans": {
+        "SKILL": 1070,
+        "KNOWLEDGE": 1093
+      },
+      "mean_span_tokens": {
+        "SKILL": 4.55,
+        "KNOWLEDGE": 1.84
+      },
+      "token_share_inside_span": {
+        "SKILL": 0.1215,
+        "KNOWLEDGE": 0.0501
+      },
+      "by_source": {
+        "house": {
+          "sentences": 1018,
+          "KNOWLEDGE": 287,
+          "SKILL": 525
+        },
+        "tech": {
+          "sentences": 2156,
+          "KNOWLEDGE": 806,
+          "SKILL": 545
+        }
+      }
+    },
+    "test": {
+      "sentences": 3569,
+      "sentences_without_spans": 2595,
+      "tokens": 42786,
+      "spans": {
+        "SKILL": 1091,
+        "KNOWLEDGE": 1174
+      },
+      "mean_span_tokens": {
+        "SKILL": 3.87,
+        "KNOWLEDGE": 1.78
+      },
+      "token_share_inside_span": {
+        "SKILL": 0.0988,
+        "KNOWLEDGE": 0.0488
+      },
+      "by_source": {
+        "house": {
+          "sentences": 1283,
+          "KNOWLEDGE": 368,
+          "SKILL": 651
+        },
+        "tech": {
+          "sentences": 2286,
+          "KNOWLEDGE": 806,
+          "SKILL": 440
+        }
+      }
+    }
+  },
+  "postings": {
+    "dev": {
+      "postings": 117,
+      "categories": {
+        "data": 51,
+        "software": 66
+      },
+      "words_per_posting": {
+        "n": 117,
+        "mean": 558.44,
+        "median": 511,
+        "min": 90,
+        "max": 1459
+      },
+      "sentences_per_posting": {
+        "n": 117,
+        "mean": 40.17,
+        "median": 37,
+        "min": 6,
+        "max": 150
+      },
+      "listed_dates": [
+        "2024-03-21",
+        "2024-04-19"
+      ]
+    },
+    "test": {
+      "postings": 25,
+      "categories": {
+        "software": 14,
+        "data": 11
+      },
+      "words_per_posting": {
+        "n": 25,
+        "mean": 484.32,
+        "median": 440,
+        "min": 99,
+        "max": 1239
+      },
+      "sentences_per_posting": {
+        "n": 25,
+        "mean": 33.96,
+        "median": 31,
+        "min": 6,
+        "max": 87
+      },
+      "listed_dates": [
+        "2024-03-24",
+        "2024-04-19"
+      ]
+    },
+    "all": {
+      "postings": 142,
+      "categories": {
+        "data": 62,
+        "software": 80
+      },
+      "words_per_posting": {
+        "n": 142,
+        "mean": 545.39,
+        "median": 504.0,
+        "min": 90,
+        "max": 1459
+      },
+      "sentences_per_posting": {
+        "n": 142,
+        "mean": 39.08,
+        "median": 35.0,
+        "min": 6,
+        "max": 150
+      },
+      "listed_dates": [
+        "2024-03-21",
+        "2024-04-19"
+      ]
+    }
+  },
+  "internship_gold": {
+    "postings": 25,
+    "spans": {
+      "SKILL": 300,
+      "KNOWLEDGE": 339
+    },
+    "spans_per_posting": {
+      "n": 25,
+      "mean": 25.56,
+      "median": 25,
+      "min": 3,
+      "max": 58
+    },
+    "mean_span_words": {
+      "SKILL": 6.04,
+      "KNOWLEDGE": 1.66
+    },
+    "knowledge_nested_in_skill": 6
+  },
+  "relevance": {
+    "test_queries": 20,
+    "pairs": 206,
+    "relevant": 131,
+    "pool_size_per_query": {
+      "n": 20,
+      "mean": 10.3,
+      "median": 10.0,
+      "min": 7,
+      "max": 13
+    },
+    "relevant_per_query": {
+      "n": 20,
+      "mean": 6.55,
+      "median": 6.5,
+      "min": 3,
+      "max": 10
+    }
+  },
+  "collection_frequencies": {
+    "extractor": "jobbert",
+    "postings": 142,
+    "SKILL": [
+      {
+        "skill": "communication skills",
+        "postings": 31,
+        "share": 0.2183
+      },
+      {
+        "skill": "motivated",
+        "postings": 20,
+        "share": 0.1408
+      },
+      {
+        "skill": "attention to detail",
+        "postings": 17,
+        "share": 0.1197
+      },
+      {
+        "skill": "programming",
+        "postings": 12,
+        "share": 0.0845
+      },
+      {
+        "skill": "self-starter",
+        "postings": 12,
+        "share": 0.0845
+      },
+      {
+        "skill": "problem-solving skills",
+        "postings": 11,
+        "share": 0.0775
+      },
+      {
+        "skill": "analytical skills",
+        "postings": 10,
+        "share": 0.0704
+      },
+      {
+        "skill": "detail-oriented",
+        "postings": 9,
+        "share": 0.0634
+      },
+      {
+        "skill": "self-motivated",
+        "postings": 8,
+        "share": 0.0563
+      },
+      {
+        "skill": "analytical and problem-solving skills",
+        "postings": 7,
+        "share": 0.0493
+      },
+      {
+        "skill": "Collaborate with cross-functional teams",
+        "postings": 7,
+        "share": 0.0493
+      },
+      {
+        "skill": "verbal and written communication skills",
+        "postings": 7,
+        "share": 0.0493
+      },
+      {
+        "skill": "Assist",
+        "postings": 6,
+        "share": 0.0423
+      },
+      {
+        "skill": "learn",
+        "postings": 6,
+        "share": 0.0423
+      },
+      {
+        "skill": "communication and collaboration skills",
+        "postings": 5,
+        "share": 0.0352
+      }
+    ],
+    "distinct_SKILL": 2122,
+    "KNOWLEDGE": [
+      {
+        "skill": "Computer Science",
+        "postings": 64,
+        "share": 0.4507
+      },
+      {
+        "skill": "Python",
+        "postings": 57,
+        "share": 0.4014
+      },
+      {
+        "skill": "machine learning",
+        "postings": 23,
+        "share": 0.162
+      },
+      {
+        "skill": "Data Science",
+        "postings": 22,
+        "share": 0.1549
+      },
+      {
+        "skill": "Excel",
+        "postings": 20,
+        "share": 0.1408
+      },
+      {
+        "skill": "Java",
+        "postings": 20,
+        "share": 0.1408
+      },
+      {
+        "skill": "software development",
+        "postings": 19,
+        "share": 0.1338
+      },
+      {
+        "skill": "Statistics",
+        "postings": 19,
+        "share": 0.1338
+      },
+      {
+        "skill": "Computer Engineering",
+        "postings": 18,
+        "share": 0.1268
+      },
+      {
+        "skill": "Engineering",
+        "postings": 17,
+        "share": 0.1197
+      },
+      {
+        "skill": "degree",
+        "postings": 16,
+        "share": 0.1127
+      },
+      {
+        "skill": "Mathematics",
+        "postings": 16,
+        "share": 0.1127
+      },
+      {
+        "skill": "SQL",
+        "postings": 16,
+        "share": 0.1127
+      },
+      {
+        "skill": "AI",
+        "postings": 15,
+        "share": 0.1056
+      },
+      {
+        "skill": "C++",
+        "postings": 15,
+        "share": 0.1056
+      }
+    ],
+    "distinct_KNOWLEDGE": 1375
+  }
+}
