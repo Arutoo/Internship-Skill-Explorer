@@ -79,15 +79,21 @@
       "systems": {
         "tfidf_doc": {
           "mean_p_at_5": 0.68,
-          "total_relevant_at_k": 68
+          "total_relevant_at_k": 68,
+          "mean_mrr_at_5": 0.891667,
+          "mean_ndcg_at_5": 0.707916
         },
         "tfidf_passage": {
           "mean_p_at_5": 0.53,
-          "total_relevant_at_k": 53
+          "total_relevant_at_k": 53,
+          "mean_mrr_at_5": 0.8,
+          "mean_ndcg_at_5": 0.552642
         },
         "sbert": {
           "mean_p_at_5": 0.77,
-          "total_relevant_at_k": 77
+          "total_relevant_at_k": 77,
+          "mean_mrr_at_5": 0.975,
+          "mean_ndcg_at_5": 0.832963
         }
       },
       "paired_bootstrap_95_ci": {
@@ -108,6 +114,42 @@
           "seed": 42
         }
       },
+      "paired_bootstrap_95_ci_mrr": {
+        "sbert_minus_tfidf_doc": {
+          "diff": 0.083333,
+          "ci_low": -0.025,
+          "ci_high": 0.2,
+          "n_queries": 20,
+          "n_bootstrap": 10000,
+          "seed": 42
+        },
+        "sbert_minus_tfidf_passage": {
+          "diff": 0.175,
+          "ci_low": 0.041667,
+          "ci_high": 0.316667,
+          "n_queries": 20,
+          "n_bootstrap": 10000,
+          "seed": 42
+        }
+      },
+      "paired_bootstrap_95_ci_ndcg": {
+        "sbert_minus_tfidf_doc": {
+          "diff": 0.125047,
+          "ci_low": 0.020904,
+          "ci_high": 0.225283,
+          "n_queries": 20,
+          "n_bootstrap": 10000,
+          "seed": 42
+        },
+        "sbert_minus_tfidf_passage": {
+          "diff": 0.280321,
+          "ci_low": 0.164628,
+          "ci_high": 0.387049,
+          "n_queries": 20,
+          "n_bootstrap": 10000,
+          "seed": 42
+        }
+      },
       "per_query": {
         "q06": {
           "relevant_found": 6,
@@ -120,6 +162,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.6,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.853932,
+            "tfidf_passage": 0.722727,
+            "sbert": 0.83042
           }
         },
         "q07": {
@@ -132,6 +184,16 @@
           "p_at_5": {
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.2,
+            "sbert": 1.0
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.616434,
+            "tfidf_passage": 0.33916,
             "sbert": 1.0
           }
         },
@@ -146,6 +208,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.6,
             "sbert": 0.6
+          },
+          "rr_at_5": {
+            "tfidf_doc": 0.5,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.66084,
+            "tfidf_passage": 0.684352,
+            "sbert": 0.616434
           }
         },
         "q09": {
@@ -159,6 +231,16 @@
             "tfidf_doc": 0.4,
             "tfidf_passage": 0.4,
             "sbert": 0.6
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 0.5
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.485229,
+            "tfidf_passage": 0.470365,
+            "sbert": 0.529635
           }
         },
         "q10": {
@@ -172,6 +254,16 @@
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.6,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 0.5,
+            "tfidf_passage": 0.333333,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.514771,
+            "tfidf_passage": 0.446854,
+            "sbert": 0.868795
           }
         },
         "q11": {
@@ -185,6 +277,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.8,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.868795,
+            "tfidf_passage": 0.786014,
+            "sbert": 0.853932
           }
         },
         "q12": {
@@ -198,6 +300,16 @@
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.6,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 0.333333,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.616434,
+            "tfidf_passage": 0.446854,
+            "sbert": 0.786014
           }
         },
         "q13": {
@@ -210,6 +322,16 @@
           "p_at_5": {
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.6,
+            "sbert": 1.0
+          },
+          "rr_at_5": {
+            "tfidf_doc": 0.333333,
+            "tfidf_passage": 0.5,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.446854,
+            "tfidf_passage": 0.514771,
             "sbert": 1.0
           }
         },
@@ -224,6 +346,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.6,
             "sbert": 0.6
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.786014,
+            "tfidf_passage": 0.654809,
+            "sbert": 0.654809
           }
         },
         "q15": {
@@ -237,6 +369,16 @@
             "tfidf_doc": 0.4,
             "tfidf_passage": 0.4,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.558508,
+            "tfidf_passage": 0.58557,
+            "sbert": 1.0
           }
         },
         "q16": {
@@ -250,6 +392,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.6,
             "sbert": 0.4
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 0.5,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.83042,
+            "tfidf_passage": 0.514771,
+            "sbert": 0.553146
           }
         },
         "q17": {
@@ -263,6 +415,16 @@
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.6,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.722727,
+            "tfidf_passage": 0.639945,
+            "sbert": 0.868795
           }
         },
         "q18": {
@@ -276,6 +438,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.6,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 0.5,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.853932,
+            "tfidf_passage": 0.49126,
+            "sbert": 0.868795
           }
         },
         "q19": {
@@ -288,6 +460,16 @@
           "p_at_5": {
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.4,
+            "sbert": 1.0
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 0.333333,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.786014,
+            "tfidf_passage": 0.315648,
             "sbert": 1.0
           }
         },
@@ -302,6 +484,16 @@
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.4,
             "sbert": 0.8
+          },
+          "rr_at_5": {
+            "tfidf_doc": 0.5,
+            "tfidf_passage": 0.5,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.514771,
+            "tfidf_passage": 0.360055,
+            "sbert": 0.853932
           }
         },
         "q21": {
@@ -315,6 +507,16 @@
             "tfidf_doc": 1.0,
             "tfidf_passage": 1.0,
             "sbert": 0.6
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 0.684352
           }
         },
         "q22": {
@@ -328,6 +530,16 @@
             "tfidf_doc": 0.4,
             "tfidf_passage": 0.2,
             "sbert": 0.6
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.765361,
+            "tfidf_passage": 0.469279,
+            "sbert": 0.967468
           }
         },
         "q23": {
@@ -341,6 +553,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.4,
             "sbert": 0.6
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.83042,
+            "tfidf_passage": 0.50874,
+            "sbert": 0.722727
           }
         },
         "q24": {
@@ -354,6 +576,16 @@
             "tfidf_doc": 0.8,
             "tfidf_passage": 0.6,
             "sbert": 1.0
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.83042,
+            "tfidf_passage": 0.616434,
+            "sbert": 1.0
           }
         },
         "q25": {
@@ -366,6 +598,16 @@
           "p_at_5": {
             "tfidf_doc": 0.6,
             "tfidf_passage": 0.4,
+            "sbert": 1.0
+          },
+          "rr_at_5": {
+            "tfidf_doc": 1.0,
+            "tfidf_passage": 1.0,
+            "sbert": 1.0
+          },
+          "ndcg_at_5": {
+            "tfidf_doc": 0.616434,
+            "tfidf_passage": 0.485229,
             "sbert": 1.0
           }
         }
@@ -436,6 +678,8 @@
       },
       "systems": null,
       "paired_bootstrap_95_ci": null,
+      "paired_bootstrap_95_ci_mrr": null,
+      "paired_bootstrap_95_ci_ndcg": null,
       "per_query": {}
     }
   },

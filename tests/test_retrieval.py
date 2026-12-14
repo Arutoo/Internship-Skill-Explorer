@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -341,6 +342,18 @@ def test_eval_retrieval_hand_computed_p_at_5_ci_and_refusal(tmp_path: Path):
     assert ci_pas["diff"] == pytest.approx(0.2)
     assert ci_pas["ci_low"] == pytest.approx(0.2)
     assert ci_pas["ci_high"] == pytest.approx(0.2)
+
+    assert test_sp["per_query"]["q02"]["rr_at_5"]["tfidf_doc"] == pytest.approx(1.0)
+    assert test_sp["systems"]["sbert"]["mean_mrr_at_5"] == pytest.approx(1.0)
+    assert test_sp["per_query"]["q03"]["ndcg_at_5"]["sbert"] == pytest.approx(1.0)
+    q03_doc_ndcg = 1.0 / (1.0 + 1.0 / math.log2(3) + 1.0 / math.log2(4))
+    assert test_sp["per_query"]["q03"]["ndcg_at_5"]["tfidf_doc"] == pytest.approx(q03_doc_ndcg, abs=1e-6)
+    assert test_sp["paired_bootstrap_95_ci_mrr"]["sbert_minus_tfidf_doc"]["diff"] == pytest.approx(0.0)
+    assert set(test_sp["paired_bootstrap_95_ci_ndcg"]) == {"sbert_minus_tfidf_doc", "sbert_minus_tfidf_passage"}
+
+    assert eval_retrieval.reciprocal_rank_at_k(["n1", "n2", "r1"], {"n1": 0, "n2": 0, "r1": 1}, k=5) == pytest.approx(1 / 3)
+    assert eval_retrieval.reciprocal_rank_at_k(["n1", "n2"], {"n1": 0, "n2": 0}, k=5) == 0.0
+    assert eval_retrieval.ndcg_at_k(["n1"], {"n1": 0}, k=5) == 0.0
 
     dev_sp = res["splits"]["dev"]
     assert dev_sp["complete"] is True

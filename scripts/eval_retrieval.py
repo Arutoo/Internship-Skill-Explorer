@@ -1,4 +1,4 @@
-"""Evaluate retrieval runs against human relevance judgments (P@5 + paired bootstrap 95% CI)."""
+"""Evaluate retrieval runs against human relevance judgments (P@5, MRR@5, nDCG@5 + paired bootstrap 95% CI)."""
 from __future__ import annotations
 
 import argparse
@@ -7,6 +7,8 @@ import os
 import tempfile
 from pathlib import Path
 from typing import Mapping, Sequence
+
+import math
 
 import numpy as np
 
@@ -41,6 +43,30 @@ def precision_at_k(ranked_ids: Sequence[str], query_judgments: Mapping[str, int]
     top = list(ranked_ids)[:k]
     rel = sum(1 for pid in top if int(query_judgments[pid]) == 1)
     return rel / float(k)
+
+
+def reciprocal_rank_at_k(ranked_ids: Sequence[str], query_judgments: Mapping[str, int], k: int = 5) -> float:
+    """Compute RR@k: 1/rank of the first relevant item in the top-k, or 0 if none is relevant."""
+    if k <= 0:
+        raise ValueError("k must be positive")
+    for rank, pid in enumerate(list(ranked_ids)[:k], start=1):
+        if int(query_judgments[pid]) == 1:
+            return 1.0 / rank
+    return 0.0
+
+
+def ndcg_at_k(ranked_ids: Sequence[str], query_judgments: Mapping[str, int], k: int = 5) -> float:
+    """Compute binary nDCG@k; the ideal ranking uses every posting judged relevant for the query."""
+    if k <= 0:
+        raise ValueError("k must be positive")
+    dcg = sum(
+        1.0 / math.log2(i + 2)
+        for i, pid in enumerate(list(ranked_ids)[:k])
+        if int(query_judgments[pid]) == 1
+    )
+    n_relevant = sum(1 for v in query_judgments.values() if int(v) == 1)
+    ideal = sum(1.0 / math.log2(i + 2) for i in range(min(n_relevant, k)))
+    return dcg / ideal if ideal > 0 else 0.0
 
 
 def paired_bootstrap_ci(
@@ -139,6 +165,8 @@ def evaluate_runs(
             q_judged = judgments[qid]
             sys_p_at_k: dict[str, float] = {}
             sys_rel_at_k: dict[str, int] = {}
+            sys_rr_at_k: dict[str, float] = {}
+            sys_ndcg_at_k: dict[str, float] = {}
             pooled_top_k: set[str] = set()
             for sys_name in systems:
                 rec = run_lookup.get((sys_name, qid))
@@ -147,17 +175,23 @@ def evaluate_runs(
                 rel_count = sum(1 for pid in ranked if int(q_judged[pid]) == 1)
                 sys_rel_at_k[sys_name] = rel_count
                 sys_p_at_k[sys_name] = round(precision_at_k(ranked, q_judged, k=k), 6)
+                sys_rr_at_k[sys_name] = round(reciprocal_rank_at_k(ranked, q_judged, k=k), 6)
+                sys_ndcg_at_k[sys_name] = round(ndcg_at_k(ranked, q_judged, k=k), 6)
 
             relevant_found = sum(1 for pid in pooled_top_k if int(q_judged[pid]) == 1)
             per_query[qid] = {
                 "relevant_found": relevant_found,
                 "relevant_at_k": sys_rel_at_k,
                 f"p_at_{k}": sys_p_at_k,
+                f"rr_at_{k}": sys_rr_at_k,
+                f"ndcg_at_{k}": sys_ndcg_at_k,
             }
 
         complete = len(split_unjudged) == 0 and len(split_qids) > 0
         systems_summary: dict[str, dict] | None = None
         bootstrap_ci: dict[str, dict] | None = None
+        bootstrap_ci_rr: dict[str, dict] | None = None
+        bootstrap_ci_ndcg: dict[str, dict] | None = None
 
         if complete:
             systems_summary = {}
@@ -166,19 +200,28 @@ def evaluate_runs(
                 systems_summary[sys_name] = {
                     f"mean_p_at_{k}": round(float(np.mean(vals)), 6),
                     "total_relevant_at_k": int(sum(per_query[qid]["relevant_at_k"][sys_name] for qid in split_qids)),
+                    f"mean_mrr_at_{k}": round(float(np.mean([per_query[qid][f"rr_at_{k}"][sys_name] for qid in split_qids])), 6),
+                    f"mean_ndcg_at_{k}": round(
+                        float(np.mean([per_query[qid][f"ndcg_at_{k}"][sys_name] for qid in split_qids])), 6
+                    ),
                 }
             if "sbert" in systems:
-                bootstrap_ci = {}
-                sbert_vals = [per_query[qid][f"p_at_{k}"]["sbert"] for qid in split_qids]
-                for baseline in ("tfidf_doc", "tfidf_passage"):
-                    if baseline in systems:
-                        base_vals = [per_query[qid][f"p_at_{k}"][baseline] for qid in split_qids]
-                        bootstrap_ci[f"sbert_minus_{baseline}"] = paired_bootstrap_ci(
-                            sbert_vals,
-                            base_vals,
-                            n_bootstrap=n_bootstrap,
-                            seed=seed,
-                        )
+                cis: dict[str, dict[str, dict]] = {}
+                for metric in (f"p_at_{k}", f"rr_at_{k}", f"ndcg_at_{k}"):
+                    cis[metric] = {}
+                    sbert_vals = [per_query[qid][metric]["sbert"] for qid in split_qids]
+                    for baseline in ("tfidf_doc", "tfidf_passage"):
+                        if baseline in systems:
+                            base_vals = [per_query[qid][metric][baseline] for qid in split_qids]
+                            cis[metric][f"sbert_minus_{baseline}"] = paired_bootstrap_ci(
+                                sbert_vals,
+                                base_vals,
+                                n_bootstrap=n_bootstrap,
+                                seed=seed,
+                            )
+                bootstrap_ci = cis[f"p_at_{k}"]
+                bootstrap_ci_rr = cis[f"rr_at_{k}"]
+                bootstrap_ci_ndcg = cis[f"ndcg_at_{k}"]
 
         splits_out[split_name] = {
             "complete": complete,
@@ -187,6 +230,8 @@ def evaluate_runs(
             "unjudged_queries": split_unjudged,
             "systems": systems_summary,
             "paired_bootstrap_95_ci": bootstrap_ci,
+            "paired_bootstrap_95_ci_mrr": bootstrap_ci_rr,
+            "paired_bootstrap_95_ci_ndcg": bootstrap_ci_ndcg,
             "per_query": per_query,
         }
 
@@ -285,12 +330,17 @@ def main(argv: Sequence[str] | None = None) -> int:
             continue
         print(f"=== {split_name.upper()} split ({sp['num_queries']} queries) ===")
         for sys_name, stats in (sp["systems"] or {}).items():
-            print(f"  {sys_name:14s}  P@{args.k} = {stats[f'mean_p_at_{args.k}']:.4f}")
-        for comp_name, ci in (sp["paired_bootstrap_95_ci"] or {}).items():
             print(
-                f"  {comp_name:24s}  diff = {ci['diff']:+.4f}  "
-                f"95% CI = [{ci['ci_low']:+.4f}, {ci['ci_high']:+.4f}]"
+                f"  {sys_name:14s}  P@{args.k} = {stats[f'mean_p_at_{args.k}']:.4f}  "
+                f"MRR@{args.k} = {stats[f'mean_mrr_at_{args.k}']:.4f}  "
+                f"nDCG@{args.k} = {stats[f'mean_ndcg_at_{args.k}']:.4f}"
             )
+        for label, key in (("P", "paired_bootstrap_95_ci"), ("MRR", "paired_bootstrap_95_ci_mrr"), ("nDCG", "paired_bootstrap_95_ci_ndcg")):
+            for comp_name, ci in (sp[key] or {}).items():
+                print(
+                    f"  {label:4s} {comp_name:24s}  diff = {ci['diff']:+.4f}  "
+                    f"95% CI = [{ci['ci_low']:+.4f}, {ci['ci_high']:+.4f}]"
+                )
         print("  Per-query:")
         for qid, qinfo in sp["per_query"].items():
             scores_str = "  ".join(f"{s}={v:.2f}" for s, v in qinfo[f"p_at_{args.k}"].items())
