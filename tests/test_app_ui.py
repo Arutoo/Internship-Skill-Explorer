@@ -42,15 +42,16 @@ def test_app_smoke_all_views_real_modules() -> None:
     assert "expired" in all_captions.lower()
 
     assert at.radio(key="overview_label").value == KNOWLEDGE
-    all_infos = " ".join(i.value for i in at.info)
-    assert "not the whole internship market" in all_infos.lower()
-    assert "career exploration" in all_infos.lower()
+    assert "not the whole internship market" in all_captions.lower()
+    assert "career exploration" in all_captions.lower()
 
     at.selectbox(key="retriever_choice").set_value("tfidf_passage")
     at.text_input(key="interest_query").set_value("Python machine learning data pipelines")
     at.run()
     assert not at.exception
-    assert len(at.metric) >= 1
+    cards = [m.value for m in at.markdown if 'class="ise-card-title"' in m.value]
+    assert len(cards) == 5
+    assert all("match " in c for c in cards)
 
     at.radio(key="overview_label").set_value(SKILL)
     at.run()
@@ -60,8 +61,8 @@ def test_app_smoke_all_views_real_modules() -> None:
     at.run()
     assert not at.exception
     headings = " ".join(m.value for m in at.markdown)
-    assert "Skills you listed" in headings
-    assert "Additional skills mentioned" in headings
+    assert "You already have" in headings
+    assert "Skills to explore" in headings
 
 
 def test_app_extractor_priority_prefers_jobbert_then_bert_then_dictionary(monkeypatch) -> None:

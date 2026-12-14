@@ -1,2 +1,25 @@
 [browser]
 gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#7a4a2c"
+backgroundColor = "#f7f3ec"
+secondaryBackgroundColor = "#efe8dc"
+textColor = "#2a2622"
+linkColor = "#7a4a2c"
+borderColor = "#d8cfc0"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "Outfit:https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&display=swap"
+headingFont = "Outfit:https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&display=swap"
+chartCategoricalColors = ["#7a4a2c", "#665e55", "#2a2622"]
+
+[theme.sidebar]
+backgroundColor = "#efe8dc"
+secondaryBackgroundColor = "#f7f3ec"
+borderColor = "#d8cfc0"
